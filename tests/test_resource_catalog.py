@@ -254,6 +254,32 @@ class ResourceCatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Ambiguous catalog identifier"):
             validate_resource_catalog(bad)
 
+    def test_every_referenced_pdf_asset_is_committed(self) -> None:
+        # 2026-12-01：初級 115 第一～三次的圖檔從沒進 git，本機有檔所以端對端全過，
+        # 正式站圖庫卻是 404。這裡只認 git 追蹤的檔案，不看磁碟。
+        import re
+        import subprocess
+
+        def git_lines(*args: str) -> list[str]:
+            out = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, check=True)
+            return out.stdout.decode("utf-8").split("\0")
+
+        tracked = {
+            path.removeprefix("frontend/public")
+            for path in git_lines("ls-files", "-z", "frontend/public/pdf-assets") if path
+        }
+        if not tracked:
+            self.skipTest("not a git checkout")
+        pattern = re.compile(r'/pdf-assets/[^"\'\s)]+?\.(?:png|jpe?g|webp|svg)')
+        referenced: set[str] = set()
+        for path in git_lines("ls-files", "-z", "frontend/src/generated",
+                              "data/初級/questions", "data/中級/questions"):
+            if path.endswith(".json"):
+                referenced.update(pattern.findall((ROOT / path).read_text(encoding="utf-8")))
+        self.assertGreater(len(referenced), 1000)
+        missing = sorted(referenced - tracked)
+        self.assertEqual(missing, [], f"{len(missing)} 個被引用的圖檔沒進 git，例如 {missing[:3]}")
+
     def test_empty_path_iteration_stays_empty(self) -> None:
         self.assertEqual(list(iter_question_paths([])), [])
 
