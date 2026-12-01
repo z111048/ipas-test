@@ -2,9 +2,9 @@
   "guideKey": "中級-guide1",
   "nodeId": "mid-s1c6",
   "stats": {
-    "questions": 9,
-    "guideBlocks": 28,
-    "annotations": 36
+    "questions": 16,
+    "guideBlocks": 34,
+    "annotations": 52
   },
   "blocks": {
     "block-5": [
@@ -213,6 +213,25 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q47",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q47",
+        "questionNumber": 47,
+        "question": "某影音平台以 AI判斷用戶上傳的影片是否違規，疑似違規者轉交審核人員處理， 其餘自動上架。模型離線測試的 F1分數（F1-score）已達標，但壓力測試發現， 跨年等大型活動期間上傳量暴增時，部分請求超過回應時間上限，後台程式會將 這些未取得結果的影片預設為「正常」而自動上架。團隊要設定正式上線的驗收 條件，下列何者最能涵蓋此風險？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：壓力測試可模擬高流量並檢查輸出，惟未涵蓋逾時處置。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-41": [
@@ -232,6 +251,25 @@
         ],
         "citationRank": 2,
         "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q6",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q6",
+        "questionNumber": 6,
+        "question": "某醫院規劃導入 AI輔助判讀乳房 X光攝影，但影像解析度極高，以原圖直接推 論會導致院內 GPU顯示記憶體（VRAM）不足。醫師要求不可降低解析度，以免 遺漏微小鈣化點，並須在整張影像上標出每個可疑病灶位置供醫師複核；依院內 規定，病患影像不得傳出醫院，短期內也無預算採購更高階的 GPU。下列哪一種 規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明硬體資源配置對 AI 訓練與推論的影響，並指出醫療等資料敏感場景適合採用本地運算設備，呼應題目的 GPU 資源與資料留院限制。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 4,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -255,6 +293,44 @@
         "citationBlockCount": 3,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q6",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q6",
+        "questionNumber": 6,
+        "question": "某醫院規劃導入 AI輔助判讀乳房 X光攝影，但影像解析度極高，以原圖直接推 論會導致院內 GPU顯示記憶體（VRAM）不足。醫師要求不可降低解析度，以免 遺漏微小鈣化點，並須在整張影像上標出每個可疑病灶位置供醫師複核；依院內 規定，病患影像不得傳出醫院，短期內也無預算採購更高階的 GPU。下列哪一種 規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明硬體資源配置對 AI 訓練與推論的影響，並指出醫療等資料敏感場景適合採用本地運算設備，呼應題目的 GPU 資源與資料留院限制。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q22",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q22",
+        "questionNumber": 22,
+        "question": "某縣市政府以高解析度航照影像辨識違章建築，每季須以新標註影像重新訓練模 型，並在一週內完成。經測試顯示，現有 CPU伺服器訓練需10天；依既有政府 雲合約租用 GPU，含資料傳輸與驗證需 3天。正式系統每晚批次處理約 200張影 像，現有 CPU 伺服器4小時即可完成，隔日上午交付即可。在滿足兩項時效要求 下，何種配置最能避免不必要的 GPU支出？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：硬體配置會影響效能與時程，可作取捨背景"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-43": [
@@ -274,6 +350,86 @@
         ],
         "citationRank": 2,
         "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q6",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q6",
+        "questionNumber": 6,
+        "question": "某醫院規劃導入 AI輔助判讀乳房 X光攝影，但影像解析度極高，以原圖直接推 論會導致院內 GPU顯示記憶體（VRAM）不足。醫師要求不可降低解析度，以免 遺漏微小鈣化點，並須在整張影像上標出每個可疑病灶位置供醫師複核；依院內 規定，病患影像不得傳出醫院，短期內也無預算採購更高階的 GPU。下列哪一種 規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明硬體資源配置對 AI 訓練與推論的影響，並指出醫療等資料敏感場景適合採用本地運算設備，呼應題目的 GPU 資源與資料留院限制。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q22",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q22",
+        "questionNumber": 22,
+        "question": "某縣市政府以高解析度航照影像辨識違章建築，每季須以新標註影像重新訓練模 型，並在一週內完成。經測試顯示，現有 CPU伺服器訓練需10天；依既有政府 雲合約租用 GPU，含資料傳輸與驗證需 3天。正式系統每晚批次處理約 200張影 像，現有 CPU 伺服器4小時即可完成，隔日上午交付即可。在滿足兩項時效要求 下，何種配置最能避免不必要的 GPU支出？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明硬體資源配置會影響效能與時程，GPU 可加速訓練與推論，雲端平台提供彈性運算能力，可用來理解每季訓練按需租用 GPU 的配置理由。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-44": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q22",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q22",
+        "questionNumber": 22,
+        "question": "某縣市政府以高解析度航照影像辨識違章建築，每季須以新標註影像重新訓練模 型，並在一週內完成。經測試顯示，現有 CPU伺服器訓練需10天；依既有政府 雲合約租用 GPU，含資料傳輸與驗證需 3天。正式系統每晚批次處理約 200張影 像，現有 CPU 伺服器4小時即可完成，隔日上午交付即可。在滿足兩項時效要求 下，何種配置最能避免不必要的 GPU支出？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明硬體資源配置會影響效能與時程，GPU 可加速訓練與推論，雲端平台提供彈性運算能力，可用來理解每季訓練按需租用 GPU 的配置理由。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-45": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q6",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q6",
+        "questionNumber": 6,
+        "question": "某醫院規劃導入 AI輔助判讀乳房 X光攝影，但影像解析度極高，以原圖直接推 論會導致院內 GPU顯示記憶體（VRAM）不足。醫師要求不可降低解析度，以免 遺漏微小鈣化點，並須在整張影像上標出每個可疑病灶位置供醫師複核；依院內 規定，病患影像不得傳出醫院，短期內也無預算採購更高階的 GPU。下列哪一種 規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明硬體資源配置對 AI 訓練與推論的影響，並指出醫療等資料敏感場景適合採用本地運算設備，呼應題目的 GPU 資源與資料留院限制。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 4,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -341,6 +497,86 @@
         "prominence": "secondary"
       }
     ],
+    "block-112": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q10",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q10",
+        "questionNumber": 10,
+        "question": "某企業要在內部 GPU伺服器部署開源大型語言模型，提供員工長文件問答服務。 模型推論時須為每位使用者保留 Key/Value快取，且快取會隨文件長度增加。預估 尖峰時段有大量員工同時使用。候選模型甲採用標準多頭注意力（Multi-Head Attention, MHA），模型乙採用分組查詢注意力（Grouped-Query Attention, GQA）， 兩者參數量與問答準確率相近。在GPU 記憶體（VRAM）有限的情況下，團隊希 望支援最多同時使用者。下列選型評估何者最合理？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 AI 導入選擇須依使用情境、企業技術能力、資源限制與專案目標評估，呼應本題以有限 VRAM 支援最多同時使用者的選型目標。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q22",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q22",
+        "questionNumber": 22,
+        "question": "某縣市政府以高解析度航照影像辨識違章建築，每季須以新標註影像重新訓練模 型，並在一週內完成。經測試顯示，現有 CPU伺服器訓練需10天；依既有政府 雲合約租用 GPU，含資料傳輸與驗證需 3天。正式系統每晚批次處理約 200張影 像，現有 CPU 伺服器4小時即可完成，隔日上午交付即可。在滿足兩項時效要求 下，何種配置最能避免不必要的 GPU支出？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 AI 導入模式應依使用情境、技術能力、資源限制與時間需求選擇，支持本題依訓練與每日推論的不同需求配置資源。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-113": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q10",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q10",
+        "questionNumber": 10,
+        "question": "某企業要在內部 GPU伺服器部署開源大型語言模型，提供員工長文件問答服務。 模型推論時須為每位使用者保留 Key/Value快取，且快取會隨文件長度增加。預估 尖峰時段有大量員工同時使用。候選模型甲採用標準多頭注意力（Multi-Head Attention, MHA），模型乙採用分組查詢注意力（Grouped-Query Attention, GQA）， 兩者參數量與問答準確率相近。在GPU 記憶體（VRAM）有限的情況下，團隊希 望支援最多同時使用者。下列選型評估何者最合理？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 AI 導入選擇須依使用情境、企業技術能力、資源限制與專案目標評估，呼應本題以有限 VRAM 支援最多同時使用者的選型目標。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q22",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q22",
+        "questionNumber": 22,
+        "question": "某縣市政府以高解析度航照影像辨識違章建築，每季須以新標註影像重新訓練模 型，並在一週內完成。經測試顯示，現有 CPU伺服器訓練需10天；依既有政府 雲合約租用 GPU，含資料傳輸與驗證需 3天。正式系統每晚批次處理約 200張影 像，現有 CPU 伺服器4小時即可完成，隔日上午交付即可。在滿足兩項時效要求 下，何種配置最能避免不必要的 GPU支出？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 AI 導入模式應依使用情境、技術能力、資源限制與時間需求選擇，支持本題依訓練與每日推論的不同需求配置資源。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
     "block-121": [
       {
         "id": "mid_1151_s1:mid_1151_s1_q23",
@@ -402,6 +638,46 @@
         "citationBlockCount": 4,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q27",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q27",
+        "questionNumber": 27,
+        "question": "某醫院委外建置檢驗報告摘要功能，將病患姓名、病歷號與檢驗數值送至雲端 LLM 服務生成摘要，摘要回傳後需對應回病患病歷供醫師查閱。資安稽核指出， 病歷資料屬於個資法規範的醫療特種個資，此架構須在送出院外前調整。下列設 計何者最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：此處提到資料經由雲端服務處理可能引發隱私與安全問題，尤其涉及敏感資料時，支持本題須在資料送出院外前調整處理方式的判斷。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-125": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q21",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q21",
+        "questionNumber": 21,
+        "question": "某電信公司以自建的大型語言模型提供全天候即時客服，每日處理數十萬則對 話。公司 ESG 目標要求兩年內同時降低 AI 服務的用電量與碳排放，且客服回覆 品質不得明顯下降。下列哪一項策略最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明內部開發能依業務需求調整模型結構與部署方式，支持自建客服系統可透過部署優化兼顧資源與服務需求的規劃方向。"
+        ],
+        "citationRank": 6,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-126": [
@@ -421,6 +697,25 @@
         ],
         "citationRank": 9,
         "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q21",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q21",
+        "questionNumber": 21,
+        "question": "某電信公司以自建的大型語言模型提供全天候即時客服，每日處理數十萬則對 話。公司 ESG 目標要求兩年內同時降低 AI 服務的用電量與碳排放，且客服回覆 品質不得明顯下降。下列哪一項策略最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明內部開發能依業務需求調整模型結構與部署方式，支持自建客服系統可透過部署優化兼顧資源與服務需求的規劃方向。"
+        ],
+        "citationRank": 6,
+        "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -743,6 +1038,27 @@
         ],
         "citationRank": 4,
         "citationBlockCount": 8,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-146": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q20",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q20",
+        "questionNumber": 20,
+        "question": "某電商平台以最近購買天數、購買頻率與累積消費金額 3項特徵，用 K-Means 將 百萬名會員分成 5群，並為各群規劃不同的行銷活動。由於會員原本沒有顧客類 型標籤，主管要求在年底購物季全面推行前，先驗證「依分群設計活動」本身是 否比現行統一活動更能提升營收。下列哪一種驗證規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：小範圍測試再全面推行，說明先驗證成效的做法。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
       }

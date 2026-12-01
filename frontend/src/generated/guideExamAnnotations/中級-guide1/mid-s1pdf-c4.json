@@ -2,9 +2,9 @@
   "guideKey": "中級-guide1",
   "nodeId": "mid-s1pdf-c4",
   "stats": {
-    "questions": 14,
-    "guideBlocks": 55,
-    "annotations": 86
+    "questions": 23,
+    "guideBlocks": 67,
+    "annotations": 121
   },
   "blocks": {
     "block-117": [
@@ -299,6 +299,25 @@
         "citationBlockCount": 8,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q23",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q23",
+        "questionNumber": 23,
+        "question": "某金融機構已上線 AI 詐欺偵測模型，新模型離線測試的召回率（Recall）較高， 但誤報率（FPR）也略有上升。由於誤報會增加人工審核量，而漏報可能造成交 易損失，團隊希望在不立即全面替換現行模型的情況下，利用真實交易確認新模 型的整體效益，再決定是否正式切換。下列哪一種規劃最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明先以小規模驗證降低導入風險"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-231": [
@@ -337,6 +356,25 @@
         ],
         "citationRank": 7,
         "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q49",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q49",
+        "questionNumber": 49,
+        "question": "某倉儲業者開發 MCP伺服器，讓AI助理能查詢庫存與出貨狀態。客戶端以 stdio 方式啟動本機伺服器並交換 JSON-RPC 訊息。測試時發現，伺服器常遲遲收不到 完整請求，連續送出 2筆請求時又出現解析錯誤；檢查後發現，客戶端是把請求 轉成 JSON文字後，直接寫入伺服器的標準輸入並立即送出。依 MCP 的stdio 傳 輸規範，下列修正何者最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明系統架構師負責資料流設計與 API 介接，測試工程師負責驗證系統穩定性，可連結本題的傳輸格式設計與連續請求解析測試；未直接說明 MCP stdio 的訊息分隔規則。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -438,6 +476,44 @@
         "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q46",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q46",
+        "questionNumber": 46,
+        "question": "某大型演唱會主辦單位在入場閘門的邊緣裝置部署人臉辨識模型，執行實名制入 場以防止黃牛轉售。每個閘門逐一辨識觀眾，但單次辨識延遲過長，導致入場大 排長龍。團隊以非結構化剪枝（Pruning）將50%權重設為零，模型檔案容量明顯 減少，實測延遲卻幾乎沒有下降；該裝置的推論框架以一般密集矩陣（Dense Matrix）運算為主。下一步最適合的做法為何？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明測試工程師需驗證模型效能與系統穩定性，且硬體資源配置會直接影響效能，支持在目標裝置上實測最佳化後的表現。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q49",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q49",
+        "questionNumber": 49,
+        "question": "某倉儲業者開發 MCP伺服器，讓AI助理能查詢庫存與出貨狀態。客戶端以 stdio 方式啟動本機伺服器並交換 JSON-RPC 訊息。測試時發現，伺服器常遲遲收不到 完整請求，連續送出 2筆請求時又出現解析錯誤；檢查後發現，客戶端是把請求 轉成 JSON文字後，直接寫入伺服器的標準輸入並立即送出。依 MCP 的stdio 傳 輸規範，下列修正何者最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明系統架構師負責資料流設計與 API 介接，測試工程師負責驗證系統穩定性，可連結本題的傳輸格式設計與連續請求解析測試；未直接說明 MCP stdio 的訊息分隔規則。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-236": [
@@ -518,6 +594,25 @@
         ],
         "citationRank": 3,
         "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q46",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q46",
+        "questionNumber": 46,
+        "question": "某大型演唱會主辦單位在入場閘門的邊緣裝置部署人臉辨識模型，執行實名制入 場以防止黃牛轉售。每個閘門逐一辨識觀眾，但單次辨識延遲過長，導致入場大 排長龍。團隊以非結構化剪枝（Pruning）將50%權重設為零，模型檔案容量明顯 減少，實測延遲卻幾乎沒有下降；該裝置的推論框架以一般密集矩陣（Dense Matrix）運算為主。下一步最適合的做法為何？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明測試工程師需驗證模型效能與系統穩定性，且硬體資源配置會直接影響效能，支持在目標裝置上實測最佳化後的表現。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -681,6 +776,86 @@
         "prominence": "secondary"
       }
     ],
+    "block-326": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q19",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q19",
+        "questionNumber": 19,
+        "question": "某電力公司評估導入 AI系統，分析無人機拍攝的輸電鐵塔影像，自動找出零件鏽 蝕與破損。供應商僅提供實驗室準確率，但尚未證明逆光、陰雨天候及不同無人 機相機下的效能，也沒有模型版本復原（Rollback）流程。若要判斷能否進入正式 採購試辦，下列哪一種驗證規劃最能提供決策依據？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明概念驗證應設定明確目標與範圍，以小範圍測試確認技術及流程是否符合企業需求，支持以具體驗證結果作為進入下一階段的依據。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q20",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q20",
+        "questionNumber": 20,
+        "question": "某電商平台以最近購買天數、購買頻率與累積消費金額 3項特徵，用 K-Means 將 百萬名會員分成 5群，並為各群規劃不同的行銷活動。由於會員原本沒有顧客類 型標籤，主管要求在年底購物季全面推行前，先驗證「依分群設計活動」本身是 否比現行統一活動更能提升營收。下列哪一種驗證規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明全面導入前應透過小範圍 POC 驗證技術與流程是否符合企業需求，並設定明確、可量化的目標，對應本題先測試分群活動是否提升營收的要求。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-327": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q19",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q19",
+        "questionNumber": 19,
+        "question": "某電力公司評估導入 AI系統，分析無人機拍攝的輸電鐵塔影像，自動找出零件鏽 蝕與破損。供應商僅提供實驗室準確率，但尚未證明逆光、陰雨天候及不同無人 機相機下的效能，也沒有模型版本復原（Rollback）流程。若要判斷能否進入正式 採購試辦，下列哪一種驗證規劃最能提供決策依據？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明概念驗證應設定明確目標與範圍，以小範圍測試確認技術及流程是否符合企業需求，支持以具體驗證結果作為進入下一階段的依據。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q20",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q20",
+        "questionNumber": 20,
+        "question": "某電商平台以最近購買天數、購買頻率與累積消費金額 3項特徵，用 K-Means 將 百萬名會員分成 5群，並為各群規劃不同的行銷活動。由於會員原本沒有顧客類 型標籤，主管要求在年底購物季全面推行前，先驗證「依分群設計活動」本身是 否比現行統一活動更能提升營收。下列哪一種驗證規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明全面導入前應透過小範圍 POC 驗證技術與流程是否符合企業需求，並設定明確、可量化的目標，對應本題先測試分群活動是否提升營收的要求。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
     "block-328": [
       {
         "id": "mid_1141_s1:mid_1141_s1_q23",
@@ -717,6 +892,44 @@
         ],
         "citationRank": 8,
         "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q19",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q19",
+        "questionNumber": 19,
+        "question": "某電力公司評估導入 AI系統，分析無人機拍攝的輸電鐵塔影像，自動找出零件鏽 蝕與破損。供應商僅提供實驗室準確率，但尚未證明逆光、陰雨天候及不同無人 機相機下的效能，也沒有模型版本復原（Rollback）流程。若要判斷能否進入正式 採購試辦，下列哪一種驗證規劃最能提供決策依據？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明概念驗證應設定明確目標與範圍，以小範圍測試確認技術及流程是否符合企業需求，支持以具體驗證結果作為進入下一階段的依據。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q20",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q20",
+        "questionNumber": 20,
+        "question": "某電商平台以最近購買天數、購買頻率與累積消費金額 3項特徵，用 K-Means 將 百萬名會員分成 5群，並為各群規劃不同的行銷活動。由於會員原本沒有顧客類 型標籤，主管要求在年底購物季全面推行前，先驗證「依分群設計活動」本身是 否比現行統一活動更能提升營收。下列哪一種驗證規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明全面導入前應透過小範圍 POC 驗證技術與流程是否符合企業需求，並設定明確、可量化的目標，對應本題先測試分群活動是否提升營收的要求。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 6,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -759,6 +972,84 @@
         "citationBlockCount": 4,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q19",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q19",
+        "questionNumber": 19,
+        "question": "某電力公司評估導入 AI系統，分析無人機拍攝的輸電鐵塔影像，自動找出零件鏽 蝕與破損。供應商僅提供實驗室準確率，但尚未證明逆光、陰雨天候及不同無人 機相機下的效能，也沒有模型版本復原（Rollback）流程。若要判斷能否進入正式 採購試辦，下列哪一種驗證規劃最能提供決策依據？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明概念驗證應設定明確目標與範圍，以小範圍測試確認技術及流程是否符合企業需求，支持以具體驗證結果作為進入下一階段的依據。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q20",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q20",
+        "questionNumber": 20,
+        "question": "某電商平台以最近購買天數、購買頻率與累積消費金額 3項特徵，用 K-Means 將 百萬名會員分成 5群，並為各群規劃不同的行銷活動。由於會員原本沒有顧客類 型標籤，主管要求在年底購物季全面推行前，先驗證「依分群設計活動」本身是 否比現行統一活動更能提升營收。下列哪一種驗證規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明全面導入前應透過小範圍 POC 驗證技術與流程是否符合企業需求，並設定明確、可量化的目標，對應本題先測試分群活動是否提升營收的要求。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-330": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q19",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q19",
+        "questionNumber": 19,
+        "question": "某電力公司評估導入 AI系統，分析無人機拍攝的輸電鐵塔影像，自動找出零件鏽 蝕與破損。供應商僅提供實驗室準確率，但尚未證明逆光、陰雨天候及不同無人 機相機下的效能，也沒有模型版本復原（Rollback）流程。若要判斷能否進入正式 採購試辦，下列哪一種驗證規劃最能提供決策依據？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明概念驗證應設定明確目標與範圍，以小範圍測試確認技術及流程是否符合企業需求，支持以具體驗證結果作為進入下一階段的依據。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q20",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q20",
+        "questionNumber": 20,
+        "question": "某電商平台以最近購買天數、購買頻率與累積消費金額 3項特徵，用 K-Means 將 百萬名會員分成 5群，並為各群規劃不同的行銷活動。由於會員原本沒有顧客類 型標籤，主管要求在年底購物季全面推行前，先驗證「依分群設計活動」本身是 否比現行統一活動更能提升營收。下列哪一種驗證規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明全面導入前應透過小範圍 POC 驗證技術與流程是否符合企業需求，並設定明確、可量化的目標，對應本題先測試分群活動是否提升營收的要求。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-331": [
@@ -797,6 +1088,44 @@
         ],
         "citationRank": 8,
         "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q19",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q19",
+        "questionNumber": 19,
+        "question": "某電力公司評估導入 AI系統，分析無人機拍攝的輸電鐵塔影像，自動找出零件鏽 蝕與破損。供應商僅提供實驗室準確率，但尚未證明逆光、陰雨天候及不同無人 機相機下的效能，也沒有模型版本復原（Rollback）流程。若要判斷能否進入正式 採購試辦，下列哪一種驗證規劃最能提供決策依據？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明概念驗證應設定明確目標與範圍，以小範圍測試確認技術及流程是否符合企業需求，支持以具體驗證結果作為進入下一階段的依據。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q20",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q20",
+        "questionNumber": 20,
+        "question": "某電商平台以最近購買天數、購買頻率與累積消費金額 3項特徵，用 K-Means 將 百萬名會員分成 5群，並為各群規劃不同的行銷活動。由於會員原本沒有顧客類 型標籤，主管要求在年底購物季全面推行前，先驗證「依分群設計活動」本身是 否比現行統一活動更能提升營收。下列哪一種驗證規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明全面導入前應透過小範圍 POC 驗證技術與流程是否符合企業需求，並設定明確、可量化的目標，對應本題先測試分群活動是否提升營收的要求。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 6,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -881,6 +1210,44 @@
         "citationBlockCount": 6,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q20",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q20",
+        "questionNumber": 20,
+        "question": "某電商平台以最近購買天數、購買頻率與累積消費金額 3項特徵，用 K-Means 將 百萬名會員分成 5群，並為各群規劃不同的行銷活動。由於會員原本沒有顧客類 型標籤，主管要求在年底購物季全面推行前，先驗證「依分群設計活動」本身是 否比現行統一活動更能提升營收。下列哪一種驗證規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 POC 應同時關注技術效能與商業價值，並在大規模推行前確認預期效果，支持以實際營收增益評估分群行銷方案。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q47",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q47",
+        "questionNumber": 47,
+        "question": "某影音平台以 AI判斷用戶上傳的影片是否違規，疑似違規者轉交審核人員處理， 其餘自動上架。模型離線測試的 F1分數（F1-score）已達標，但壓力測試發現， 跨年等大型活動期間上傳量暴增時，部分請求超過回應時間上限，後台程式會將 這些未取得結果的影片預設為「正常」而自動上架。團隊要設定正式上線的驗收 條件，下列何者最能涵蓋此風險？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明驗證應涵蓋技術效能、商業價值與流程可行性，並在全面部署前辨識瓶頸與控制風險，支持以實際漏放結果驗收整體流程。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-337": [
@@ -902,6 +1269,44 @@
         "citationBlockCount": 6,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q20",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q20",
+        "questionNumber": 20,
+        "question": "某電商平台以最近購買天數、購買頻率與累積消費金額 3項特徵，用 K-Means 將 百萬名會員分成 5群，並為各群規劃不同的行銷活動。由於會員原本沒有顧客類 型標籤，主管要求在年底購物季全面推行前，先驗證「依分群設計活動」本身是 否比現行統一活動更能提升營收。下列哪一種驗證規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 POC 應同時關注技術效能與商業價值，並在大規模推行前確認預期效果，支持以實際營收增益評估分群行銷方案。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q47",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q47",
+        "questionNumber": 47,
+        "question": "某影音平台以 AI判斷用戶上傳的影片是否違規，疑似違規者轉交審核人員處理， 其餘自動上架。模型離線測試的 F1分數（F1-score）已達標，但壓力測試發現， 跨年等大型活動期間上傳量暴增時，部分請求超過回應時間上限，後台程式會將 這些未取得結果的影片預設為「正常」而自動上架。團隊要設定正式上線的驗收 條件，下列何者最能涵蓋此風險？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明驗證應涵蓋技術效能、商業價值與流程可行性，並在全面部署前辨識瓶頸與控制風險，支持以實際漏放結果驗收整體流程。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-338": [
@@ -921,6 +1326,44 @@
         ],
         "citationRank": 3,
         "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q20",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q20",
+        "questionNumber": 20,
+        "question": "某電商平台以最近購買天數、購買頻率與累積消費金額 3項特徵，用 K-Means 將 百萬名會員分成 5群，並為各群規劃不同的行銷活動。由於會員原本沒有顧客類 型標籤，主管要求在年底購物季全面推行前，先驗證「依分群設計活動」本身是 否比現行統一活動更能提升營收。下列哪一種驗證規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 POC 應同時關注技術效能與商業價值，並在大規模推行前確認預期效果，支持以實際營收增益評估分群行銷方案。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q47",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q47",
+        "questionNumber": 47,
+        "question": "某影音平台以 AI判斷用戶上傳的影片是否違規，疑似違規者轉交審核人員處理， 其餘自動上架。模型離線測試的 F1分數（F1-score）已達標，但壓力測試發現， 跨年等大型活動期間上傳量暴增時，部分請求超過回應時間上限，後台程式會將 這些未取得結果的影片預設為「正常」而自動上架。團隊要設定正式上線的驗收 條件，下列何者最能涵蓋此風險？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明驗證應涵蓋技術效能、商業價值與流程可行性，並在全面部署前辨識瓶頸與控制風險，支持以實際漏放結果驗收整體流程。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -965,6 +1408,65 @@
         "citationBlockCount": 6,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q20",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q20",
+        "questionNumber": 20,
+        "question": "某電商平台以最近購買天數、購買頻率與累積消費金額 3項特徵，用 K-Means 將 百萬名會員分成 5群，並為各群規劃不同的行銷活動。由於會員原本沒有顧客類 型標籤，主管要求在年底購物季全面推行前，先驗證「依分群設計活動」本身是 否比現行統一活動更能提升營收。下列哪一種驗證規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 POC 應同時關注技術效能與商業價值，並在大規模推行前確認預期效果，支持以實際營收增益評估分群行銷方案。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q47",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q47",
+        "questionNumber": 47,
+        "question": "某影音平台以 AI判斷用戶上傳的影片是否違規，疑似違規者轉交審核人員處理， 其餘自動上架。模型離線測試的 F1分數（F1-score）已達標，但壓力測試發現， 跨年等大型活動期間上傳量暴增時，部分請求超過回應時間上限，後台程式會將 這些未取得結果的影片預設為「正常」而自動上架。團隊要設定正式上線的驗收 條件，下列何者最能涵蓋此風險？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明驗證應涵蓋技術效能、商業價值與流程可行性，並在全面部署前辨識瓶頸與控制風險，支持以實際漏放結果驗收整體流程。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-370": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q14",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q14",
+        "questionNumber": 14,
+        "question": "某醫學中心開發肺癌惡性風險預測模型，輸入包括胸部 CT影像、病歷文字與基 因檢測結果。臨床醫師指出，特定基因突變合併特定影像特徵時，惡性風險會明 顯升高。但約 4成病患未做基因檢測，模型上線後也須能為這些病患提供預測。 下列哪一項模型設計最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明資料遺漏會影響模型訓練與預測準確性，資料分布不均也可能造成特定群體預測不準確，可用來理解未做基因檢測的資料缺失問題，以及只保留完整病患可能產生的偏誤。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-371": [
@@ -984,6 +1486,25 @@
         ],
         "citationRank": 4,
         "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q14",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q14",
+        "questionNumber": 14,
+        "question": "某醫學中心開發肺癌惡性風險預測模型，輸入包括胸部 CT影像、病歷文字與基 因檢測結果。臨床醫師指出，特定基因突變合併特定影像特徵時，惡性風險會明 顯升高。但約 4成病患未做基因檢測，模型上線後也須能為這些病患提供預測。 下列哪一項模型設計最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明資料遺漏會影響模型訓練與預測準確性，資料分布不均也可能造成特定群體預測不準確，可用來理解未做基因檢測的資料缺失問題，以及只保留完整病患可能產生的偏誤。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -1174,6 +1695,132 @@
         ],
         "citationRank": 4,
         "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-473": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q30",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q30",
+        "questionNumber": 30,
+        "question": "某銀行擬導入 AI模型自動初審個人信貸申請。為降低歧視風險，開發團隊已從訓 練資料中移除性別與年齡欄位（僅未用於訓練），但保留郵遞區號、職業類別、手 機門號使用年資等欄位。模型在驗證集上的 AUC 達0.86。初步測試顯示，模型對 保留欄位中「手機門號使用年資」給予的權重相對偏高，而此欄位與申請人年齡 存在一定的統計相關性。業務單位希望盡快上線，但依主管機關對金融業運用 AI 的公平性要求，上線前須評估模型是否對特定族群產生間接偏誤。下列做法何者 最合適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明歷史信用審核資料可能含有偏見，且最佳化整體效能可能犧牲特定群體公平性，對應本題不能只依 AUC 或既有規則一致性判斷公平的原因。"
+        ],
+        "citationRank": 6,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-474": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q30",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q30",
+        "questionNumber": 30,
+        "question": "某銀行擬導入 AI模型自動初審個人信貸申請。為降低歧視風險，開發團隊已從訓 練資料中移除性別與年齡欄位（僅未用於訓練），但保留郵遞區號、職業類別、手 機門號使用年資等欄位。模型在驗證集上的 AUC 達0.86。初步測試顯示，模型對 保留欄位中「手機門號使用年資」給予的權重相對偏高，而此欄位與申請人年齡 存在一定的統計相關性。業務單位希望盡快上線，但依主管機關對金融業運用 AI 的公平性要求，上線前須評估模型是否對特定族群產生間接偏誤。下列做法何者 最合適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明歷史信用審核資料可能含有偏見，且最佳化整體效能可能犧牲特定群體公平性，對應本題不能只依 AUC 或既有規則一致性判斷公平的原因。"
+        ],
+        "citationRank": 6,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-475": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q30",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q30",
+        "questionNumber": 30,
+        "question": "某銀行擬導入 AI模型自動初審個人信貸申請。為降低歧視風險，開發團隊已從訓 練資料中移除性別與年齡欄位（僅未用於訓練），但保留郵遞區號、職業類別、手 機門號使用年資等欄位。模型在驗證集上的 AUC 達0.86。初步測試顯示，模型對 保留欄位中「手機門號使用年資」給予的權重相對偏高，而此欄位與申請人年齡 存在一定的統計相關性。業務單位希望盡快上線，但依主管機關對金融業運用 AI 的公平性要求，上線前須評估模型是否對特定族群產生間接偏誤。下列做法何者 最合適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明歷史信用審核資料可能含有偏見，且最佳化整體效能可能犧牲特定群體公平性，對應本題不能只依 AUC 或既有規則一致性判斷公平的原因。"
+        ],
+        "citationRank": 6,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-478": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q30",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q30",
+        "questionNumber": 30,
+        "question": "某銀行擬導入 AI模型自動初審個人信貸申請。為降低歧視風險，開發團隊已從訓 練資料中移除性別與年齡欄位（僅未用於訓練），但保留郵遞區號、職業類別、手 機門號使用年資等欄位。模型在驗證集上的 AUC 達0.86。初步測試顯示，模型對 保留欄位中「手機門號使用年資」給予的權重相對偏高，而此欄位與申請人年齡 存在一定的統計相關性。業務單位希望盡快上線，但依主管機關對金融業運用 AI 的公平性要求，上線前須評估模型是否對特定族群產生間接偏誤。下列做法何者 最合適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明歷史信用審核資料可能含有偏見，且最佳化整體效能可能犧牲特定群體公平性，對應本題不能只依 AUC 或既有規則一致性判斷公平的原因。"
+        ],
+        "citationRank": 6,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-479": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q30",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q30",
+        "questionNumber": 30,
+        "question": "某銀行擬導入 AI模型自動初審個人信貸申請。為降低歧視風險，開發團隊已從訓 練資料中移除性別與年齡欄位（僅未用於訓練），但保留郵遞區號、職業類別、手 機門號使用年資等欄位。模型在驗證集上的 AUC 達0.86。初步測試顯示，模型對 保留欄位中「手機門號使用年資」給予的權重相對偏高，而此欄位與申請人年齡 存在一定的統計相關性。業務單位希望盡快上線，但依主管機關對金融業運用 AI 的公平性要求，上線前須評估模型是否對特定族群產生間接偏誤。下列做法何者 最合適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明歷史信用審核資料可能含有偏見，且最佳化整體效能可能犧牲特定群體公平性，對應本題不能只依 AUC 或既有規則一致性判斷公平的原因。"
+        ],
+        "citationRank": 6,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-482": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q30",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q30",
+        "questionNumber": 30,
+        "question": "某銀行擬導入 AI模型自動初審個人信貸申請。為降低歧視風險，開發團隊已從訓 練資料中移除性別與年齡欄位（僅未用於訓練），但保留郵遞區號、職業類別、手 機門號使用年資等欄位。模型在驗證集上的 AUC 達0.86。初步測試顯示，模型對 保留欄位中「手機門號使用年資」給予的權重相對偏高，而此欄位與申請人年齡 存在一定的統計相關性。業務單位希望盡快上線，但依主管機關對金融業運用 AI 的公平性要求，上線前須評估模型是否對特定族群產生間接偏誤。下列做法何者 最合適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明歷史信用審核資料可能含有偏見，且最佳化整體效能可能犧牲特定群體公平性，對應本題不能只依 AUC 或既有規則一致性判斷公平的原因。"
+        ],
+        "citationRank": 6,
+        "citationBlockCount": 6,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -1762,6 +2409,48 @@
         ],
         "citationRank": 6,
         "citationBlockCount": 9,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-556": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q45",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q45",
+        "questionNumber": 45,
+        "question": "某產險公司的 LLM 客服每日約10萬次呼叫，分析顯示約 40%的提問措辭不同但 詢問內容相同（如「理賠要準備什麼文件」與「申請理賠需要哪些資料」），且保 單條款每季更新一次。團隊希望在不降低回答品質的前提下降低 API 費用，下列 作法何者最合適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 AI 專案應以業務需求為出發點，並透過降低成本或提升效率創造價值，支持依重複提問的實際特性選擇節費方案。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-558": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q45",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q45",
+        "questionNumber": 45,
+        "question": "某產險公司的 LLM 客服每日約10萬次呼叫，分析顯示約 40%的提問措辭不同但 詢問內容相同（如「理賠要準備什麼文件」與「申請理賠需要哪些資料」），且保 單條款每季更新一次。團隊希望在不降低回答品質的前提下降低 API 費用，下列 作法何者最合適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 AI 專案應以業務需求為出發點，並透過降低成本或提升效率創造價值，支持依重複提問的實際特性選擇節費方案。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
       }

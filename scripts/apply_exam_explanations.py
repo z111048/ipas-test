@@ -16,6 +16,10 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parents[1]
 
 QUESTION_OVERRIDES: dict[str, str] = {
+    'mid_1152_s2_q39': "語意檢索系統以餘弦相似度比較兩個文字嵌入向量，執行下列程式後輸出為何？\nimport numpy as np\n\na = np.array([1, 0, 1])\nb = np.array([1, 1, 1])\ncos = a.dot(b) / (np.linalg.norm(a) * np.linalg.norm(b))\nprint(round(cos, 3))",
+    'mid_1152_s2_q40': "某影音串流平台想預測哪些會員可能在下個月取消訂閱，因此要建立一個會員流失預測模型。資料分析師需要先把 App 的原始觀看紀錄整理成以會員為單位的分析資料表，作為模型的輸入特徵。相關資料如下。請問程式執行完畢後，下列關於 final_df 的描述何者正確？\nuser_info（全體註冊會員）：\nuser_id | plan\nU1 | 標準\nU2 | 進階\nU3 | 標準\nU4 | 進階\nuser_logs（App 原始觀看紀錄，每開啟一次影片產生一筆，含非會員的免費試看紀錄）：\nuser_id | log_date | watch_minutes\nU1 | 10/01 | 30\nU1 | 10/01 | 20\nU1 | 10/03 | 10\nU2 | 10/02 | 40\nU5 | 10/02 | 15\n分析師撰寫的程式碼如下：",
+    'mid_1152_s2_q41': "若 OrderID 代表唯一訂單，執行下列去重程式後 clean_df['OrderID'].tolist() 的結果為何？\nimport pandas as pd\n\ndf = pd.DataFrame({\n    'OrderID': [101, 101, 102, 103],\n    'Amount': [300, 300, 450, 520]\n})\nclean_df = df.drop_duplicates(subset=['OrderID'], keep='first')\nprint(clean_df['OrderID'].tolist())",
+    'mid_1152_s2_q44': "團隊後續將實驗擴充為三組（Control、Treatment_A、Treatment_B），並撰寫下列程式碼進行兩兩比較。團隊希望將「三次比較中至少有一次誤判為顯著」的機率控制在 5%以內：\n第一個 print 的執行結果：\n[0.038, 0.0122, 0.6651]\n請問程式碼中 ______ 處填入下列何者，最能正確達成團隊的目標？",
     'mid_1151_s3_q46': '參考下圖資料處理，下列哪一項描述組合正確？\n描述A：x_train, x_test 將影像範圍壓縮到 0~31 範圍\n描述B：x_train, x_test 資料轉換可以增加模型的泛化能力\n描述C：x_train, x_test 資料轉換結果相當於 z-score 標準化\n描述D：資料轉換目的是避免梯度爆炸或梯度消失\n描述E：y_train 將 label 轉換為獨熱編碼（One-hot Encoding）\n描述F：y_train 適合輸出層使用 softmax 函數',
     'mid_1151_s3_q47': '參考下圖建立模型結果，下列哪一項描述組合正確？\n描述A：區塊1 layers.Input(shape=(32, 32, 3)) 主要目的是進行資料標準化\n描述B：區塊1 layers.Conv2D(32, kernel_size=(3,3), padding="same", activation="relu") 考慮輸入為(32,32,3)，則輸出 shape 為(32,32,3)\n描述C：區塊1 layers.BatchNormalization() 放在 Conv2D 之後可以減少梯度消失或爆炸\n描述D：區塊2 layers.Dropout(0.25) 可以隨機將 25% 神經元輸出設定為 1\n描述E：區塊3 layers.Dropout(0.25) 可以減少過度擬合（Overfitting）\n描述F：區塊4 Flatten 層的作用是將 3D 特徵圖展開為平面 1D 向量',
 }
@@ -39,6 +43,15 @@ SOURCE_ISSUES: dict[tuple[str, str, str], dict[str, str]] = {
             '原題未提供足以排除(A)的額外條件，因此答案具有歧義。'
         ),
     },
+}
+
+# 選項在 PDF 裡含行內公式小圖（√dₖ、H₁ 下標）或整段是程式碼圖，表格文字層取不到或錯位；
+# 2026-11-30 逐頁目視後由這裡覆蓋（程式碼本體見 annotate_exam_code_images.py 的選項圖）。
+OPTION_OVERRIDES: dict[str, dict[str, str]] = {
+    'mid_1152_s2_q9': {"A": "H₀：p新 － p舊 ＝ 0；H₁：p新 － p舊 ≠ 0", "B": "H₀：p新 － p舊 ＜ 0.5%；H₁：p新 － p舊 ≥ 0.5%", "C": "H₀：p新 － p舊 ≤ 0；H₁：p新 － p舊 ＞ 0", "D": "H₀：p新 － p舊 ≥ 0.5%；H₁：p新 － p舊 ＜ 0.5%"},
+    'mid_1152_s2_q41': {"A": "[101, 101, 102, 103]", "B": "[101, 102, 103]", "C": "[102, 103]", "D": "[101, 102]"},
+    'mid_1152_s3_q13': {"A": "先將Query 與 Key的點積分數除以 √dₖ，再對每個Query對各 Key的分數進行 Softmax，最後對 Value加權彙整", "B": "先對每個Query 對各Key的點積分數進行 Softmax，再除以 √dₖ，最後對Value 加權彙整", "C": "先將Query 與Key的點積分數除以 √dₖ，再對每個Key對各Query 的分數進行 Softmax，最後對 Value 加權彙整", "D": "先將Query 與Key的點積分數除以 √dₖ，再對每個Value的特徵維度進行 Softmax，最後對 Value加權彙整"},
+    'mid_1152_s3_q44': {"A": "見下方選項 A 程式碼", "B": "見下方選項 B 程式碼", "C": "見下方選項 C 程式碼", "D": "見下方選項 D 程式碼"},
 }
 
 EXPLANATIONS = {
@@ -81,13 +94,15 @@ EXPLANATIONS = {
 'mid_1141_s3_q50': 'matplotlib 的格式字串中，`b-` 代表藍色實線、`r--` 代表紅色虛線。對照執行結果的圖例，Training Loss 是藍色實線、Validation Loss 是紅色虛線，因此空格1應填 `"b-"`（敘述 A 正確）、空格2應填 `"r--"`（敘述 D 正確）。(B) 空格2並非 `b--`；(C) 空格1並非 `r-`；(E) 由圖可見訓練損失自 0.65 持續下降到約 0.40，驗證損失則在約 0.45 附近就趨於平坦，是訓練損失下降得更明顯（並出現輕微過擬合），敘述反了。',
 }
 
-_ALL_IDS = set(EXPLANATIONS) | set(QUESTION_OVERRIDES)
+_ALL_IDS = set(EXPLANATIONS) | set(QUESTION_OVERRIDES) | set(OPTION_OVERRIDES)
 TARGETS = (
     ('初級', 'sample', 'sample_exam.json', 'sample_'),
     ('中級', 'mid_1141_s2', 'mock_mid_1141_s2.json', 'mid_1141_s2'),
     ('中級', 'mid_1141_s3', 'mock_mid_1141_s3.json', 'mid_1141_s3'),
     ('中級', 'mid_1151_s2', 'mock_mid_1151_s2.json', 'mid_1151_s2'),
     ('中級', 'mid_1151_s3', 'mock_mid_1151_s3.json', 'mid_1151_s3'),
+    ('中級', 'mid_1152_s2', 'mock_mid_1152_s2.json', 'mid_1152_s2'),
+    ('中級', 'mid_1152_s3', 'mock_mid_1152_s3.json', 'mid_1152_s3'),
 )
 
 
@@ -110,6 +125,10 @@ def apply_to_file(path: Path, ids: list[str], level: str, exam_key: str) -> int:
         stem = QUESTION_OVERRIDES.get(qid)
         if stem and question.get('question') != stem:
             question['question'] = stem
+            changed += 1
+        options = OPTION_OVERRIDES.get(qid)
+        if options and question.get('options') != options:
+            question['options'] = dict(options)
             changed += 1
         if issue and question.get('source_issue') != issue:
             question['source_issue'] = issue

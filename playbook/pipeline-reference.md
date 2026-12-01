@@ -264,7 +264,7 @@ python3 scripts/verify_question_answers.py --run-dir ... --only-flagged --thresh
 有序圖片 path／SHA-256／byte length，legacy／stale／缺圖 cache 一律重問。分流看
 `wrong_consensus`（答錯票一致才可能是答案真的錯）；
 歷史校準集曾有 771 題（含當時 100 題 legacy duplicate aliases）；現行 production 契約是
-16 份／815 題（2026-10-31）。兩者的校準數據與圖片題過濾，見 `playbook/07-question-generation.md` §4a。
+21 份／1065 題（2026-12-01）。兩者的校準數據與圖片題過濾，見 `playbook/07-question-generation.md` §4a。
 
 `export_guide_sections.py` 讀的是**當下**的 canonical `guide/subject{N}_guide.json`；
 重跑 `parse_guides.py` 或 Track B 補強後要一併重跑它。每份輸出記錄 canonical SHA，
@@ -323,17 +323,17 @@ uv run python3 scripts/annotate_exam_code_images.py --level 初級  # 程式碼�
 uv run python3 scripts/annotate_exam_code_images.py --level 中級
 uv run python3 scripts/apply_exam_explanations.py --level 初級    # 人工解析（parse 會覆寫成「正確答案為(X)。」）
 uv run python3 scripts/apply_exam_explanations.py --level 中級
-python3 scripts/verify_exam_ocr_repairs.py                        # 16 卷／815 題 production＋direct-view gate
+python3 scripts/verify_exam_ocr_repairs.py                        # 21 卷／1065 題 production＋direct-view gate
 python3 scripts/export_resource_summary.py
 python3 scripts/verify_data_alignment.py --level 初級
 python3 scripts/verify_data_alignment.py --level 中級
 uv run python tests/run_all.py                           # 發佈前 21 項 release gate
 
 # 選用：Vision cache 是 gitignored 稽核 sidecar；parse_exams_v2 不讀它，不能拿這步當正式題庫刷新。
-# Fresh checkout 是 0/815；本機可能只有部分 coverage。verified overlay 只供未來升級實驗。
+# Fresh checkout 是 0/1065；本機可能只有部分 coverage。verified overlay 只供未來升級實驗。
 uv run python3 scripts/gemini_exam_vision_extract.py --level 中級 --key mid_1141_s2 [--dry-run]
 python3 scripts/reconcile_exam_vision_sidecar.py --level all --output /tmp/exam-vision-verified.json
-python3 scripts/reconcile_exam_vision_sidecar.py --level all --promotion-gate # 必須 815/815；未滿時預期 exit 1
+python3 scripts/reconcile_exam_vision_sidecar.py --level all --promotion-gate # 必須 1065/1065；未滿時預期 exit 1
 
 # 選用：Claude API 出題 / 補 card 欄位
 uv run python3 scripts/generate_questions.py --level 初級 --subject 1
@@ -419,7 +419,7 @@ python3 scripts/verify_glossary_terms.py --self-test
 # 練習題的概念標註（章節練習 411 ＋ 指引練習 179＝590 題；官方考卷走 --source exam）
 python3 scripts/assign_question_topics.py --source practice --models glm-5.2 --batch-size 8
 python3 scripts/assign_question_topics.py --source practice --models glm-5.2 \
-    --verify-all --verify-model qwen3.5:397b        # 驗收模型不可與指派模型相同
+    --verify-all --verify-model kimi-k2.6           # 不可與指派模型相同；qwen3.5:397b 12/01 已下架
 # → data/topics/practice_question_topics.json（committed）
 
 # 併成前端資料（無 API 花費、可隨時重跑、輸出確定性）
@@ -566,7 +566,7 @@ Pipeline 跑完後：
     ——「本輪造成的退化」要是 0，`chapter_id` 失效要是 0。2026-08-07 的基準是
     179 題 `guide_exercises` 全數在引用頁逐字命中。
 13. 自動測試在 `tests/`；**發佈前一律跑** `uv run python tests/run_all.py`（21 項：build、兩級 alignment、
-    audit、Track A 169＋3＋3／Track B 78／考題 815 題 OCR gate、實務學習門檻、Playwright 端對端與版面檢查），
+    audit、Track A 169＋3＋3／Track B 78／考題 1065 題 OCR gate、實務學習門檻、Playwright 端對端與版面檢查），
     動執行時行為或 OCR 三軌也要跑。完整清單與邊界以 `tests/README.md` 為準。
 
 > 教訓 2026-08-07：比對中文 PDF 文字時只正規化其中一邊，會全部落空。根因：全形標點與

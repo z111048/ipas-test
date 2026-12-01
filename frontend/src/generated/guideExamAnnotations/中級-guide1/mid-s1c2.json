@@ -2,9 +2,9 @@
   "guideKey": "中級-guide1",
   "nodeId": "mid-s1c2",
   "stats": {
-    "questions": 28,
-    "guideBlocks": 67,
-    "annotations": 109
+    "questions": 44,
+    "guideBlocks": 79,
+    "annotations": 154
   },
   "blocks": {
     "block-15": [
@@ -82,6 +82,44 @@
         ],
         "citationRank": 3,
         "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q5",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q5",
+        "questionNumber": 5,
+        "question": "某數位病理團隊開發 AI輔助腫瘤分級系統，需計算切片中每顆細胞核的數量，並 量測每顆細胞核的面積與形狀。實際切片中，細胞核經常相互接觸、邊界相連。 現有模型能將所有細胞核像素正確標為同一類別，但無法得到上述量測結果。下 列哪一種調整最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：語意分割不分個體，說明現有模型無法逐顆量測；Mask R-CNN以遮罩做實例分割，可逐顆標註；對照分類、偵測、分割任務差異，助排除他項"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q6",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q6",
+        "questionNumber": 6,
+        "question": "某醫院規劃導入 AI輔助判讀乳房 X光攝影，但影像解析度極高，以原圖直接推 論會導致院內 GPU顯示記憶體（VRAM）不足。醫師要求不可降低解析度，以免 遺漏微小鈣化點，並須在整張影像上標出每個可疑病灶位置供醫師複核；依院內 規定，病患影像不得傳出醫院，短期內也無預算採購更高階的 GPU。下列哪一種 規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：物件偵測須標出病灶位置，不是輸出平均機率的分類結果；高解析度影像推論的運算與記憶體負荷大，須設法控管"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -213,6 +251,27 @@
         "prominence": "secondary"
       }
     ],
+    "block-35": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q7",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q7",
+        "questionNumber": 7,
+        "question": "某農業科技公司以 ViT（Vision Transformer）分析衛星影像判別作物種類。目前輸 入影像為 512×512，以16×16切塊。為辨識面積更小的田區，團隊計畫將輸入改 為 1024×1024，切塊大小與模型架構不變。改版後，每張影像中 token 之間兩兩計 算注意力分數的運算量，約為原本的幾倍？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 ViT 採用與自然語言處理相似的 Transformer 架構處理影像，支持將 Transformer 的自注意力概念應用於本題影像分析。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
     "block-36": [
       {
         "id": "mid_1141_s1:mid_1141_s1_q38",
@@ -253,6 +312,25 @@
         "citationBlockCount": 3,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q18",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q18",
+        "questionNumber": 18,
+        "question": "某零售集團規劃兩項 AI應用：甲、員工輸入「紅色格紋短袖襯衫」等文字，即可 在數十萬張未標註的商品圖庫中找出相符圖片；乙、為新上架商品圖自動生成描 述，並回答顧客對圖片內容的提問（如「這件有口袋嗎？」）。下列模型選用組合 何者最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 Stable Diffusion 主要用於文字生成圖像、影像編輯與風格變換，可據此判斷其與乙的圖片描述及問答需求不符。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-38": [
@@ -273,6 +351,25 @@
         ],
         "citationRank": 3,
         "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q18",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q18",
+        "questionNumber": 18,
+        "question": "某零售集團規劃兩項 AI應用：甲、員工輸入「紅色格紋短袖襯衫」等文字，即可 在數十萬張未標註的商品圖庫中找出相符圖片；乙、為新上架商品圖自動生成描 述，並回答顧客對圖片內容的提問（如「這件有口袋嗎？」）。下列模型選用組合 何者最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 Stable Diffusion 主要用於文字生成圖像、影像編輯與風格變換，可據此判斷其與乙的圖片描述及問答需求不符。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -353,6 +450,44 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q5",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q5",
+        "questionNumber": 5,
+        "question": "某數位病理團隊開發 AI輔助腫瘤分級系統，需計算切片中每顆細胞核的數量，並 量測每顆細胞核的面積與形狀。實際切片中，細胞核經常相互接觸、邊界相連。 現有模型能將所有細胞核像素正確標為同一類別，但無法得到上述量測結果。下 列哪一種調整最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "實例分割區分同類別個體，可逐顆分離細胞核；實例分割以像素遮罩加實例ID，逐顆輸出遮罩"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
+        "supplement": false,
+        "prominence": "primary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q6",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q6",
+        "questionNumber": 6,
+        "question": "某醫院規劃導入 AI輔助判讀乳房 X光攝影，但影像解析度極高，以原圖直接推 論會導致院內 GPU顯示記憶體（VRAM）不足。醫師要求不可降低解析度，以免 遺漏微小鈣化點，並須在整張影像上標出每個可疑病灶位置供醫師複核；依院內 規定，病患影像不得傳出醫院，短期內也無預算採購更高階的 GPU。下列哪一種 規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：此處提到影像分類提供整張影像的類別，而物件偵測標示物件位置與類別，可用來理解本題為何必須保留病灶座標，不能只平均異常機率。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-51": [
@@ -374,6 +509,88 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q25",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q25",
+        "questionNumber": 25,
+        "question": "某醫療 AI公司以主動學習（Active Learning）搭配人機協作建置皮膚病灶分類模 型，由模型挑選不確定樣本交給醫師標註後再回訓。稽核發現，不同醫師對邊界 型病灶的標註結果差異很大，回訓後模型表現反而不穩定。若要提升人類回饋資 料的可靠性，同時保留主動學習挑選高資訊量樣本的機制，下列作法何者最合 適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：主動學習挑出困難樣本交人工標註。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-52": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q25",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q25",
+        "questionNumber": 25,
+        "question": "某醫療 AI公司以主動學習（Active Learning）搭配人機協作建置皮膚病灶分類模 型，由模型挑選不確定樣本交給醫師標註後再回訓。稽核發現，不同醫師對邊界 型病灶的標註結果差異很大，回訓後模型表現反而不穩定。若要提升人類回饋資 料的可靠性，同時保留主動學習挑選高資訊量樣本的機制，下列作法何者最合 適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "建立標註準則可確保標註一致性與準確性。；定期審查與雙重標註能監控品質、降低不一致。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
+        "supplement": false,
+        "prominence": "primary"
+      }
+    ],
+    "block-53": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q25",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q25",
+        "questionNumber": 25,
+        "question": "某醫療 AI公司以主動學習（Active Learning）搭配人機協作建置皮膚病灶分類模 型，由模型挑選不確定樣本交給醫師標註後再回訓。稽核發現，不同醫師對邊界 型病灶的標註結果差異很大，回訓後模型表現反而不穩定。若要提升人類回饋資 料的可靠性，同時保留主動學習挑選高資訊量樣本的機制，下列作法何者最合 適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明主動學習選擇具挑戰性的樣本進行標註，並要求建立統一標註準則、定期審查及品質控制，支持保留困難樣本並改善標註流程的作法。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-55": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q25",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q25",
+        "questionNumber": 25,
+        "question": "某醫療 AI公司以主動學習（Active Learning）搭配人機協作建置皮膚病灶分類模 型，由模型挑選不確定樣本交給醫師標註後再回訓。稽核發現，不同醫師對邊界 型病灶的標註結果差異很大，回訓後模型表現反而不穩定。若要提升人類回饋資 料的可靠性，同時保留主動學習挑選高資訊量樣本的機制，下列作法何者最合 適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "建立標註準則可確保標註一致性與準確性。；定期審查與雙重標註能監控品質、降低不一致。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
+        "supplement": false,
+        "prominence": "primary"
       }
     ],
     "block-59": [
@@ -414,6 +631,25 @@
         "citationBlockCount": 1,
         "supplement": false,
         "prominence": "primary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q9",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q9",
+        "questionNumber": 9,
+        "question": "某面板廠以 AI進行AOI瑕疵檢測，但刮痕、壞點等瑕疵類型每類不到 50張，模 型對這些類別的召回率偏低。團隊希望擴充訓練資料，新增影像須細節清晰、接 近真實產線影像，並呈現現有樣本中沒有的瑕疵形態；已確認僅靠幾何與亮度變 換無法涵蓋這些新形態，且團隊無足夠資料從頭訓練生成模型。下列哪一種作法 最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明翻轉、旋轉、裁剪等資料擴增有助於改善泛化及對抗過擬合，也強調排除低品質與標註錯誤的影像，可用於理解傳統擴增的用途及合成影像品質審查的重要性。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-60": [
@@ -456,6 +692,25 @@
         "citationBlockCount": 4,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q9",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q9",
+        "questionNumber": 9,
+        "question": "某面板廠以 AI進行AOI瑕疵檢測，但刮痕、壞點等瑕疵類型每類不到 50張，模 型對這些類別的召回率偏低。團隊希望擴充訓練資料，新增影像須細節清晰、接 近真實產線影像，並呈現現有樣本中沒有的瑕疵形態；已確認僅靠幾何與亮度變 換無法涵蓋這些新形態，且團隊無足夠資料從頭訓練生成模型。下列哪一種作法 最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明翻轉、旋轉、裁剪等資料擴增有助於改善泛化及對抗過擬合，也強調排除低品質與標註錯誤的影像，可用於理解傳統擴增的用途及合成影像品質審查的重要性。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-62": [
@@ -474,6 +729,67 @@
           "補充：說明資料抽樣與類別不平衡的關聯，以及類別數量分布對訓練準確性與穩定性的影響；可支持從資料層面改善問題的概念，但未直接介紹 SMOTE。"
         ],
         "citationRank": 5,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q19",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q19",
+        "questionNumber": 19,
+        "question": "某農業團隊建立病蟲害二元分類模型，原始獨立樣本中陽性（Positive）僅占 3%，且資料無時間或個體重複。團隊規劃運用合成少數類過採樣技術（SMOTE）處 理資料不平衡問題，並要求最終評估結果能真實反映實際場域的病蟲害發生比 例。下列資料處理與驗證流程何者最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：分層抽樣可維持類別比例，支持先分層切割再處理。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-63": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q34",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q34",
+        "questionNumber": 34,
+        "question": "某零售集團規劃兩項應用：甲、顧客上傳商品照片，系統依外觀相似程度排序列 出店內商品；乙、預測各門市下月銷量，除歷史銷售外，還需同時處理促銷折 扣、節慶、店型與區域等多項特徵。下列技術組合何者最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明圖像可轉換為嵌入向量，並界定影像分類是將影像歸入預定類別，可用來理解商品相似度檢索與分類的差異。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-65": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q42",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q42",
+        "questionNumber": 42,
+        "question": "某電商平台訓練商品圖片自動貼標模型，每張圖片可能同時具有「洋裝」、「碎 花」、「長袖」等 1至5個標籤。模型輸出層採用 softmax，並將輸出機率超過 0.5 的類別作為該圖片的標籤。測試發現，只有單一標籤的商品表現良好，但具有多 個標籤的商品經常漏標，而且標籤越多，每個正確標籤的輸出機率就越低。下列 哪一項調整最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明影像分類可將一張影像歸類為一個或多個類別，對應本題商品圖片同時具有多個標籤的任務需求。"
+        ],
+        "citationRank": 3,
         "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
@@ -496,6 +812,65 @@
         ],
         "citationRank": 4,
         "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q34",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q34",
+        "questionNumber": 34,
+        "question": "某零售集團規劃兩項應用：甲、顧客上傳商品照片，系統依外觀相似程度排序列 出店內商品；乙、預測各門市下月銷量，除歷史銷售外，還需同時處理促銷折 扣、節慶、店型與區域等多項特徵。下列技術組合何者最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：分辨影像分類與相似檢索的差異"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q42",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q42",
+        "questionNumber": 42,
+        "question": "某電商平台訓練商品圖片自動貼標模型，每張圖片可能同時具有「洋裝」、「碎 花」、「長袖」等 1至5個標籤。模型輸出層採用 softmax，並將輸出機率超過 0.5 的類別作為該圖片的標籤。測試發現，只有單一標籤的商品表現良好，但具有多 個標籤的商品經常漏標，而且標籤越多，每個正確標籤的輸出機率就越低。下列 哪一項調整最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明影像分類可將一張影像歸類為一個或多個類別，對應本題商品圖片同時具有多個標籤的任務需求。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-67": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q34",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q34",
+        "questionNumber": 34,
+        "question": "某零售集團規劃兩項應用：甲、顧客上傳商品照片，系統依外觀相似程度排序列 出店內商品；乙、預測各門市下月銷量，除歷史銷售外，還需同時處理促銷折 扣、節慶、店型與區域等多項特徵。下列技術組合何者最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明圖像可轉換為嵌入向量，並界定影像分類是將影像歸入預定類別，可用來理解商品相似度檢索與分類的差異。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -641,6 +1016,25 @@
         "citationBlockCount": 6,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q32",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q32",
+        "questionNumber": 32,
+        "question": "某物流公司要以影像辨識包裹外箱是否出現撕裂、明顯凹陷或穿孔的破損情形， 但僅有約 2,000 張標註影像。工程師採用 ImageNet 預訓練的卷積神經網路 （CNN）進行遷移學習，需決定哪些層要凍結、哪些層要微調。依卷積層 （Convolutional Layer）在網路中擷取特徵的特性，下列作法何者最合理？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：CNN 能學到邊緣、紋理等通用特徵，有助理解。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-74": [
@@ -699,6 +1093,25 @@
         ],
         "citationRank": 4,
         "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q42",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q42",
+        "questionNumber": 42,
+        "question": "某電商平台訓練商品圖片自動貼標模型，每張圖片可能同時具有「洋裝」、「碎 花」、「長袖」等 1至5個標籤。模型輸出層採用 softmax，並將輸出機率超過 0.5 的類別作為該圖片的標籤。測試發現，只有單一標籤的商品表現良好，但具有多 個標籤的商品經常漏標，而且標籤越多，每個正確標籤的輸出機率就越低。下列 哪一項調整最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 CNN 的分類架構與常見 softmax 輸出層，可作為理解本題原始模型設計及調整輸出方式的基礎。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 3,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -778,6 +1191,25 @@
           "補充：說明卷積層生成特徵圖、池化層降維、全連結層整合特徵進行分類，以及 Softmax 將輸出轉為類別機率的角色，可用來理解展平操作所在的位置。"
         ],
         "citationRank": 4,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q32",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q32",
+        "questionNumber": 32,
+        "question": "某物流公司要以影像辨識包裹外箱是否出現撕裂、明顯凹陷或穿孔的破損情形， 但僅有約 2,000 張標註影像。工程師採用 ImageNet 預訓練的卷積神經網路 （CNN）進行遷移學習，需決定哪些層要凍結、哪些層要微調。依卷積層 （Convolutional Layer）在網路中擷取特徵的特性，下列作法何者最合理？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 CNN 可學習邊緣與紋理、卷積層負責提取局部特徵、全連接層負責分類，並指出小型資料集容易過擬合，支持保留既有特徵並控制微調範圍的判斷。"
+        ],
+        "citationRank": 3,
         "citationBlockCount": 4,
         "supplement": true,
         "prominence": "secondary"
@@ -943,6 +1375,44 @@
         "citationBlockCount": 6,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q32",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q32",
+        "questionNumber": 32,
+        "question": "某物流公司要以影像辨識包裹外箱是否出現撕裂、明顯凹陷或穿孔的破損情形， 但僅有約 2,000 張標註影像。工程師採用 ImageNet 預訓練的卷積神經網路 （CNN）進行遷移學習，需決定哪些層要凍結、哪些層要微調。依卷積層 （Convolutional Layer）在網路中擷取特徵的特性，下列作法何者最合理？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 CNN 可學習邊緣與紋理、卷積層負責提取局部特徵、全連接層負責分類，並指出小型資料集容易過擬合，支持保留既有特徵並控制微調範圍的判斷。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q42",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q42",
+        "questionNumber": 42,
+        "question": "某電商平台訓練商品圖片自動貼標模型，每張圖片可能同時具有「洋裝」、「碎 花」、「長袖」等 1至5個標籤。模型輸出層採用 softmax，並將輸出機率超過 0.5 的類別作為該圖片的標籤。測試發現，只有單一標籤的商品表現良好，但具有多 個標籤的商品經常漏標，而且標籤越多，每個正確標籤的輸出機率就越低。下列 哪一項調整最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 CNN 的分類架構與常見 softmax 輸出層，可作為理解本題原始模型設計及調整輸出方式的基礎。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-79": [
@@ -1041,6 +1511,44 @@
         "citationBlockCount": 6,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q42",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q42",
+        "questionNumber": 42,
+        "question": "某電商平台訓練商品圖片自動貼標模型，每張圖片可能同時具有「洋裝」、「碎 花」、「長袖」等 1至5個標籤。模型輸出層採用 softmax，並將輸出機率超過 0.5 的類別作為該圖片的標籤。測試發現，只有單一標籤的商品表現良好，但具有多 個標籤的商品經常漏標，而且標籤越多，每個正確標籤的輸出機率就越低。下列 哪一項調整最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 CNN 的分類架構與常見 softmax 輸出層，可作為理解本題原始模型設計及調整輸出方式的基礎。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q41",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q41",
+        "questionNumber": 41,
+        "question": "logits = model(X) 輸出張量的形狀（shape）為何？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：輸出層為每個類別產生機率，可推得三分類有3個輸出。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-81": [
@@ -1100,6 +1608,25 @@
         "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q32",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q32",
+        "questionNumber": 32,
+        "question": "某物流公司要以影像辨識包裹外箱是否出現撕裂、明顯凹陷或穿孔的破損情形， 但僅有約 2,000 張標註影像。工程師採用 ImageNet 預訓練的卷積神經網路 （CNN）進行遷移學習，需決定哪些層要凍結、哪些層要微調。依卷積層 （Convolutional Layer）在網路中擷取特徵的特性，下列作法何者最合理？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 CNN 可學習邊緣與紋理、卷積層負責提取局部特徵、全連接層負責分類，並指出小型資料集容易過擬合，支持保留既有特徵並控制微調範圍的判斷。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-82": [
@@ -1157,6 +1684,25 @@
         ],
         "citationRank": 6,
         "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q32",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q32",
+        "questionNumber": 32,
+        "question": "某物流公司要以影像辨識包裹外箱是否出現撕裂、明顯凹陷或穿孔的破損情形， 但僅有約 2,000 張標註影像。工程師採用 ImageNet 預訓練的卷積神經網路 （CNN）進行遷移學習，需決定哪些層要凍結、哪些層要微調。依卷積層 （Convolutional Layer）在網路中擷取特徵的特性，下列作法何者最合理？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 CNN 可學習邊緣與紋理、卷積層負責提取局部特徵、全連接層負責分類，並指出小型資料集容易過擬合，支持保留既有特徵並控制微調範圍的判斷。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -1571,6 +2117,25 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q5",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q5",
+        "questionNumber": 5,
+        "question": "某數位病理團隊開發 AI輔助腫瘤分級系統，需計算切片中每顆細胞核的數量，並 量測每顆細胞核的面積與形狀。實際切片中，細胞核經常相互接觸、邊界相連。 現有模型能將所有細胞核像素正確標為同一類別，但無法得到上述量測結果。下 列哪一種調整最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明影像分割的像素級分類，以及語意分割不區分同類別中不同實例的限制，可解釋現有模型為何無法直接完成逐顆細胞核量測。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-103": [
@@ -1630,6 +2195,25 @@
         "citationBlockCount": 3,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q5",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q5",
+        "questionNumber": 5,
+        "question": "某數位病理團隊開發 AI輔助腫瘤分級系統，需計算切片中每顆細胞核的數量，並 量測每顆細胞核的面積與形狀。實際切片中，細胞核經常相互接觸、邊界相連。 現有模型能將所有細胞核像素正確標為同一類別，但無法得到上述量測結果。下 列哪一種調整最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：語意分割不分個體，說明現有模型無法逐顆量測；Mask R-CNN以遮罩做實例分割，可逐顆標註；對照分類、偵測、分割任務差異，助排除他項"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-104": [
@@ -1670,6 +2254,25 @@
         "citationBlockCount": 2,
         "supplement": false,
         "prominence": "primary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q5",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q5",
+        "questionNumber": 5,
+        "question": "某數位病理團隊開發 AI輔助腫瘤分級系統，需計算切片中每顆細胞核的數量，並 量測每顆細胞核的面積與形狀。實際切片中，細胞核經常相互接觸、邊界相連。 現有模型能將所有細胞核像素正確標為同一類別，但無法得到上述量測結果。下 列哪一種調整最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "實例分割區分同類別個體，可逐顆分離細胞核；實例分割以像素遮罩加實例ID，逐顆輸出遮罩"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
+        "supplement": false,
+        "prominence": "primary"
       }
     ],
     "block-105": [
@@ -1686,6 +2289,27 @@
         "confidence": "high",
         "reasons": [
           "補充：說明語意分割不區分同類個體，故不適用。；說明實例分割兼具檢測與語意分割，能細緻分割。；物件偵測重在定位與分類，未達像素級遮罩。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-111": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q5",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q5",
+        "questionNumber": 5,
+        "question": "某數位病理團隊開發 AI輔助腫瘤分級系統，需計算切片中每顆細胞核的數量，並 量測每顆細胞核的面積與形狀。實際切片中，細胞核經常相互接觸、邊界相連。 現有模型能將所有細胞核像素正確標為同一類別，但無法得到上述量測結果。下 列哪一種調整最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：語意分割不分個體，說明現有模型無法逐顆量測；Mask R-CNN以遮罩做實例分割，可逐顆標註；對照分類、偵測、分割任務差異，助排除他項"
         ],
         "citationRank": 2,
         "citationBlockCount": 3,
@@ -1821,6 +2445,25 @@
         ],
         "citationRank": 2,
         "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q27",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q27",
+        "questionNumber": 27,
+        "question": "某港口團隊評估貨櫃偵測模型。固定交併比門檻（IoU Threshold）為0.5，同一 類別同一張影像中有 1個真實框（Ground Truth）及2個預測框，信心分數分別 為0.9與0.8，且兩預測框與該真實框的 IoU皆為0.7。採信心分數降序排列及一 對一配對原則，第二個預測框（信心分數 0.8）應如何計入精確率–召回率 （Precision–Recall）統計？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明IoU門檻判定預測成敗，助理解設定。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -2062,6 +2705,48 @@
         "prominence": "secondary"
       }
     ],
+    "block-197": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q25",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q25",
+        "questionNumber": 25,
+        "question": "某醫療 AI公司以主動學習（Active Learning）搭配人機協作建置皮膚病灶分類模 型，由模型挑選不確定樣本交給醫師標註後再回訓。稽核發現，不同醫師對邊界 型病灶的標註結果差異很大，回訓後模型表現反而不穩定。若要提升人類回饋資 料的可靠性，同時保留主動學習挑選高資訊量樣本的機制，下列作法何者最合 適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：此處提到人工標註中的主觀認知或偏見可能造成結果不一致，說明單靠投票整合意見仍不足以消除標註偏誤。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-198": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q19",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q19",
+        "questionNumber": 19,
+        "question": "某電力公司評估導入 AI系統，分析無人機拍攝的輸電鐵塔影像，自動找出零件鏽 蝕與破損。供應商僅提供實驗室準確率，但尚未證明逆光、陰雨天候及不同無人 機相機下的效能，也沒有模型版本復原（Rollback）流程。若要判斷能否進入正式 採購試辦，下列哪一種驗證規劃最能提供決策依據？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明拍攝條件差異可能影響泛化能力，並介紹漏檢風險、資料增強與多維度評估指標，支持使用真實巡檢影像檢查不同條件下的辨識表現。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
     "block-199": [
       {
         "id": "mid_1151_s1:mid_1151_s1_q8",
@@ -2076,6 +2761,25 @@
         "confidence": "high",
         "reasons": [
           "補充：說明誤檢與漏檢的實務影響，並列出 AUC、精確度及召回率等評估指標，支持以多維度衡量醫療分類模型效能。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q23",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q23",
+        "questionNumber": 23,
+        "question": "某金融機構已上線 AI 詐欺偵測模型，新模型離線測試的召回率（Recall）較高， 但誤報率（FPR）也略有上升。由於誤報會增加人工審核量，而漏報可能造成交 易損失，團隊希望在不立即全面替換現行模型的情況下，利用真實交易確認新模 型的整體效益，再決定是否正式切換。下列哪一種規劃最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明誤檢與漏檢的不同實務影響，並提出以多維度指標評估模型可靠度，支持本題同時衡量誤報與漏報的判斷。"
         ],
         "citationRank": 3,
         "citationBlockCount": 4,
@@ -2102,6 +2806,25 @@
         "citationBlockCount": 4,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q23",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q23",
+        "questionNumber": 23,
+        "question": "某金融機構已上線 AI 詐欺偵測模型，新模型離線測試的召回率（Recall）較高， 但誤報率（FPR）也略有上升。由於誤報會增加人工審核量，而漏報可能造成交 易損失，團隊希望在不立即全面替換現行模型的情況下，利用真實交易確認新模 型的整體效益，再決定是否正式切換。下列哪一種規劃最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明誤檢與漏檢的不同實務影響，並提出以多維度指標評估模型可靠度，支持本題同時衡量誤報與漏報的判斷。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-201": [
@@ -2118,6 +2841,44 @@
         "confidence": "high",
         "reasons": [
           "補充：說明誤檢與漏檢的實務影響，並列出 AUC、精確度及召回率等評估指標，支持以多維度衡量醫療分類模型效能。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q19",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q19",
+        "questionNumber": 19,
+        "question": "某電力公司評估導入 AI系統，分析無人機拍攝的輸電鐵塔影像，自動找出零件鏽 蝕與破損。供應商僅提供實驗室準確率，但尚未證明逆光、陰雨天候及不同無人 機相機下的效能，也沒有模型版本復原（Rollback）流程。若要判斷能否進入正式 採購試辦，下列哪一種驗證規劃最能提供決策依據？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明拍攝條件差異可能影響泛化能力，並介紹漏檢風險、資料增強與多維度評估指標，支持使用真實巡檢影像檢查不同條件下的辨識表現。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q23",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q23",
+        "questionNumber": 23,
+        "question": "某金融機構已上線 AI 詐欺偵測模型，新模型離線測試的召回率（Recall）較高， 但誤報率（FPR）也略有上升。由於誤報會增加人工審核量，而漏報可能造成交 易損失，團隊希望在不立即全面替換現行模型的情況下，利用真實交易確認新模 型的整體效益，再決定是否正式切換。下列哪一種規劃最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明誤檢與漏檢的不同實務影響，並提出以多維度指標評估模型可靠度，支持本題同時衡量誤報與漏報的判斷。"
         ],
         "citationRank": 3,
         "citationBlockCount": 4,
@@ -2165,6 +2926,46 @@
         "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q30",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q30",
+        "questionNumber": 30,
+        "question": "某銀行擬導入 AI模型自動初審個人信貸申請。為降低歧視風險，開發團隊已從訓 練資料中移除性別與年齡欄位（僅未用於訓練），但保留郵遞區號、職業類別、手 機門號使用年資等欄位。模型在驗證集上的 AUC 達0.86。初步測試顯示，模型對 保留欄位中「手機門號使用年資」給予的權重相對偏高，而此欄位與申請人年齡 存在一定的統計相關性。業務單位希望盡快上線，但依主管機關對金融業運用 AI 的公平性要求，上線前須評估模型是否對特定族群產生間接偏誤。下列做法何者 最合適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：偏見診斷須分族群分析模型行為，即分組比較核准結果。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-204": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q19",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q19",
+        "questionNumber": 19,
+        "question": "某電力公司評估導入 AI系統，分析無人機拍攝的輸電鐵塔影像，自動找出零件鏽 蝕與破損。供應商僅提供實驗室準確率，但尚未證明逆光、陰雨天候及不同無人 機相機下的效能，也沒有模型版本復原（Rollback）流程。若要判斷能否進入正式 採購試辦，下列哪一種驗證規劃最能提供決策依據？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明拍攝條件差異可能影響泛化能力，並介紹漏檢風險、資料增強與多維度評估指標，支持使用真實巡檢影像檢查不同條件下的辨識表現。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-205": [
@@ -2181,6 +2982,44 @@
         "confidence": "high",
         "reasons": [
           "補充：說明誤檢與漏檢的實務影響，並列出 AUC、精確度及召回率等評估指標，支持以多維度衡量醫療分類模型效能。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q19",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q19",
+        "questionNumber": 19,
+        "question": "某電力公司評估導入 AI系統，分析無人機拍攝的輸電鐵塔影像，自動找出零件鏽 蝕與破損。供應商僅提供實驗室準確率，但尚未證明逆光、陰雨天候及不同無人 機相機下的效能，也沒有模型版本復原（Rollback）流程。若要判斷能否進入正式 採購試辦，下列哪一種驗證規劃最能提供決策依據？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明拍攝條件差異可能影響泛化能力，並介紹漏檢風險、資料增強與多維度評估指標，支持使用真實巡檢影像檢查不同條件下的辨識表現。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q23",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q23",
+        "questionNumber": 23,
+        "question": "某金融機構已上線 AI 詐欺偵測模型，新模型離線測試的召回率（Recall）較高， 但誤報率（FPR）也略有上升。由於誤報會增加人工審核量，而漏報可能造成交 易損失，團隊希望在不立即全面替換現行模型的情況下，利用真實交易確認新模 型的整體效益，再決定是否正式切換。下列哪一種規劃最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明誤檢與漏檢的不同實務影響，並提出以多維度指標評估模型可靠度，支持本題同時衡量誤報與漏報的判斷。"
         ],
         "citationRank": 3,
         "citationBlockCount": 4,
@@ -2247,6 +3086,46 @@
         ],
         "citationRank": 3,
         "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q6",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q6",
+        "questionNumber": 6,
+        "question": "某醫院規劃導入 AI輔助判讀乳房 X光攝影，但影像解析度極高，以原圖直接推 論會導致院內 GPU顯示記憶體（VRAM）不足。醫師要求不可降低解析度，以免 遺漏微小鈣化點，並須在整張影像上標出每個可疑病灶位置供醫師複核；依院內 規定，病患影像不得傳出醫院，短期內也無預算採購更高階的 GPU。下列哪一種 規劃最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：物件偵測須標出病灶位置，不是輸出平均機率的分類結果；高解析度影像推論的運算與記憶體負荷大，須設法控管"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-212": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q48",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q48",
+        "questionNumber": 48,
+        "question": "某物流中心以容器（Container）部署包裹影像辨識服務，測試與正式環境的部署 設定都指定映像標籤（Image Tag）vision:latest，各節點（Node）若已有同名映像 （Image）就直接使用本地快取；開發團隊一天內可能推送（Push）多次新映像。 某次更新後，測試環境已能辨識新增的包裹類別，正式環境卻仍輸出舊版類別， 重新啟動服務後結果不變。若要解決並避免此類問題，下列何者最適當？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：版本管理不嚴謹會導致推論結果不一致"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
       }

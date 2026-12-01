@@ -2,11 +2,32 @@
   "guideKey": "中級-guide3",
   "nodeId": "mid-s3c2",
   "stats": {
-    "questions": 7,
-    "guideBlocks": 25,
-    "annotations": 34
+    "questions": 11,
+    "guideBlocks": 33,
+    "annotations": 47
   },
   "blocks": {
+    "block-9": [
+      {
+        "id": "mid_1152_s2:mid_1152_s2_q39",
+        "examKey": "mid_1152_s2",
+        "examLabel": "科目二 公告試題（115年第二次）",
+        "examTitle": "中級科目二 公告試題：大數據處理分析與應用（115年第二次）",
+        "route": "/exam/mid_1152_s2",
+        "questionId": "mid_1152_s2_q39",
+        "questionNumber": 39,
+        "question": "語意檢索系統以餘弦相似度比較兩個文字嵌入向量，執行下列程式後輸出為何？\nimport numpy as np\n\na = np.array([1, 0, 1])\nb = np.array([1, 1, 1])\ncos = a.dot(b) / (np.linalg.norm(a) * np.linalg.norm(b))\nprint(round(cos, 3))",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明餘弦相似度衡量兩向量同方向的對應程度。；點積的意義為投影與相似度，有助理解分子。；向量具方向與大小，可連結相似度的方向比較。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
     "block-11": [
       {
         "id": "mid_1141_s3:mid_1141_s3_q40",
@@ -44,6 +65,105 @@
         "referenceQuestionId": "exam3_q40",
         "reasons": [
           "補充：點積主題直接對應題目運算，惟未列出公式；說明點積衡量向量方向對應程度"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s2:mid_1152_s2_q39",
+        "examKey": "mid_1152_s2",
+        "examLabel": "科目二 公告試題（115年第二次）",
+        "examTitle": "中級科目二 公告試題：大數據處理分析與應用（115年第二次）",
+        "route": "/exam/mid_1152_s2",
+        "questionId": "mid_1152_s2_q39",
+        "questionNumber": 39,
+        "question": "語意檢索系統以餘弦相似度比較兩個文字嵌入向量，執行下列程式後輸出為何？\nimport numpy as np\n\na = np.array([1, 0, 1])\nb = np.array([1, 1, 1])\ncos = a.dot(b) / (np.linalg.norm(a) * np.linalg.norm(b))\nprint(round(cos, 3))",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明餘弦相似度衡量兩向量同方向的對應程度。；點積的意義為投影與相似度，有助理解分子。；向量具方向與大小，可連結相似度的方向比較。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-13": [
+      {
+        "id": "mid_1152_s2:mid_1152_s2_q39",
+        "examKey": "mid_1152_s2",
+        "examLabel": "科目二 公告試題（115年第二次）",
+        "examTitle": "中級科目二 公告試題：大數據處理分析與應用（115年第二次）",
+        "route": "/exam/mid_1152_s2",
+        "questionId": "mid_1152_s2_q39",
+        "questionNumber": 39,
+        "question": "語意檢索系統以餘弦相似度比較兩個文字嵌入向量，執行下列程式後輸出為何？\nimport numpy as np\n\na = np.array([1, 0, 1])\nb = np.array([1, 1, 1])\ncos = a.dot(b) / (np.linalg.norm(a) * np.linalg.norm(b))\nprint(round(cos, 3))",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明餘弦相似度衡量兩向量同方向的對應程度。；點積的意義為投影與相似度，有助理解分子。；向量具方向與大小，可連結相似度的方向比較。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q5",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q5",
+        "questionNumber": 5,
+        "question": "某共享單車業者將各站點一天中 24個時段的平均租借次數組成向量，用於尋找需 求型態相似的站點。系統以向量內積（Inner Product）排序，卻經常優先選出總 租借量較大的站點，其尖峰時段未必與目標站點相近。團隊希望比較各站點的時 段需求型態，且任一站點租借次數全部等比例增加時，不影響相似度排序結果。 已確認各向量皆非零，下列哪一項調整最符合需求？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：L2 範數衡量向量長度，為正規化基礎。；內積代表投影與相似度，適合比較方向。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-16": [
+      {
+        "id": "mid_1152_s2:mid_1152_s2_q39",
+        "examKey": "mid_1152_s2",
+        "examLabel": "科目二 公告試題（115年第二次）",
+        "examTitle": "中級科目二 公告試題：大數據處理分析與應用（115年第二次）",
+        "route": "/exam/mid_1152_s2",
+        "questionId": "mid_1152_s2_q39",
+        "questionNumber": 39,
+        "question": "語意檢索系統以餘弦相似度比較兩個文字嵌入向量，執行下列程式後輸出為何？\nimport numpy as np\n\na = np.array([1, 0, 1])\nb = np.array([1, 1, 1])\ncos = a.dot(b) / (np.linalg.norm(a) * np.linalg.norm(b))\nprint(round(cos, 3))",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "範數可用來計算向量長度，正是公式的分母。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": false,
+        "prominence": "primary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q5",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q5",
+        "questionNumber": 5,
+        "question": "某共享單車業者將各站點一天中 24個時段的平均租借次數組成向量，用於尋找需 求型態相似的站點。系統以向量內積（Inner Product）排序，卻經常優先選出總 租借量較大的站點，其尖峰時段未必與目標站點相近。團隊希望比較各站點的時 段需求型態，且任一站點租借次數全部等比例增加時，不影響相似度排序結果。 已確認各向量皆非零，下列哪一項調整最符合需求？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：L2 範數衡量向量長度，為正規化基礎。；內積代表投影與相似度，適合比較方向。"
         ],
         "citationRank": 1,
         "citationBlockCount": 2,
@@ -282,6 +402,27 @@
         "prominence": "secondary"
       }
     ],
+    "block-56": [
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q3",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q3",
+        "questionNumber": 3,
+        "question": "某影音串流平台欲對 1,000萬名使用者與 300個行為特徵的資料集進行 PCA降 維。資料科學家若先計算 300×300的共變異數矩陣（Covariance Matrix）再進行 特徵分解，常因數值精度問題產生誤差。工程師改為將特徵均值歸零後，對資料 矩陣直接執行截斷式 SVD（Truncated SVD）。關於此做法，下列敘述何者正確？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 PCA 透過最大化資料變異量的正交向量基底，將原始資料映射至主成分空間，支持主成分方向與降維投影的解釋。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
     "block-60": [
       {
         "id": "mid_1151_s3:mid_1151_s3_q3",
@@ -345,6 +486,27 @@
         "prominence": "secondary"
       }
     ],
+    "block-83": [
+      {
+        "id": "mid_1152_s2:mid_1152_s2_q27",
+        "examKey": "mid_1152_s2",
+        "examLabel": "科目二 公告試題（115年第二次）",
+        "examTitle": "中級科目二 公告試題：大數據處理分析與應用（115年第二次）",
+        "route": "/exam/mid_1152_s2",
+        "questionId": "mid_1152_s2_q27",
+        "questionNumber": 27,
+        "question": "某銀行以 30項客戶財務與還款行為特徵建置授信風險模型，歷史資料已標註「正 常、逾期、呆帳」3類。風控團隊希望先將特徵降維再訓練分類器，用於每日新進 件的自動評分；同時在風控儀表板上，以一張二維散布圖呈現3類客戶是否明顯 分開。下列哪一種作法最合適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "指出LDA最大化類間差異，適合分類與區隔類別。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": false,
+        "prominence": "primary"
+      }
+    ],
     "block-86": [
       {
         "id": "mid_1151_s2:mid_1151_s2_q16",
@@ -364,6 +526,25 @@
         "citationBlockCount": 1,
         "supplement": false,
         "prominence": "primary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q3",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q3",
+        "questionNumber": 3,
+        "question": "某影音串流平台欲對 1,000萬名使用者與 300個行為特徵的資料集進行 PCA降 維。資料科學家若先計算 300×300的共變異數矩陣（Covariance Matrix）再進行 特徵分解，常因數值精度問題產生誤差。工程師改為將特徵均值歸零後，對資料 矩陣直接執行截斷式 SVD（Truncated SVD）。關於此做法，下列敘述何者正確？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 SVD 可應用於非方陣，並列出 X＝UΣVᵀ 的分解形式與左奇異向量的樣本方向意義，可用來辨別各矩陣的角色並排除方陣限制的誤解。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-87": [
@@ -385,6 +566,88 @@
         "citationBlockCount": 3,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q3",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q3",
+        "questionNumber": 3,
+        "question": "某影音串流平台欲對 1,000萬名使用者與 300個行為特徵的資料集進行 PCA降 維。資料科學家若先計算 300×300的共變異數矩陣（Covariance Matrix）再進行 特徵分解，常因數值精度問題產生誤差。工程師改為將特徵均值歸零後，對資料 矩陣直接執行截斷式 SVD（Truncated SVD）。關於此做法，下列敘述何者正確？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：給出SVD分解式，助理解奇異向量與原矩陣的關係。；顯示奇異值矩陣可為矩形，助排除SVD僅限方陣。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-88": [
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q3",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q3",
+        "questionNumber": 3,
+        "question": "某影音串流平台欲對 1,000萬名使用者與 300個行為特徵的資料集進行 PCA降 維。資料科學家若先計算 300×300的共變異數矩陣（Covariance Matrix）再進行 特徵分解，常因數值精度問題產生誤差。工程師改為將特徵均值歸零後，對資料 矩陣直接執行截斷式 SVD（Truncated SVD）。關於此做法，下列敘述何者正確？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 SVD 可應用於非方陣，並列出 X＝UΣVᵀ 的分解形式與左奇異向量的樣本方向意義，可用來辨別各矩陣的角色並排除方陣限制的誤解。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-89": [
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q3",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q3",
+        "questionNumber": 3,
+        "question": "某影音串流平台欲對 1,000萬名使用者與 300個行為特徵的資料集進行 PCA降 維。資料科學家若先計算 300×300的共變異數矩陣（Covariance Matrix）再進行 特徵分解，常因數值精度問題產生誤差。工程師改為將特徵均值歸零後，對資料 矩陣直接執行截斷式 SVD（Truncated SVD）。關於此做法，下列敘述何者正確？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：給出SVD分解式，助理解奇異向量與原矩陣的關係。；顯示奇異值矩陣可為矩形，助排除SVD僅限方陣。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-90": [
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q3",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q3",
+        "questionNumber": 3,
+        "question": "某影音串流平台欲對 1,000萬名使用者與 300個行為特徵的資料集進行 PCA降 維。資料科學家若先計算 300×300的共變異數矩陣（Covariance Matrix）再進行 特徵分解，常因數值精度問題產生誤差。工程師改為將特徵均值歸零後，對資料 矩陣直接執行截斷式 SVD（Truncated SVD）。關於此做法，下列敘述何者正確？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "說明右奇異向量對應特徵方向，可直接支持選項D。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": false,
+        "prominence": "primary"
       }
     ],
     "block-94": [

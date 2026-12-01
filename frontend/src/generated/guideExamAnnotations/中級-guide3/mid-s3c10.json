@@ -2,9 +2,9 @@
   "guideKey": "中級-guide3",
   "nodeId": "mid-s3c10",
   "stats": {
-    "questions": 46,
-    "guideBlocks": 116,
-    "annotations": 191
+    "questions": 68,
+    "guideBlocks": 134,
+    "annotations": 245
   },
   "blocks": {
     "block-3": [
@@ -411,6 +411,44 @@
         "citationBlockCount": 1,
         "supplement": false,
         "prominence": "primary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q30",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q30",
+        "questionNumber": 30,
+        "question": "某語音辨識模型的架構與資料固定。訓練後段，訓練與驗證損失皆在低值附近小 幅反覆震盪，梯度數值有限，且兩者差距未持續擴大。團隊希望從目前權重繼續 訓練，改善細部收斂品質。下列調整何者最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：學習率決定每次參數更新幅度，是調整收斂步伐的核心。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q32",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q32",
+        "questionNumber": 32,
+        "question": "某電商以XGBoost 預測顧客是否回購，原設定學習率（learning_rate）為0.3、 最大訓練輪數（n_estimators）為200，驗證集 AUC在第60輪達到最高後下降。 工程師僅將學習率降為 0.03，最後數十輪仍呈上升趨勢，最終驗證集 AUC低於原 設定的最佳值。團隊希望比較兩種學習率在適當訓練輪數下的表現，下列哪一項 作法最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：學習率決定每次更新幅度，較小者需更多輪次"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-27": [
@@ -508,6 +546,82 @@
         "citationBlockCount": 5,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q14",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q14",
+        "questionNumber": 14,
+        "question": "某客服中心團隊開發輕量意圖分類模型，工程師以 NumPy自行實作兩層神經網 路。訓練過程中發現損失（Loss）持續不變，進行程式除錯時確認：梯度 （Gradient）數值有限且非零、學習率（Learning Rate）設定為正值，且更新函 式回傳的數值確實與更新前不同；然而，在下一批資料進行前向傳播時，檢查模 型實際使用的參數，發現其數值仍未改變。下列哪一種修正方式最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率控制參數更新幅度，且過高可能造成震盪與訓練不穩定，可用來理解提高學習率無法解決更新結果未寫回模型的問題。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 7,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q20",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q20",
+        "questionNumber": 20,
+        "question": "某保險公司以多輪客服對話微調開源大型語言模型，系統提示含約 1,500tokens 的保單條款，max_length 設為2048且超過時由右截斷（Right Truncation）。團 隊改為僅對客服回覆計算損失（其餘標示為-100）後，訓練損失偶爾出現 NaN；檢 查發現NaN僅出現在含長對話樣本的批次，且出現前梯度範數並無異常。下列哪 一項作法最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率過高可能造成參數更新過大、震盪與梯度爆炸，有助區分學習率引起的不穩定，以及本題由截斷與標籤遮罩引起的損失計算問題。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q30",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q30",
+        "questionNumber": 30,
+        "question": "某語音辨識模型的架構與資料固定。訓練後段，訓練與驗證損失皆在低值附近小 幅反覆震盪，梯度數值有限，且兩者差距未持續擴大。團隊希望從目前權重繼續 訓練，改善細部收斂品質。下列調整何者最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率大小如何影響更新幅度與震盪，並指出訓練後期降低學習率有助於收斂至更佳的參數區域，直接支持選項 A。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q45",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q45",
+        "questionNumber": 45,
+        "question": "訓練共進行num_epochs 個 epoch，並使用線性 warmup的學習率排程器。程式中 每次呼叫optimizer.step()後，都會緊接著呼叫一次 scheduler.step()： 為使學習率在訓練結束時恰好線性衰減至 0，空格處應填入下列何者？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率控制更新幅度，並指出訓練後期降低學習率有助於收斂，支持本題以排程器配合實際訓練進度調整學習率的觀念。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-28": [
@@ -584,6 +698,63 @@
         ],
         "citationRank": 5,
         "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q14",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q14",
+        "questionNumber": 14,
+        "question": "某客服中心團隊開發輕量意圖分類模型，工程師以 NumPy自行實作兩層神經網 路。訓練過程中發現損失（Loss）持續不變，進行程式除錯時確認：梯度 （Gradient）數值有限且非零、學習率（Learning Rate）設定為正值，且更新函 式回傳的數值確實與更新前不同；然而，在下一批資料進行前向傳播時，檢查模 型實際使用的參數，發現其數值仍未改變。下列哪一種修正方式最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率控制參數更新幅度，且過高可能造成震盪與訓練不穩定，可用來理解提高學習率無法解決更新結果未寫回模型的問題。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 7,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q20",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q20",
+        "questionNumber": 20,
+        "question": "某保險公司以多輪客服對話微調開源大型語言模型，系統提示含約 1,500tokens 的保單條款，max_length 設為2048且超過時由右截斷（Right Truncation）。團 隊改為僅對客服回覆計算損失（其餘標示為-100）後，訓練損失偶爾出現 NaN；檢 查發現NaN僅出現在含長對話樣本的批次，且出現前梯度範數並無異常。下列哪 一項作法最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率過高可能造成參數更新過大、震盪與梯度爆炸，有助區分學習率引起的不穩定，以及本題由截斷與標籤遮罩引起的損失計算問題。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q30",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q30",
+        "questionNumber": 30,
+        "question": "某語音辨識模型的架構與資料固定。訓練後段，訓練與驗證損失皆在低值附近小 幅反覆震盪，梯度數值有限，且兩者差距未持續擴大。團隊希望從目前權重繼續 訓練，改善細部收斂品質。下列調整何者最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率大小如何影響更新幅度與震盪，並指出訓練後期降低學習率有助於收斂至更佳的參數區域，直接支持選項 A。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -683,6 +854,63 @@
         "citationBlockCount": 5,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q14",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q14",
+        "questionNumber": 14,
+        "question": "某客服中心團隊開發輕量意圖分類模型，工程師以 NumPy自行實作兩層神經網 路。訓練過程中發現損失（Loss）持續不變，進行程式除錯時確認：梯度 （Gradient）數值有限且非零、學習率（Learning Rate）設定為正值，且更新函 式回傳的數值確實與更新前不同；然而，在下一批資料進行前向傳播時，檢查模 型實際使用的參數，發現其數值仍未改變。下列哪一種修正方式最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率控制參數更新幅度，且過高可能造成震盪與訓練不穩定，可用來理解提高學習率無法解決更新結果未寫回模型的問題。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 7,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q20",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q20",
+        "questionNumber": 20,
+        "question": "某保險公司以多輪客服對話微調開源大型語言模型，系統提示含約 1,500tokens 的保單條款，max_length 設為2048且超過時由右截斷（Right Truncation）。團 隊改為僅對客服回覆計算損失（其餘標示為-100）後，訓練損失偶爾出現 NaN；檢 查發現NaN僅出現在含長對話樣本的批次，且出現前梯度範數並無異常。下列哪 一項作法最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率過高可能造成參數更新過大、震盪與梯度爆炸，有助區分學習率引起的不穩定，以及本題由截斷與標籤遮罩引起的損失計算問題。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q30",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q30",
+        "questionNumber": 30,
+        "question": "某語音辨識模型的架構與資料固定。訓練後段，訓練與驗證損失皆在低值附近小 幅反覆震盪，梯度數值有限，且兩者差距未持續擴大。團隊希望從目前權重繼續 訓練，改善細部收斂品質。下列調整何者最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率大小如何影響更新幅度與震盪，並指出訓練後期降低學習率有助於收斂至更佳的參數區域，直接支持選項 A。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-30": [
@@ -740,6 +968,44 @@
         ],
         "citationRank": 4,
         "citationBlockCount": 10,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q14",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q14",
+        "questionNumber": 14,
+        "question": "某客服中心團隊開發輕量意圖分類模型，工程師以 NumPy自行實作兩層神經網 路。訓練過程中發現損失（Loss）持續不變，進行程式除錯時確認：梯度 （Gradient）數值有限且非零、學習率（Learning Rate）設定為正值，且更新函 式回傳的數值確實與更新前不同；然而，在下一批資料進行前向傳播時，檢查模 型實際使用的參數，發現其數值仍未改變。下列哪一種修正方式最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率控制參數更新幅度，且過高可能造成震盪與訓練不穩定，可用來理解提高學習率無法解決更新結果未寫回模型的問題。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 7,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q30",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q30",
+        "questionNumber": 30,
+        "question": "某語音辨識模型的架構與資料固定。訓練後段，訓練與驗證損失皆在低值附近小 幅反覆震盪，梯度數值有限，且兩者差距未持續擴大。團隊希望從目前權重繼續 訓練，改善細部收斂品質。下列調整何者最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率大小如何影響更新幅度與震盪，並指出訓練後期降低學習率有助於收斂至更佳的參數區域，直接支持選項 A。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -820,6 +1086,44 @@
         "citationBlockCount": 10,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q14",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q14",
+        "questionNumber": 14,
+        "question": "某客服中心團隊開發輕量意圖分類模型，工程師以 NumPy自行實作兩層神經網 路。訓練過程中發現損失（Loss）持續不變，進行程式除錯時確認：梯度 （Gradient）數值有限且非零、學習率（Learning Rate）設定為正值，且更新函 式回傳的數值確實與更新前不同；然而，在下一批資料進行前向傳播時，檢查模 型實際使用的參數，發現其數值仍未改變。下列哪一種修正方式最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率控制參數更新幅度，且過高可能造成震盪與訓練不穩定，可用來理解提高學習率無法解決更新結果未寫回模型的問題。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 7,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q30",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q30",
+        "questionNumber": 30,
+        "question": "某語音辨識模型的架構與資料固定。訓練後段，訓練與驗證損失皆在低值附近小 幅反覆震盪，梯度數值有限，且兩者差距未持續擴大。團隊希望從目前權重繼續 訓練，改善細部收斂品質。下列調整何者最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率大小如何影響更新幅度與震盪，並指出訓練後期降低學習率有助於收斂至更佳的參數區域，直接支持選項 A。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-32": [
@@ -898,6 +1202,44 @@
         "citationBlockCount": 10,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q30",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q30",
+        "questionNumber": 30,
+        "question": "某語音辨識模型的架構與資料固定。訓練後段，訓練與驗證損失皆在低值附近小 幅反覆震盪，梯度數值有限，且兩者差距未持續擴大。團隊希望從目前權重繼續 訓練，改善細部收斂品質。下列調整何者最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率大小如何影響更新幅度與震盪，並指出訓練後期降低學習率有助於收斂至更佳的參數區域，直接支持選項 A。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q45",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q45",
+        "questionNumber": 45,
+        "question": "訓練共進行num_epochs 個 epoch，並使用線性 warmup的學習率排程器。程式中 每次呼叫optimizer.step()後，都會緊接著呼叫一次 scheduler.step()： 為使學習率在訓練結束時恰好線性衰減至 0，空格處應填入下列何者？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率控制更新幅度，並指出訓練後期降低學習率有助於收斂，支持本題以排程器配合實際訓練進度調整學習率的觀念。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-34": [
@@ -938,6 +1280,44 @@
         "citationBlockCount": 5,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q14",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q14",
+        "questionNumber": 14,
+        "question": "某客服中心團隊開發輕量意圖分類模型，工程師以 NumPy自行實作兩層神經網 路。訓練過程中發現損失（Loss）持續不變，進行程式除錯時確認：梯度 （Gradient）數值有限且非零、學習率（Learning Rate）設定為正值，且更新函 式回傳的數值確實與更新前不同；然而，在下一批資料進行前向傳播時，檢查模 型實際使用的參數，發現其數值仍未改變。下列哪一種修正方式最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率控制參數更新幅度，且過高可能造成震盪與訓練不穩定，可用來理解提高學習率無法解決更新結果未寫回模型的問題。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 7,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q20",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q20",
+        "questionNumber": 20,
+        "question": "某保險公司以多輪客服對話微調開源大型語言模型，系統提示含約 1,500tokens 的保單條款，max_length 設為2048且超過時由右截斷（Right Truncation）。團 隊改為僅對客服回覆計算損失（其餘標示為-100）後，訓練損失偶爾出現 NaN；檢 查發現NaN僅出現在含長對話樣本的批次，且出現前梯度範數並無異常。下列哪 一項作法最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率過高可能造成參數更新過大、震盪與梯度爆炸，有助區分學習率引起的不穩定，以及本題由截斷與標籤遮罩引起的損失計算問題。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-35": [
@@ -975,6 +1355,44 @@
           "補充：支持參數更新幅度與學習率相關，以及過大更新可能造成震盪、發散與梯度爆炸的說明。"
         ],
         "citationRank": 5,
+        "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q14",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q14",
+        "questionNumber": 14,
+        "question": "某客服中心團隊開發輕量意圖分類模型，工程師以 NumPy自行實作兩層神經網 路。訓練過程中發現損失（Loss）持續不變，進行程式除錯時確認：梯度 （Gradient）數值有限且非零、學習率（Learning Rate）設定為正值，且更新函 式回傳的數值確實與更新前不同；然而，在下一批資料進行前向傳播時，檢查模 型實際使用的參數，發現其數值仍未改變。下列哪一種修正方式最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率控制參數更新幅度，且過高可能造成震盪與訓練不穩定，可用來理解提高學習率無法解決更新結果未寫回模型的問題。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 7,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q20",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q20",
+        "questionNumber": 20,
+        "question": "某保險公司以多輪客服對話微調開源大型語言模型，系統提示含約 1,500tokens 的保單條款，max_length 設為2048且超過時由右截斷（Right Truncation）。團 隊改為僅對客服回覆計算損失（其餘標示為-100）後，訓練損失偶爾出現 NaN；檢 查發現NaN僅出現在含長對話樣本的批次，且出現前梯度範數並無異常。下列哪 一項作法最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明學習率過高可能造成參數更新過大、震盪與梯度爆炸，有助區分學習率引起的不穩定，以及本題由截斷與標籤遮罩引起的損失計算問題。"
+        ],
+        "citationRank": 4,
         "citationBlockCount": 5,
         "supplement": true,
         "prominence": "secondary"
@@ -1037,6 +1455,46 @@
         ],
         "citationRank": 4,
         "citationBlockCount": 10,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-44": [
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q20",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q20",
+        "questionNumber": 20,
+        "question": "某保險公司以多輪客服對話微調開源大型語言模型，系統提示含約 1,500tokens 的保單條款，max_length 設為2048且超過時由右截斷（Right Truncation）。團 隊改為僅對客服回覆計算損失（其餘標示為-100）後，訓練損失偶爾出現 NaN；檢 查發現NaN僅出現在含長對話樣本的批次，且出現前梯度範數並無異常。下列哪 一項作法最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：批次組成影響損失計算，助理解NaN僅見特定批次"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q44",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q44",
+        "questionNumber": 44,
+        "question": "目標是讓每一次執行 optimizer.step() 時，參數的.grad在數學上等於「單次送入 64 筆資料並計算平均損失」所得到的梯度。下列哪一段程式能達成此目標？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：批次大小即單次反向傳播所見樣本數，助算有效批次。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -1118,6 +1576,25 @@
         ],
         "citationRank": 2,
         "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q45",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q45",
+        "questionNumber": 45,
+        "question": "訓練共進行num_epochs 個 epoch，並使用線性 warmup的學習率排程器。程式中 每次呼叫optimizer.step()後，都會緊接著呼叫一次 scheduler.step()： 為使學習率在訓練結束時恰好線性衰減至 0，空格處應填入下列何者？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：批次大小影響更新頻率，有助理解步數與批次數關係。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -1453,6 +1930,48 @@
         "prominence": "secondary"
       }
     ],
+    "block-77": [
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q17",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q17",
+        "questionNumber": 17,
+        "question": "訓練深度神經網路時，工程師觀察到損失值偶爾突增、梯度異常增大，且不同批 次之間的訓練表現波動明顯，因此評估導入梯度裁剪（Gradient Clipping）與批 次正規化（Batch Normalization，BN）。關於這兩項技術的功能與限制，下列敘 述哪些正確？ I、梯度裁剪透過限制梯度的大小或範數，可降低梯度爆炸造成過大參數更新的風 險。 II、BN在訓練時利用批次統計量正規化中間表示，通常有助於提升訓練穩定性與 收斂速度。 III、梯度裁剪限制反向傳播時的梯度幅度，因此可同時避免梯度爆炸與梯度消失 問題。 IV、BN可能具有一定的正則化效果，但是否仍需搭配 Dropout，應依模型表現與 驗證結果判斷。",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明梯度爆炸與消失是深層網路常見訓練問題。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-79": [
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q17",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q17",
+        "questionNumber": 17,
+        "question": "訓練深度神經網路時，工程師觀察到損失值偶爾突增、梯度異常增大，且不同批 次之間的訓練表現波動明顯，因此評估導入梯度裁剪（Gradient Clipping）與批 次正規化（Batch Normalization，BN）。關於這兩項技術的功能與限制，下列敘 述哪些正確？ I、梯度裁剪透過限制梯度的大小或範數，可降低梯度爆炸造成過大參數更新的風 險。 II、BN在訓練時利用批次統計量正規化中間表示，通常有助於提升訓練穩定性與 收斂速度。 III、梯度裁剪限制反向傳播時的梯度幅度，因此可同時避免梯度爆炸與梯度消失 問題。 IV、BN可能具有一定的正則化效果，但是否仍需搭配 Dropout，應依模型表現與 驗證結果判斷。",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明深層網路可能出現梯度消失或梯度爆炸，並提及適當初始化、批次正規化與殘差連接等設計，有助於理解不同梯度問題需要對應的處理方法。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
     "block-80": [
       {
         "id": "mid_1151_s3:mid_1151_s3_q17",
@@ -1470,6 +1989,46 @@
         ],
         "citationRank": 2,
         "citationBlockCount": 1,
+        "supplement": false,
+        "prominence": "primary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q17",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q17",
+        "questionNumber": 17,
+        "question": "訓練深度神經網路時，工程師觀察到損失值偶爾突增、梯度異常增大，且不同批 次之間的訓練表現波動明顯，因此評估導入梯度裁剪（Gradient Clipping）與批 次正規化（Batch Normalization，BN）。關於這兩項技術的功能與限制，下列敘 述哪些正確？ I、梯度裁剪透過限制梯度的大小或範數，可降低梯度爆炸造成過大參數更新的風 險。 II、BN在訓練時利用批次統計量正規化中間表示，通常有助於提升訓練穩定性與 收斂速度。 III、梯度裁剪限制反向傳播時的梯度幅度，因此可同時避免梯度爆炸與梯度消失 問題。 IV、BN可能具有一定的正則化效果，但是否仍需搭配 Dropout，應依模型表現與 驗證結果判斷。",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明深層網路可能出現梯度消失或梯度爆炸，並提及適當初始化、批次正規化與殘差連接等設計，有助於理解不同梯度問題需要對應的處理方法。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-82": [
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q29",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q29",
+        "questionNumber": 29,
+        "question": "某工具機廠以卷積神經網路（CNN）進行主軸異常聲音分類，訓練資料約 4,000段 音訊，訓練集與驗證集由同一批音訊依類別分層隨機切分。團隊將網路層數由 3 層加深為12層，在相同訓練預算下，訓練錯誤率由 8%降至1%，驗證錯誤率卻由 10%升至18%，且驗證損失（Validation Loss）在第15個epoch後持續上升。下 列診斷與下一步處置何者最合適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "指出容量過大會過擬合、缺乏泛化，支撐診斷。；說明正則化可限制複雜度、避免過擬合。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
         "supplement": false,
         "prominence": "primary"
       }
@@ -1575,6 +2134,25 @@
         ],
         "citationRank": 5,
         "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q40",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q40",
+        "questionNumber": 40,
+        "question": "以下部分程式碼展示資料載入與處理，關於深度學習中常用的激活函數 （Activation Functions）之敘述，下列何者正確？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：介紹常見激活函數用途，助理解各選項"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -1721,6 +2299,27 @@
         "prominence": "secondary"
       }
     ],
+    "block-129": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q42",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q42",
+        "questionNumber": 42,
+        "question": "某電商平台訓練商品圖片自動貼標模型，每張圖片可能同時具有「洋裝」、「碎 花」、「長袖」等 1至5個標籤。模型輸出層採用 softmax，並將輸出機率超過 0.5 的類別作為該圖片的標籤。測試發現，只有單一標籤的商品表現良好，但具有多 個標籤的商品經常漏標，而且標籤越多，每個正確標籤的輸出機率就越低。下列 哪一項調整最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "各標籤互不排斥、獨立判斷，故應改用sigmoid"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": false,
+        "prominence": "primary"
+      }
+    ],
     "block-149": [
       {
         "id": "mid_1141_s1:mid_1141_s1_q47",
@@ -1845,6 +2444,27 @@
         "prominence": "secondary"
       }
     ],
+    "block-210": [
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q6",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q6",
+        "questionNumber": 6,
+        "question": "某新創公司微調中文 Transformer進行客服工單分類。使用 Momentum 時，訓練初 期收斂速度改善，但發現所有參數仍共用相同的基礎更新尺度。改採另一優化器 （Optimizer）後，系統除了保留梯度方向的移動平均，也會依各參數近期梯度平 方的統計量調整更新幅度。依各優化器的標準形式，該優化器最可能為何？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：公式呈現一階與二階動量估計，佐證Adam。；Adagrad累積過往梯度，與近期平方統計不同。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
     "block-221": [
       {
         "id": "mid_1141_s3:mid_1141_s3_q17",
@@ -1881,6 +2501,46 @@
         ],
         "citationRank": 1,
         "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q6",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q6",
+        "questionNumber": 6,
+        "question": "某新創公司微調中文 Transformer進行客服工單分類。使用 Momentum 時，訓練初 期收斂速度改善，但發現所有參數仍共用相同的基礎更新尺度。改採另一優化器 （Optimizer）後，系統除了保留梯度方向的移動平均，也會依各參數近期梯度平 方的統計量調整更新幅度。依各優化器的標準形式，該優化器最可能為何？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "明示Adam同時計算一階與二階動量並自適應調整。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": false,
+        "prominence": "primary"
+      }
+    ],
+    "block-227": [
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q6",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q6",
+        "questionNumber": 6,
+        "question": "某新創公司微調中文 Transformer進行客服工單分類。使用 Momentum 時，訓練初 期收斂速度改善，但發現所有參數仍共用相同的基礎更新尺度。改採另一優化器 （Optimizer）後，系統除了保留梯度方向的移動平均，也會依各參數近期梯度平 方的統計量調整更新幅度。依各優化器的標準形式，該優化器最可能為何？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：公式呈現一階與二階動量估計，佐證Adam。；Adagrad累積過往梯度，與近期平方統計不同。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -2030,6 +2690,25 @@
         "citationBlockCount": 8,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q29",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q29",
+        "questionNumber": 29,
+        "question": "某工具機廠以卷積神經網路（CNN）進行主軸異常聲音分類，訓練資料約 4,000段 音訊，訓練集與驗證集由同一批音訊依類別分層隨機切分。團隊將網路層數由 3 層加深為12層，在相同訓練預算下，訓練錯誤率由 8%降至1%，驗證錯誤率卻由 10%升至18%，且驗證損失（Validation Loss）在第15個epoch後持續上升。下 列診斷與下一步處置何者最合適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "指出容量過大會過擬合、缺乏泛化，支撐診斷。；說明正則化可限制複雜度、避免過擬合。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
+        "supplement": false,
+        "prominence": "primary"
       }
     ],
     "block-264": [
@@ -2070,6 +2749,25 @@
         ],
         "citationRank": 6,
         "citationBlockCount": 8,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q29",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q29",
+        "questionNumber": 29,
+        "question": "某工具機廠以卷積神經網路（CNN）進行主軸異常聲音分類，訓練資料約 4,000段 音訊，訓練集與驗證集由同一批音訊依類別分層隨機切分。團隊將網路層數由 3 層加深為12層，在相同訓練預算下，訓練錯誤率由 8%降至1%，驗證錯誤率卻由 10%升至18%，且驗證損失（Validation Loss）在第15個epoch後持續上升。下 列診斷與下一步處置何者最合適？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：列出正則化與早停等技術，理解處置選項。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -2153,6 +2851,25 @@
         ],
         "citationRank": 6,
         "citationBlockCount": 8,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q50",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q50",
+        "questionNumber": 50,
+        "question": "依據題組程式碼，若團隊採用 Lasso 模型，要取出實際參與預測的所有特徵索引， 下列哪一行程式碼正確？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：權重變零即該特徵被剔除，可據此篩選特徵"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -2404,6 +3121,25 @@
         ],
         "citationRank": 4,
         "citationBlockCount": 7,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q11",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q11",
+        "questionNumber": 11,
+        "question": "某智慧建築團隊運用線性迴歸（Linear Regression）模型預測場域耗電量，發現 其中兩個物聯網感測特徵的相關係數高達 0.999。當重新抽樣訓練資料時，這兩個 特徵的迴歸係數出現大幅擺動與不穩定現象，但模型的總預測誤差變化不大。在 已完成特徵標準化的前提下，若團隊希望保留所有感測特徵並降低迴歸係數的不 穩定性，下列哪一種處理方式最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明高度相關特徵會讓OLS估計變得不可靠；L2只縮小權重不歸零，可保留全部感測特徵"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -2707,6 +3443,25 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q11",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q11",
+        "questionNumber": 11,
+        "question": "某智慧建築團隊運用線性迴歸（Linear Regression）模型預測場域耗電量，發現 其中兩個物聯網感測特徵的相關係數高達 0.999。當重新抽樣訓練資料時，這兩個 特徵的迴歸係數出現大幅擺動與不穩定現象，但模型的總預測誤差變化不大。在 已完成特徵標準化的前提下，若團隊希望保留所有感測特徵並降低迴歸係數的不 穩定性，下列哪一種處理方式最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明高度相關特徵會讓OLS估計變得不可靠；L2只縮小權重不歸零，可保留全部感測特徵"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-295": [
@@ -2768,6 +3523,25 @@
         ],
         "citationRank": 3,
         "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q49",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q49",
+        "questionNumber": 49,
+        "question": "執行題組程式碼後，關於 z_lasso與z_ridge的結果，下列何者正確？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：L2可防止過度稀疏，暗示Ridge不易為零。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -3306,6 +4080,46 @@
         "prominence": "secondary"
       }
     ],
+    "block-356": [
+      {
+        "id": "mid_1152_s2:mid_1152_s2_q45",
+        "examKey": "mid_1152_s2",
+        "examLabel": "科目二 公告試題（115年第二次）",
+        "examTitle": "中級科目二 公告試題：大數據處理分析與應用（115年第二次）",
+        "route": "/exam/mid_1152_s2",
+        "questionId": "mid_1152_s2_q45",
+        "questionNumber": 45,
+        "question": "hourly中2026-06-01 10:00:00 這個小時的 kwh值為何？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明重取樣概念，但非時間分組彙總。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s2:mid_1152_s2_q47",
+        "examKey": "mid_1152_s2",
+        "examLabel": "科目二 公告試題（115年第二次）",
+        "examTitle": "中級科目二 公告試題：大數據處理分析與應用（115年第二次）",
+        "route": "/exam/mid_1152_s2",
+        "questionId": "mid_1152_s2_q47",
+        "questionNumber": 47,
+        "question": "若改為「每 30 分鐘」彙總一次，程式應如何修改？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "重取樣是以固定時間區間重新彙總資料，故應選此法"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": false,
+        "prominence": "primary"
+      }
+    ],
     "block-357": [
       {
         "id": "mid_1141_s2:mid_1141_s2_q12",
@@ -3421,6 +4235,27 @@
           "補充：說明類別不平衡會使模型偏向多數類。"
         ],
         "citationRank": 4,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-358": [
+      {
+        "id": "mid_1152_s2:mid_1152_s2_q29",
+        "examKey": "mid_1152_s2",
+        "examLabel": "科目二 公告試題（115年第二次）",
+        "examTitle": "中級科目二 公告試題：大數據處理分析與應用（115年第二次）",
+        "route": "/exam/mid_1152_s2",
+        "questionId": "mid_1152_s2_q29",
+        "questionNumber": 29,
+        "question": "某電信公司建立客戶解約預測模型，解約客戶僅占約 3%。模型在離線測試集上的 AUC 達0.95，但試營運 1個月後，實際的 AUC 卻只有0.70。團隊檢查資料準備 流程後，懷疑發生了資料洩漏（Data Leakage）。下列哪一個處理步驟最可能是造 成此問題的原因？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：介紹重取樣方法，有助理解過採樣程序。"
+        ],
+        "citationRank": 2,
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
@@ -3796,6 +4631,111 @@
         "prominence": "secondary"
       }
     ],
+    "block-406": [
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q35",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q35",
+        "questionNumber": 35,
+        "question": "某電信公司將大型教師模型蒸餾為小型客服意圖分類模型。訓練時學生同時學習 教師輸出的軟標籤（Soft Labels）與人工標註的正確標籤，但損失權重以模仿教 師為主。教師整體表現良好，卻常把「退款」與「退貨」兩類混淆。蒸餾後學生 在這兩類的錯誤與教師高度一致，即使這些樣本的人工標籤是正確的。下列調整 何者最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "教師偏誤會傳給學生，故須降低有疑慮樣本的模仿比重。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": false,
+        "prominence": "primary"
+      }
+    ],
+    "block-412": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q46",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q46",
+        "questionNumber": 46,
+        "question": "某大型演唱會主辦單位在入場閘門的邊緣裝置部署人臉辨識模型，執行實名制入 場以防止黃牛轉售。每個閘門逐一辨識觀眾，但單次辨識延遲過長，導致入場大 排長龍。團隊以非結構化剪枝（Pruning）將50%權重設為零，模型檔案容量明顯 減少，實測延遲卻幾乎沒有下降；該裝置的推論框架以一般密集矩陣（Dense Matrix）運算為主。下一步最適合的做法為何？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "說明結構化剪枝以通道為單位移除，符合選項A做法；指出非結構化稀疏在硬體支援有限、實際效益不大"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
+        "supplement": false,
+        "prominence": "primary"
+      }
+    ],
+    "block-413": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q46",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q46",
+        "questionNumber": 46,
+        "question": "某大型演唱會主辦單位在入場閘門的邊緣裝置部署人臉辨識模型，執行實名制入 場以防止黃牛轉售。每個閘門逐一辨識觀眾，但單次辨識延遲過長，導致入場大 排長龍。團隊以非結構化剪枝（Pruning）將50%權重設為零，模型檔案容量明顯 減少，實測延遲卻幾乎沒有下降；該裝置的推論框架以一般密集矩陣（Dense Matrix）運算為主。下一步最適合的做法為何？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明非結構化剪枝是零散移除權重，對照題幹作法；結構化剪枝較易與硬體加速器整合，推論較易加速"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-414": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q46",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q46",
+        "questionNumber": 46,
+        "question": "某大型演唱會主辦單位在入場閘門的邊緣裝置部署人臉辨識模型，執行實名制入 場以防止黃牛轉售。每個閘門逐一辨識觀眾，但單次辨識延遲過長，導致入場大 排長龍。團隊以非結構化剪枝（Pruning）將50%權重設為零，模型檔案容量明顯 減少，實測延遲卻幾乎沒有下降；該裝置的推論框架以一般密集矩陣（Dense Matrix）運算為主。下一步最適合的做法為何？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明非結構化剪枝是零散移除權重，對照題幹作法；結構化剪枝較易與硬體加速器整合，推論較易加速"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-423": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q46",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q46",
+        "questionNumber": 46,
+        "question": "某大型演唱會主辦單位在入場閘門的邊緣裝置部署人臉辨識模型，執行實名制入 場以防止黃牛轉售。每個閘門逐一辨識觀眾，但單次辨識延遲過長，導致入場大 排長龍。團隊以非結構化剪枝（Pruning）將50%權重設為零，模型檔案容量明顯 減少，實測延遲卻幾乎沒有下降；該裝置的推論框架以一般密集矩陣（Dense Matrix）運算為主。下一步最適合的做法為何？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "說明結構化剪枝以通道為單位移除，符合選項A做法；指出非結構化稀疏在硬體支援有限、實際效益不大"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
+        "supplement": false,
+        "prominence": "primary"
+      }
+    ],
     "block-426": [
       {
         "id": "mid_1151_s3:mid_1151_s3_q21",
@@ -3815,6 +4755,88 @@
         "citationBlockCount": 1,
         "supplement": false,
         "prominence": "primary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q21",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q21",
+        "questionNumber": 21,
+        "question": "某電信公司以自建的大型語言模型提供全天候即時客服，每日處理數十萬則對 話。公司 ESG 目標要求兩年內同時降低 AI 服務的用電量與碳排放，且客服回覆 品質不得明顯下降。下列哪一項策略最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "降低參數精度以縮小模型、加快運算，符合D。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": false,
+        "prominence": "primary"
+      }
+    ],
+    "block-428": [
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q34",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q34",
+        "questionNumber": 34,
+        "question": "某精密機械廠僅有一張 24GB顯示記憶體的 GPU，欲以內部維修手冊微調 13B參數 的開源模型，讓模型能回答設備維修問題。測試發現，以 bf16精度載入完整模型 時，顯示記憶體即已不足。在不更換硬體、仍須於此 GPU完成微調的前提下，下 列技術方案評估何者最適合？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：量化能大幅降低記憶體需求，是QLoRA關鍵。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-432": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q21",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q21",
+        "questionNumber": 21,
+        "question": "某電信公司以自建的大型語言模型提供全天候即時客服，每日處理數十萬則對 話。公司 ESG 目標要求兩年內同時降低 AI 服務的用電量與碳排放，且客服回覆 品質不得明顯下降。下列哪一項策略最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：量化感知訓練可避免精度損失，兼顧品質。；提醒直接量化可能掉準確度，需品質驗證。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-433": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q21",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q21",
+        "questionNumber": 21,
+        "question": "某電信公司以自建的大型語言模型提供全天候即時客服，每日處理數十萬則對 話。公司 ESG 目標要求兩年內同時降低 AI 服務的用電量與碳排放，且客服回覆 品質不得明顯下降。下列哪一項策略最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：量化感知訓練可避免精度損失，兼顧品質。；提醒直接量化可能掉準確度，需品質驗證。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-453": [
@@ -3899,6 +4921,25 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q31",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q31",
+        "questionNumber": 31,
+        "question": "某文物修復團隊以預訓練 CNN辨識表面劣化，只有 300張標記影像，且影像外觀 與預訓練資料差異明顯。凍結特徵萃取層並訓練分類頭後，訓練與驗證準確率均 約70%。下列下一步做法何者最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：此處提到過擬合會使模型學到訓練資料的細節與雜訊，並列出早停作為改善方法，支持小樣本微調時搭配早停策略。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-462": [
@@ -3917,6 +4958,27 @@
           "補充：指出K等於樣本數時即為留一法，可與K-fold區辨"
         ],
         "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-464": [
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q35",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q35",
+        "questionNumber": 35,
+        "question": "某電信公司將大型教師模型蒸餾為小型客服意圖分類模型。訓練時學生同時學習 教師輸出的軟標籤（Soft Labels）與人工標註的正確標籤，但損失權重以模仿教 師為主。教師整體表現良好，卻常把「退款」與「退貨」兩類混淆。蒸餾後學生 在這兩類的錯誤與教師高度一致，即使這些樣本的人工標籤是正確的。下列調整 何者最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明軟標籤是蒸餾傳遞教師知識的方式。"
+        ],
+        "citationRank": 3,
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"

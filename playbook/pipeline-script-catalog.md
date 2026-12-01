@@ -1,5 +1,5 @@
 <!-- 2026-11-02: 精簡（277→250 內）：歷次改版註解收成此行；離線匯出教訓改寫為規則清單、§1b 舊數字同步、考題驗證腳本改寫為
-     catalog 驅動（16 份／815 題）。原文見 backups/pipeline-script-catalog.md.bak-2026-11-02-2（更早的見 .bak-2026-09-03～-11-02）。 -->
+     catalog 驅動（21 份／1065 題，2026-12-01）。原文見 backups/pipeline-script-catalog.md.bak-2026-11-02-2（更早的見 .bak-2026-09-03～-11-02）。 -->
 # Pipeline 腳本目錄（原 §7 companion）
 
 > 本檔是逐支腳本用途、輸入輸出與陷阱的唯一權威目錄。執行順序仍以
@@ -52,8 +52,8 @@
 - `codex_review_pdf_pages.py` — Codex CLI（read-only sandbox）逐頁審 cleaned pages → `codex_page_review/{key}/`。
 - `verify_data_alignment.py` — manifest vs build_manifest vs PDF 頁標 vs guide/questions 一致性檢查。
 - `track_a_ocr_repairs.py` — Track A 169 筆 review/inventory registry、3 筆 publication overlay 與 3 筆 structure contract＋唯讀 publication gate；真正套用由 `export_guide_outline_data.py` 內建完成，並在 commit staged outputs 前再跑同一 gate。預期簽章在 `track_a_ocr_expected_signatures.json`。
-- `verify_exam_ocr_repairs.py` — 依 catalog 鎖定 production 題庫（現為 16 份／815 題）、人工覆蓋與來源歧義註記，並串入逐頁 direct-view gate。
-- `verify_exam_visual_reviews.py` — 驗 `data/exam_visual_review/*.json` 對 catalog 全部考卷（現 16 卷／815 題）的 PDF/question SHA、全頁與完整 qid inventory；缺卷、stale SHA、非 pass 或 unresolved issue 一律失敗。
+- `verify_exam_ocr_repairs.py` — 依 catalog 鎖定 production 題庫（現為 21 份／1065 題）、人工覆蓋與來源歧義註記，並串入逐頁 direct-view gate。
+- `verify_exam_visual_reviews.py` — 驗 `data/exam_visual_review/*.json` 對 catalog 全部考卷（現 21 卷／1065 題）的 PDF/question SHA、全頁與完整 qid inventory；缺卷、stale SHA、非 pass 或 unresolved issue 一律失敗。
 - `reconcile_exam_vision_sidecar.py` — 唯讀建立 raw Vision sidecar 的 verified overlay；只有 catalog 全部 production 題都有 cache 且零 mismatch 才允許 promotion（`--promotion-gate`）。
 - `verify_question_guide_alignment.py` — 唯讀。量題庫與講義的引文對齊：章節引用完整性、
   `guide_exercises` 逐字引文（對 page_clean，含跨頁串接）、章節正文新舊漂移。
@@ -74,7 +74,7 @@
 - `export_exam_reference_answers.py` — 以 v2 generation-input SHA-256 provenance 對 canonical qid，驗 overlay 指紋並要求 published/production inventory 完全相等；不得改回無條件 legacy ID offset（細節見 `07-question-generation.md` §4a）。
   <!-- 2026-11-02 --> 2026-11-01 起匯出時套 `guide_block_id_migrations.py`（`data/guide_block_id_migrations.json`＋人工 `data/guide_citation_overrides.json`），未決或不存在的 block id 一律 fail closed。
   <!-- 2026-11-03: 新增 curated primary 合併 --> 匯出時再併 `data/guide_citation_primary.json`：curated primary 排 citations 第 1 位，其餘引用 why 加「補充：」降為次要（prominence 名次上限因此 2→3）；block 不存在或文字 hash 不符、題目指紋變了一律 fail closed。
-- `generate_citation_primary.py` — 逐題重產「主要出處」→ `data/guide_citation_primary.json`＋內部缺口清單 `data/audit/guide_content_gaps.json`（不上前端）。`prepare`（同等級全講義 BM25，K=20，題目＋正解＋key_concepts；章末解析只能當 secondary）→ `run`（cshare 呼叫網關模型，預設 deepseek-v4.1-flash:1017，≤4 路，`--budget-usd` 以 `/key/info` spend 停損，原始輸出留在 `--work-dir`）→ `finalize`（綁 block 文字 hash，驗證不過拒寫）→ `review`（嚴格重判：只沾關鍵字／上位或相鄰概念的 primary 降為 secondary、缺的概念寫進 gap；`--pass 2` 對全保留題再判一次）→ `apply-review`。2026-11-03 實測：生成 1.77＋重判 0.58 美元，primary 為空 387/815。guideContent 重建後若匯出報 hash 不符，就重跑這三步。
+- `generate_citation_primary.py` — 逐題重產「主要出處」→ `data/guide_citation_primary.json`＋內部缺口清單 `data/audit/guide_content_gaps.json`（不上前端）。`prepare`（同等級全講義 BM25，K=20，題目＋正解＋key_concepts；章末解析只能當 secondary）→ `run`（cshare 呼叫網關模型，預設 deepseek-v4.1-flash:1017，≤4 路，`--budget-usd` 以 `/key/info` spend 停損，原始輸出留在 `--work-dir`）→ `finalize`（綁 block 文字 hash，驗證不過拒寫）→ `review`（嚴格重判：只沾關鍵字／上位或相鄰概念的 primary 降為 secondary、缺的概念寫進 gap；`--pass 2` 對全保留題再判一次）→ `apply-review`。2026-11-03 實測：生成 1.77＋重判 0.58 美元，primary 為空 387/815；2026-12-01 增量補 250 題（0.59＋0.12 美元），primary 為空 520/1065。⚠️ `finalize` 會整份覆寫輸出：增量時要以獨立 work-dir 產出新題後**只追加**到既有檔，並同步 `guide_content_gaps.json` 表頭 `count`／`primaryEmpty`（測試會核對）。guideContent 重建後若匯出報 hash 不符，就重跑這三步。
 - `build_guide_block_id_migrations.py` — guideContent 重編 block id 後，比對 `--old-ref` 與現行內容產生舊→新對照表（exact／normalized／fuzzy／unmapped）與待審引用候選；`--check` 驗表是否最新。無 API。人工裁決不寫這裡，寫 overrides。
 - `cjk_parentheses.py` — 中文語境半形括號→全形的純函式，`export_guide_outline_data.py` 最後一道 pass 使用（規則見 `deterministic-publication-overlays.md`）。
 - `export_colab_metadata.py`、`export_guide_images_data.py`、`export_guide_image_units.py`、`export_learning_articles.py`、`export_guide_exam_annotations.py` — 各自把後端產物轉前端 JSON；改了上游資料記得重跑對應那支。

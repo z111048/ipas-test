@@ -2,10 +2,12 @@
      backups/07-question-generation.md.bak-2026-11-02（更早的見 .bak-2026-08-30／-10-31）；§4a 與 §6 的金鑰狀態合併；
      §7 改寫為「擴充新考卷題解」的通用步驟；失效的 memory 引用改為內文規則。 -->
 
+<!-- 2026-12-01: 狀態改為 21 卷 1065 題；§7 補新卷解析、引用 id 空間、主要出處增量、概念驗收換模型的教訓。 -->
+
 # 07 — 小節粒度出題與官方考卷題解
 
-**狀態：小節出題已全量完成（2026-08-09，411 題通過答案交叉驗證，§5）；官方考卷題解 16 卷 815 題
-（2026-10-31，§7）。仍開放：runner 沒有 `--model`（§5）。**
+**狀態：小節出題已全量完成（2026-08-09，411 題通過答案交叉驗證，§5）；官方考卷題解 21 卷 1065 題
+（2026-12-01，§7）。仍開放：runner 沒有 `--model`（§5）。**
 
 ## §1 這條線在做什麼
 
@@ -189,9 +191,10 @@ python3 scripts/export_generated_questions.py --run-dir data/中級/pipeline/reg
 `nemotron-3-*` 全排除了，但它們在純文字驗證任務上都是滿分（§4a）。要換出題模型應針對「出題」
 另做一輪對比，不要直接套用那份結論。可複用的是 `llm_client.py`（零耦合，內建空字串重試）。
 
-## §7 擴充新考卷題解（2026-10-31 已完成到 16 卷 815 題）
+## §7 擴充新考卷題解（2026-12-01 已完成到 21 卷 1065 題）
 
-已完成中級 115 年第一次三科與初級 115 年第三次（`jr_1153_s1/s2`）。新考卷照下列順序，
+已完成中級 115 年第一、二次各三科與初級 115 年第三、四次（`jr_1153_*`、`jr_1154_*`、`mid_1152_*`）。
+新 PDF 來源已搬到 `ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources`。新考卷照下列順序，
 全部走既有腳本，不要另寫：
 
 1. **產題解**：`python3 scripts/run_codex_exam_reference_answers.py --level <級> --exam <key> --run`。
@@ -206,9 +209,10 @@ python3 scripts/export_generated_questions.py --run-dir data/中級/pipeline/reg
    exporter 要求發布 inventory 與 production 完全相等，不得手動塞檔。
 3. **概念標註（gate 會擋，不可省）**：`test_every_reference_answer_has_a_signed_off_topic` 要求
    `question_topics.json` 覆蓋**每一題**題解；`tests/test_resource_catalog.py` 的 `questionCount`
-   寫死（現為 815），要同步改。官方卷路徑：`assign_question_topics.py --source exam`（2026-10-31 依使用者
+   寫死（現為 1065），要同步改；同檔與 `test_exam_ocr_repairs.py`、`test_guide_citation_primary.py` 還寫死卷數、頁數、
+   中級圖片註記卷數，一併改。官方卷路徑：`assign_question_topics.py --source exam`（2026-10-31 依使用者
    決定用 `deepseek-v4-pro --model-all`，帶 `--batch-size 5 --max-tokens 16000`，預設 4000 會被推理
-   用光、整批空回應——不是限流）→ `--verify-all --verify-model qwen3.5:397b` → `--backfill-ids` →
+   用光、整批空回應——不是限流）→ `--verify-all --verify-model kimi-k2.6`（2026-12-01 起；原 `qwen3.5:397b` 已下架）→ `--backfill-ids` →
    `export_guide_exam_annotations.py` → `export_topic_heat.py` → `export_concept_graph.py`
    （順序見 `pipeline-reference.md` §5b 教訓：annotations 要先於 heat）。
    新題只能標到 `topics.json` 現有概念；模型自創的名稱進 `rejectedTopics`，不得由模型擴詞彙表。
@@ -217,6 +221,16 @@ python3 scripts/export_generated_questions.py --run-dir data/中級/pipeline/reg
 4. **驗收**：`cd frontend && npm run build`、`verify_data_alignment.py --level <級>`、
    `uv run python tests/run_all.py`（21 項）；`audit_resources.py` 的 `referenceAnswers` 會核對題號。
 5. 一個 commit，說明題數與 topic 覆蓋數。
+
+> 教訓 2026-12-01：整級重跑 `parse_exams_v2` 讓舊卷 production JSON 變動。根因：舊卷不是 byte 等冪。規則：新卷一律 `--key` 逐卷解析；
+> 解析修正（附圖掛載、無圖題）用 `ATTACH_ALL_SHARED_IMAGES_KEYS`／`NO_IMAGE_QUESTION_IDS` 限定新 key，跑完核對舊卷 sha 不變。
+> 教訓 2026-12-01：新卷 1,104 條引用指錯段落。根因：codex 讀的 `data/*/guide_tree` block id 與已發佈 guideContent 有位移。
+> 規則：新卷引用以文字比對寫進 `data/guide_citation_overrides.json`（只限新 key，別用 `*_115[24]_*` 這種會誤含舊卷的 glob）。
+> 教訓 2026-12-01：概念指派整批「空回應」白跑兩小時。根因：repo `.env` 的 `LLMSHARE_API_KEY` 已失效（401），`call_gateway` 吞錯回 None。
+> 規則：先 `set -a; . ~/.config/llmshare/env; set +a`；整批空回應先 `curl …/key/info` 驗金鑰。
+> 教訓 2026-12-01：重跑 `--model-all` 會重寫整份標註檔，舊題的人工補標與已驗收判定被洗掉（129 題概念集合改變）。
+> 規則：舊題沿用已發佈版本；新題抽成暫存檔用 `--verify-all --out <暫存>` 驗收，再依原鍵順序追加合併。
+> `qwen3.5:397b` 已下架，`glm-5.3` 批次幾乎全回空；改用 `kimi-k2.6`（對照見 `08` §7-2）。
 
 **不要做的**：產題解時不順手重跑 OCR／`parse_exams_v2`（考題資產鍵改名會讓圖片掛載靜默失效；
 鍵名只在 catalog 定義，見 `pipeline-reference.md` §3）；不改 `mock_*.json` 題幹；不動 `topics.json` 的 id。

@@ -824,6 +824,263 @@ array([6], dtype=uint8)""",
 }
 
 
+# 115 年第二次中級（2026-11-30 逐頁目視謄寫）。程式碼排版以 PDF 圖片為準；註解前的對齊空白為目測。
+_MID_1152 = '/pdf-assets/中級/mid_1152_s{}/page_{:03d}/image_{:02d}_01.png'
+ANNOTATIONS.update({
+    _MID_1152.format(2, 15, 2): {
+        'markdown_language': 'python',
+        'markdown_title': 'Python 程式碼',
+        'markdown': """import pandas as pd
+
+user_stats = user_logs.groupby('user_id').agg(
+    total_minutes=('watch_minutes', 'sum'),
+    active_days=('log_date', 'nunique')
+).reset_index()
+
+final_df = pd.merge(user_info, user_stats, on='user_id', how='left')
+
+cols = ['total_minutes', 'active_days']
+final_df[cols] = final_df[cols].fillna(0)
+
+final_df['avg_per_day'] = final_df['total_minutes'] / final_df['active_days']""",
+    },
+    _MID_1152.format(2, 16, 2): {
+        'markdown_language': 'python',
+        'markdown_title': 'Python 程式碼（第 42~44 題共用）',
+        'markdown': """import numpy as np
+from statsmodels.stats.proportion import proportions_ztest
+
+# Control 組（舊版流程）：5000人中620人轉換
+# Treatment 組（新版流程）：5000人中690人轉換
+count = np.array([690, 620])      # 轉換人數：[Treatment, Control]
+nobs  = np.array([5000, 5000])    # 樣本數：[Treatment, Control]
+
+z_stat, p_value = proportions_ztest(count, nobs, alternative='two-sided')
+
+print(f"Z = {z_stat:.2f}")
+print(f"p-value = {p_value:.4f}")""",
+    },
+    _MID_1152.format(2, 16, 3): {
+        'markdown_language': 'text',
+        'markdown_title': '執行結果',
+        'markdown': """Z = 2.07
+p-value = 0.0380""",
+    },
+    _MID_1152.format(2, 17, 2): {
+        'markdown_language': 'python',
+        'markdown_title': 'Python 程式碼',
+        'markdown': """from itertools import combinations
+from statsmodels.stats.multitest import multipletests
+
+groups = {
+    'Control': (620, 5000),
+    'Treatment_A': (690, 5000),
+    'Treatment_B': (705, 5000),
+}
+
+pairs, p_values = [], []
+for (name1, (x1, n1)), (name2, (x2, n2)) in combinations(groups.items(), 2):
+    z_stat, p_value = proportions_ztest(np.array([x1, x2]), np.array([n1, n2]))
+    pairs.append(f"{name1} vs {name2}")
+    p_values.append(p_value)
+
+print([round(p, 4) for p in p_values])
+
+reject = ______    # 判斷各組合是否顯著
+
+for pair, r in zip(pairs, reject):
+    print(f"{pair}: 顯著 = {r}")""",
+    },
+    _MID_1152.format(2, 18, 2): {
+        'markdown_language': 'python',
+        'markdown_title': 'Python 程式碼（第 45~47 題共用）',
+        'markdown': """import pandas as pd
+
+ts = pd.DataFrame({
+    'time': pd.to_datetime([
+        '2026-06-01 10:00', '2026-06-01 10:20',
+        '2026-06-01 10:40', '2026-06-01 11:10',
+        '2026-06-01 11:50'
+    ]),
+    'kwh': [2.0, 3.0, 1.0, 4.0, 5.0]
+}).set_index('time')
+
+hourly = ts.resample('1h').sum()
+ts['ma2'] = ts['kwh'].rolling(window=2).mean()""",
+    },
+    _MID_1152.format(2, 19, 2): {
+        'markdown_language': 'python',
+        'markdown_title': 'Python 程式碼（第 48~50 題共用，左側為行號）',
+        'markdown': """1  from sklearn.cluster import DBSCAN
+2  import numpy as np
+3  import pandas as pd
+4
+5  # 準備數據（假設 X 為標準化後的座標數據）
+6  df = pd.read_csv("example.csv")
+7  X = df[['X']].values
+8
+9  dbscan = DBSCAN(eps=0.5, min_samples=5)
+10 clusters = dbscan.fit_predict(X)
+11
+12 noise_points = np.where(clusters == -1)[0]
+13 n_clusters = len(set(clusters))
+14 n_clusters -= (1 if -1 in clusters else 0)""",
+    },
+    _MID_1152.format(3, 13, 2): {
+        'markdown_language': 'python',
+        'markdown_title': 'Python 程式碼',
+        'markdown': """import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-10, 10, 100)""",
+    },
+    _MID_1152.format(3, 14, 2): {
+        'markdown_language': 'python',
+        'markdown_title': 'Python 程式碼（第 41~43 題共用）',
+        'markdown': """import torch
+import torch.nn as nn
+
+torch.manual_seed(0)
+
+X = torch.randn(64, 8)             # 64 筆資料，每筆 8 個特徵
+y = torch.randint(0, 3, (64,))     # 3 個類別的整數標籤
+
+model = nn.Sequential(
+    nn.Linear(8, 16),
+    nn.ReLU(),
+    nn.Linear(16, 3)
+)
+
+criterion = nn.CrossEntropyLoss()
+optimizer = torch.optim.SGD(model.parameters(), lr=0.1)
+
+for epoch in range(20):
+    optimizer.zero_grad()
+    logits = model(X)
+    loss = criterion(logits, y)
+    (甲)
+    optimizer.step()""",
+    },
+    _MID_1152.format(3, 15, 2): {
+        'markdown_language': 'python',
+        'markdown_title': '選項 A 程式碼',
+        'markdown': """optimizer.zero_grad()
+for idx, (x, y) in enumerate(train_loader):
+    optimizer.zero_grad()
+    loss = criterion(model(x), y) / 4
+    loss.backward()
+    if (idx + 1) % 4 == 0:
+        optimizer.step()""",
+    },
+    _MID_1152.format(3, 15, 3): {
+        'markdown_language': 'python',
+        'markdown_title': '選項 B 程式碼',
+        'markdown': """optimizer.zero_grad()
+for idx, (x, y) in enumerate(train_loader):
+    loss = criterion(model(x), y)
+    loss.backward()
+    if (idx + 1) % 4 == 0:
+        optimizer.step()
+        optimizer.zero_grad()""",
+    },
+    _MID_1152.format(3, 15, 4): {
+        'markdown_language': 'python',
+        'markdown_title': '選項 C 程式碼',
+        'markdown': """optimizer.zero_grad()
+for idx, (x, y) in enumerate(train_loader):
+    loss = criterion(model(x), y) / 4
+    loss.backward()
+    if (idx + 1) % 4 == 0:
+        optimizer.step()
+        optimizer.zero_grad()""",
+    },
+    _MID_1152.format(3, 16, 2): {
+        'markdown_language': 'python',
+        'markdown_title': '選項 D 程式碼',
+        'markdown': """optimizer.zero_grad()
+for idx, (x, y) in enumerate(train_loader):
+    if (idx + 1) % 4 == 0:
+        optimizer.step()
+        optimizer.zero_grad()
+    loss = criterion(model(x), y) / 4
+    loss.backward()""",
+    },
+    _MID_1152.format(3, 16, 3): {
+        'markdown_language': 'python',
+        'markdown_title': 'Python 程式碼',
+        'markdown': """total_steps = ________
+scheduler = get_linear_schedule_with_warmup(
+    optimizer,
+    num_warmup_steps=int(0.1 * total_steps),
+    num_training_steps=total_steps,
+)""",
+    },
+    _MID_1152.format(3, 16, 4): {
+        'markdown_language': 'python',
+        'markdown_title': 'Python 程式碼（第 46~48 題共用）',
+        'markdown': """X, y = load_wine(return_X_y=True)
+
+scaler = StandardScaler()
+X_scaled = scaler.fit_transform(X)                    # 行(A)
+
+pipe = Pipeline([
+    ('pca', PCA(n_components=5)),
+    ('svm', SVC(kernel='rbf'))
+])
+scores = cross_val_score(pipe, X_scaled, y, cv=5)   # 行(B)""",
+    },
+    _MID_1152.format(3, 17, 2): {
+        'markdown_language': 'python',
+        'markdown_title': 'Python 程式碼',
+        'markdown': """pipe = Pipeline([
+    ('scaler', StandardScaler()),
+    ('pca', PCA(n_components=5)),
+    ('svm', SVC(kernel='rbf'))
+])
+param_grid = {'svm__C': [0.1, 1, 10], 'svm__gamma': [0.01, 0.1, 1]}
+grid = GridSearchCV(pipe, param_grid, cv=5)
+grid.fit(X, y)
+print(grid.best_score_)""",
+    },
+    _MID_1152.format(3, 18, 2): {
+        'markdown_language': 'python',
+        'markdown_title': 'Python 程式碼（第 49~50 題共用）',
+        'markdown': """from sklearn.linear_model import Lasso, Ridge
+from sklearn.datasets import make_regression
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+import numpy as np
+
+X, y = make_regression(n_samples=200, n_features=10,
+                       n_informative=3, noise=15, random_state=42)
+X_tr, X_te, y_tr, y_te = train_test_split(X, y, test_size=0.2,
+                                          random_state=42)
+
+lasso_pipe = make_pipeline(StandardScaler(), Lasso(alpha=1.0))
+ridge_pipe = make_pipeline(StandardScaler(), Ridge(alpha=1.0))
+lasso_pipe.fit(X_tr, y_tr)
+ridge_pipe.fit(X_tr, y_tr)
+
+coef = lasso_pipe[-1].coef_
+z_lasso = np.sum(coef == 0)
+z_ridge = np.sum(ridge_pipe[-1].coef_ == 0)
+print(f'Lasso零係數:{z_lasso}, Ridge零係數:{z_ridge}')""",
+    },
+})
+
+# mid_1152_s3 q44：四個選項都是程式碼圖（p16 的 D 在 p17 頂端），解析器把 p16 的三張誤判成
+# 第 44~45 題共用附圖並掛到 q45；這裡把四張依選項標示、只掛在 q44。
+MID_1152_S3_Q44_OPTION_IMAGES = (
+    ('A', 15, [145.26, 309.11, 415.88, 412.96], _MID_1152.format(3, 15, 2)),
+    ('B', 15, [144.6, 444.06, 416.08, 554.01], _MID_1152.format(3, 15, 3)),
+    ('C', 15, [138.6, 587.43, 409.8, 705.03], _MID_1152.format(3, 15, 4)),
+    ('D', 16, [145.26, 109.43, 451.13, 231.63], _MID_1152.format(3, 16, 2)),
+)
+MID_1152_S3_Q45_SRC = _MID_1152.format(3, 16, 3)
+
+
+
 LAYER_ROW_RE = (
     r'(Conv2d-\d+|ReLU-\d+|MaxPool2d-\d+|AdaptiveAvgPool2d-\d+|'
     r'Linear-\d+|Dropout-\d+|Total params:|Trainable params:|'
@@ -1193,6 +1450,26 @@ def annotate_mid1151s3_q50(question: dict[str, Any]) -> bool:
     ), 0)
 
 
+def annotate_mid1152s3_q44_q45(question: dict[str, Any]) -> bool:
+    qid = question.get('id')
+    if qid == 'mid_1152_s3_q44':
+        expected = []
+        for option, page_index, bbox, src in MID_1152_S3_Q44_OPTION_IMAGES:
+            payload = image_payload(src, f'mid_1152_s3 第 {page_index + 1} 頁第 44 題選項 {option} 程式碼',
+                                    page_index, page_index + 1, bbox, 'option')
+            payload['option'] = option
+            expected.append(payload)
+    elif qid == 'mid_1152_s3_q45':
+        expected = [image_payload(MID_1152_S3_Q45_SRC, 'mid_1152_s3 第 17 頁第 45 題程式碼',
+                                  16, 17, [122.6, 277.18, 460.7, 386.63], 'question')]
+    else:
+        return False
+    if question.get('images') == expected:
+        return False
+    question['images'] = expected
+    return True
+
+
 def annotate_question_images(path: Path) -> int:
     data: dict[str, Any] = json.loads(path.read_text(encoding='utf-8'))
     changed = 0
@@ -1214,6 +1491,8 @@ def annotate_question_images(path: Path) -> int:
         if annotate_mid1151s3_transfer_group(question):
             changed += 1
         if annotate_mid1151s3_q50(question):
+            changed += 1
+        if annotate_mid1152s3_q44_q45(question):
             changed += 1
         if not is_middle_exam2 and isinstance(question.get('images'), list):
             before = len(question['images'])

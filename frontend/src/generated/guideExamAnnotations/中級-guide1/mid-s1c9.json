@@ -2,9 +2,9 @@
   "guideKey": "中級-guide1",
   "nodeId": "mid-s1c9",
   "stats": {
-    "questions": 29,
-    "guideBlocks": 74,
-    "annotations": 123
+    "questions": 43,
+    "guideBlocks": 78,
+    "annotations": 177
   },
   "blocks": {
     "block-4": [
@@ -46,6 +46,82 @@
         "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q19",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q19",
+        "questionNumber": 19,
+        "question": "某電力公司評估導入 AI系統，分析無人機拍攝的輸電鐵塔影像，自動找出零件鏽 蝕與破損。供應商僅提供實驗室準確率，但尚未證明逆光、陰雨天候及不同無人 機相機下的效能，也沒有模型版本復原（Rollback）流程。若要判斷能否進入正式 採購試辦，下列哪一種驗證規劃最能提供決策依據？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型效能會受輸入資料變化影響，部署流程須涵蓋測試、監控與版本控管，支持將維運與版本復原能力納入驗證。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q26",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q26",
+        "questionNumber": 26,
+        "question": "某新創為加速開發，從公開模型平台下載第三方已微調（Fine-tuning）好的模型， 以 PyTorch 的 torch.load 直接載入.pkl 格式權重後部署上線。經模型安全稽核發 現，載入權重的過程會觸發檔案內嵌的程式碼，對外連線並下載惡意程式。關於 此事件的風險類型與優先防護措施，下列何者最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型部署涵蓋開發、測試、部署、監控、回訓與優化的完整流程，可連結本題將第三方模型安全驗證納入部署流程的觀念。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q38",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q38",
+        "questionNumber": 38,
+        "question": "某旅遊平台要建立訂單取消預測模型，資料約有 8,000筆訂單，來自 2,000位旅 客，同一旅客的多筆訂單在預訂習慣上相當接近。團隊先將訂單隨機以 8：2切 分，再根據測試集分數反覆調整超參數，並比較兩種模型。測試分數逐次提升， 但模型上線後的表現明顯低於測試結果。下列哪一種評估設計最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型開發包含訓練、交叉驗證、性能評估、調參與再訓練，支持本題對開發與評估流程的概念連結。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q40",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q40",
+        "questionNumber": 40,
+        "question": "某連鎖超市建置門市日銷量預測模型，已依時間先後切分訓練集與測試集，離線 測試平均絕對百分比誤差（Mean Absolute Percentage Error, MAPE）僅6%，上線 後實際 MAPE 卻高達25%。檢查特徵工程程式發現，工程師以 pandas 的 rolling(window=7, center=True).mean()計算每日銷量的 7日移動平均（Moving Average）作為特徵。造成此落差最可能的原因為何？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型從實驗環境走向實務營運時的資料敏感性，以及部署、監控與資料管線整合的重要性，可連結本題離線測試與上線資料條件需要一致的要求。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-5": [
@@ -64,6 +140,82 @@
           "補充：說明 AI 部署涉及資料敏感性，且須同時滿足合規、透明度、延遲與可用性等不同要求。"
         ],
         "citationRank": 3,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q19",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q19",
+        "questionNumber": 19,
+        "question": "某電力公司評估導入 AI系統，分析無人機拍攝的輸電鐵塔影像，自動找出零件鏽 蝕與破損。供應商僅提供實驗室準確率，但尚未證明逆光、陰雨天候及不同無人 機相機下的效能，也沒有模型版本復原（Rollback）流程。若要判斷能否進入正式 採購試辦，下列哪一種驗證規劃最能提供決策依據？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型效能會受輸入資料變化影響，部署流程須涵蓋測試、監控與版本控管，支持將維運與版本復原能力納入驗證。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q26",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q26",
+        "questionNumber": 26,
+        "question": "某新創為加速開發，從公開模型平台下載第三方已微調（Fine-tuning）好的模型， 以 PyTorch 的 torch.load 直接載入.pkl 格式權重後部署上線。經模型安全稽核發 現，載入權重的過程會觸發檔案內嵌的程式碼，對外連線並下載惡意程式。關於 此事件的風險類型與優先防護措施，下列何者最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型部署涵蓋開發、測試、部署、監控、回訓與優化的完整流程，可連結本題將第三方模型安全驗證納入部署流程的觀念。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q40",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q40",
+        "questionNumber": 40,
+        "question": "某連鎖超市建置門市日銷量預測模型，已依時間先後切分訓練集與測試集，離線 測試平均絕對百分比誤差（Mean Absolute Percentage Error, MAPE）僅6%，上線 後實際 MAPE 卻高達25%。檢查特徵工程程式發現，工程師以 pandas 的 rolling(window=7, center=True).mean()計算每日銷量的 7日移動平均（Moving Average）作為特徵。造成此落差最可能的原因為何？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型從實驗環境走向實務營運時的資料敏感性，以及部署、監控與資料管線整合的重要性，可連結本題離線測試與上線資料條件需要一致的要求。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 AI 模型會受資料變化影響，頻繁更新時需要自動化重訓與版本控管，支持題目中每月重訓模型應建立可靠版本管理的判斷。"
+        ],
+        "citationRank": 4,
         "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
@@ -145,6 +297,200 @@
         "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q19",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q19",
+        "questionNumber": 19,
+        "question": "某電力公司評估導入 AI系統，分析無人機拍攝的輸電鐵塔影像，自動找出零件鏽 蝕與破損。供應商僅提供實驗室準確率，但尚未證明逆光、陰雨天候及不同無人 機相機下的效能，也沒有模型版本復原（Rollback）流程。若要判斷能否進入正式 採購試辦，下列哪一種驗證規劃最能提供決策依據？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型效能會受輸入資料變化影響，部署流程須涵蓋測試、監控與版本控管，支持將維運與版本復原能力納入驗證。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q26",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q26",
+        "questionNumber": 26,
+        "question": "某新創為加速開發，從公開模型平台下載第三方已微調（Fine-tuning）好的模型， 以 PyTorch 的 torch.load 直接載入.pkl 格式權重後部署上線。經模型安全稽核發 現，載入權重的過程會觸發檔案內嵌的程式碼，對外連線並下載惡意程式。關於 此事件的風險類型與優先防護措施，下列何者最合適？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型部署涵蓋開發、測試、部署、監控、回訓與優化的完整流程，可連結本題將第三方模型安全驗證納入部署流程的觀念。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q40",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q40",
+        "questionNumber": 40,
+        "question": "某連鎖超市建置門市日銷量預測模型，已依時間先後切分訓練集與測試集，離線 測試平均絕對百分比誤差（Mean Absolute Percentage Error, MAPE）僅6%，上線 後實際 MAPE 卻高達25%。檢查特徵工程程式發現，工程師以 pandas 的 rolling(window=7, center=True).mean()計算每日銷量的 7日移動平均（Moving Average）作為特徵。造成此落差最可能的原因為何？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型從實驗環境走向實務營運時的資料敏感性，以及部署、監控與資料管線整合的重要性，可連結本題離線測試與上線資料條件需要一致的要求。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 AI 模型會受資料變化影響，頻繁更新時需要自動化重訓與版本控管，支持題目中每月重訓模型應建立可靠版本管理的判斷。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q47",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q47",
+        "questionNumber": 47,
+        "question": "某影音平台以 AI判斷用戶上傳的影片是否違規，疑似違規者轉交審核人員處理， 其餘自動上架。模型離線測試的 F1分數（F1-score）已達標，但壓力測試發現， 跨年等大型活動期間上傳量暴增時，部分請求超過回應時間上限，後台程式會將 這些未取得結果的影片預設為「正常」而自動上架。團隊要設定正式上線的驗收 條件，下列何者最能涵蓋此風險？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：指出部署須兼顧延遲、可用性與完整監控流程。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q48",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q48",
+        "questionNumber": 48,
+        "question": "某物流中心以容器（Container）部署包裹影像辨識服務，測試與正式環境的部署 設定都指定映像標籤（Image Tag）vision:latest，各節點（Node）若已有同名映像 （Image）就直接使用本地快取；開發團隊一天內可能推送（Push）多次新映像。 某次更新後，測試環境已能辨識新增的包裹類別，正式環境卻仍輸出舊版類別， 重新啟動服務後結果不變。若要解決並避免此類問題，下列何者最適當？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型更新頻繁時需要版本控管，並將開發、測試、部署及監控視為完整流程，支持以已驗證版本部署並查核執行結果的作法。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-8": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q12",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q12",
+        "questionNumber": 12,
+        "question": "某報關行為內部 AI代理（AI Agent）建置「報關文件檢核」Skill，檢核時需參考 約 300頁的關稅法規與範例，並依稅則與匯率計算應納稅額。初版將法規、範例 與稅額計算步驟全部寫入 SKILL.md，結果每次啟用都占用大量上下文、回應變 慢，且 Agent 依文字步驟自行推算的稅額常有誤差。依 Agent Skills的載入與執行 機制，下列調整何者最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：有助理解代理系統須與現有架構整合運作。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q47",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q47",
+        "questionNumber": 47,
+        "question": "某影音平台以 AI判斷用戶上傳的影片是否違規，疑似違規者轉交審核人員處理， 其餘自動上架。模型離線測試的 F1分數（F1-score）已達標，但壓力測試發現， 跨年等大型活動期間上傳量暴增時，部分請求超過回應時間上限，後台程式會將 這些未取得結果的影片預設為「正常」而自動上架。團隊要設定正式上線的驗收 條件，下列何者最能涵蓋此風險？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署涉及延遲、可用性及完整的測試與監控流程，並強調模型與應用服務、監控模組的整合，支持將逾時處理納入系統驗收。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-9": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q12",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q12",
+        "questionNumber": 12,
+        "question": "某報關行為內部 AI代理（AI Agent）建置「報關文件檢核」Skill，檢核時需參考 約 300頁的關稅法規與範例，並依稅則與匯率計算應納稅額。初版將法規、範例 與稅額計算步驟全部寫入 SKILL.md，結果每次啟用都占用大量上下文、回應變 慢，且 Agent 依文字步驟自行推算的稅額常有誤差。依 Agent Skills的載入與執行 機制，下列調整何者最合適？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 AI 應與資料來源、應用服務及企業系統互通，以實現業務流程自動化，可連結到 Agent 結合參考文件與計算程式的設計。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q47",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q47",
+        "questionNumber": 47,
+        "question": "某影音平台以 AI判斷用戶上傳的影片是否違規，疑似違規者轉交審核人員處理， 其餘自動上架。模型離線測試的 F1分數（F1-score）已達標，但壓力測試發現， 跨年等大型活動期間上傳量暴增時，部分請求超過回應時間上限，後台程式會將 這些未取得結果的影片預設為「正常」而自動上架。團隊要設定正式上線的驗收 條件，下列何者最能涵蓋此風險？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署涉及延遲、可用性及完整的測試與監控流程，並強調模型與應用服務、監控模組的整合，支持將逾時處理納入系統驗收。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-10": [
@@ -166,6 +512,25 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q40",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q40",
+        "questionNumber": 40,
+        "question": "某連鎖超市建置門市日銷量預測模型，已依時間先後切分訓練集與測試集，離線 測試平均絕對百分比誤差（Mean Absolute Percentage Error, MAPE）僅6%，上線 後實際 MAPE 卻高達25%。檢查特徵工程程式發現，工程師以 pandas 的 rolling(window=7, center=True).mean()計算每日銷量的 7日移動平均（Moving Average）作為特徵。造成此落差最可能的原因為何？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型從實驗環境走向實務營運時的資料敏感性，以及部署、監控與資料管線整合的重要性，可連結本題離線測試與上線資料條件需要一致的要求。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-11": [
@@ -184,6 +549,44 @@
           "補充：指出倉儲與資料湖是不同資料來源。"
         ],
         "citationRank": 4,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q40",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q40",
+        "questionNumber": 40,
+        "question": "某連鎖超市建置門市日銷量預測模型，已依時間先後切分訓練集與測試集，離線 測試平均絕對百分比誤差（Mean Absolute Percentage Error, MAPE）僅6%，上線 後實際 MAPE 卻高達25%。檢查特徵工程程式發現，工程師以 pandas 的 rolling(window=7, center=True).mean()計算每日銷量的 7日移動平均（Moving Average）作為特徵。造成此落差最可能的原因為何？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型從實驗環境走向實務營運時的資料敏感性，以及部署、監控與資料管線整合的重要性，可連結本題離線測試與上線資料條件需要一致的要求。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s2:mid_1152_s2_q12",
+        "examKey": "mid_1152_s2",
+        "examLabel": "科目二 公告試題（115年第二次）",
+        "examTitle": "中級科目二 公告試題：大數據處理分析與應用（115年第二次）",
+        "route": "/exam/mid_1152_s2",
+        "questionId": "mid_1152_s2_q12",
+        "questionNumber": 12,
+        "question": "某智慧工廠整合三廠溫度資料建立設備異常預測模型。上線後 B 廠讀值多為 60～ 100，其他廠為 15～40，造成B 廠大量誤報。工程師以同一校準儀器複測，確認 各廠實際溫度相近；各來源資料皆僅以 temperature欄位存放讀值，未附量測單 位。模型須保留實際升溫訊號，並持續接入新設備。下列處置何者最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：資料管線含格式轉換與清理，支援匯入驗證"
+        ],
+        "citationRank": 5,
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
@@ -391,6 +794,25 @@
         ],
         "citationRank": 2,
         "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q48",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q48",
+        "questionNumber": 48,
+        "question": "某物流中心以容器（Container）部署包裹影像辨識服務，測試與正式環境的部署 設定都指定映像標籤（Image Tag）vision:latest，各節點（Node）若已有同名映像 （Image）就直接使用本地快取；開發團隊一天內可能推送（Push）多次新映像。 某次更新後，測試環境已能辨識新增的包裹類別，正式環境卻仍輸出舊版類別， 重新啟動服務後結果不變。若要解決並避免此類問題，下列何者最適當？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 AI 部署應從整體系統設計穩定且易於維運的架構，並以容器化提升部署效率，呼應本題對容器部署一致性與維運管理的要求。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -989,6 +1411,25 @@
         "citationBlockCount": 4,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 MLOps 整合模型訓練、測試、部署與監控，追求全生命週期的一致性、效率與可追蹤性，並說明 CI/CD 的自動化用途，可用來理解模型管理與部署自動化的不同重點。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-74": [
@@ -1027,6 +1468,25 @@
         ],
         "citationRank": 4,
         "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 MLOps 整合模型訓練、測試、部署與監控，追求全生命週期的一致性、效率與可追蹤性，並說明 CI/CD 的自動化用途，可用來理解模型管理與部署自動化的不同重點。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 5,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -1107,6 +1567,25 @@
         "citationBlockCount": 1,
         "supplement": false,
         "prominence": "primary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 MLOps 整合模型訓練、測試、部署與監控，追求全生命週期的一致性、效率與可追蹤性，並說明 CI/CD 的自動化用途，可用來理解模型管理與部署自動化的不同重點。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 5,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-76": [
@@ -1126,6 +1605,25 @@
         ],
         "citationRank": 4,
         "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 MLOps 整合模型訓練、測試、部署與監控，追求全生命週期的一致性、效率與可追蹤性，並說明 CI/CD 的自動化用途，可用來理解模型管理與部署自動化的不同重點。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 5,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -1185,6 +1683,25 @@
         ],
         "citationRank": 3,
         "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明 MLOps 整合模型訓練、測試、部署與監控，追求全生命週期的一致性、效率與可追蹤性，並說明 CI/CD 的自動化用途，可用來理解模型管理與部署自動化的不同重點。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 5,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -1510,6 +2027,63 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q24",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q24",
+        "questionNumber": 24,
+        "question": "某銀行信用卡詐欺偵測模型上線 1年後發生 2件事：第一、新行動支付上線，小 額交易比例大增，但各類交易的詐欺比例大致不變；第二、詐騙集團改變手法， 過去被視為正常的交易模式開始出現詐欺。由於真實詐欺標籤需約 30天才能回收 確認，關於這 2件事的性質判斷與監控規劃，下列何者最正確？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後須持續監控輸入資料統計特徵與錯誤率等指標，並設定觸發門檻及再訓練流程，支持題目的監控規劃。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q41",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q41",
+        "questionNumber": 41,
+        "question": "某銀行以 AI 模型偵測信用卡盜刷，並使用特徵儲存庫（Feature Store）管理「近 30 日交易次數」等特徵。工程師準備訓練資料時，從 Feature Store 匯出每位客戶 的最新特徵值，再依客戶 ID對應到過去一年的每一筆交易。模型離線測試的效果 很好，但上線後偵測準確度明顯下降。下列改善方式何者最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型部署後的資料漂移與效能監控，以及觸發再訓練的修正流程，有助於理解再訓練的適用情境，並區別本題應優先修正的歷史特徵配對問題。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後需監控效能並透過再訓練或模型版本替換進行修正，也提到 Grafana 等監控工具，有助於理解監控告警、版本管理與實際模型替換各自扮演的角色。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 8,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-91": [
@@ -1650,6 +2224,44 @@
         "citationBlockCount": 10,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q24",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q24",
+        "questionNumber": 24,
+        "question": "某銀行信用卡詐欺偵測模型上線 1年後發生 2件事：第一、新行動支付上線，小 額交易比例大增，但各類交易的詐欺比例大致不變；第二、詐騙集團改變手法， 過去被視為正常的交易模式開始出現詐欺。由於真實詐欺標籤需約 30天才能回收 確認，關於這 2件事的性質判斷與監控規劃，下列何者最正確？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後須持續監控輸入資料統計特徵與錯誤率等指標，並設定觸發門檻及再訓練流程，支持題目的監控規劃。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q41",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q41",
+        "questionNumber": 41,
+        "question": "某銀行以 AI 模型偵測信用卡盜刷，並使用特徵儲存庫（Feature Store）管理「近 30 日交易次數」等特徵。工程師準備訓練資料時，從 Feature Store 匯出每位客戶 的最新特徵值，再依客戶 ID對應到過去一年的每一筆交易。模型離線測試的效果 很好，但上線後偵測準確度明顯下降。下列改善方式何者最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型部署後的資料漂移與效能監控，以及觸發再訓練的修正流程，有助於理解再訓練的適用情境，並區別本題應優先修正的歷史特徵配對問題。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-93": [
@@ -1691,6 +2303,44 @@
         "citationBlockCount": 10,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q24",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q24",
+        "questionNumber": 24,
+        "question": "某銀行信用卡詐欺偵測模型上線 1年後發生 2件事：第一、新行動支付上線，小 額交易比例大增，但各類交易的詐欺比例大致不變；第二、詐騙集團改變手法， 過去被視為正常的交易模式開始出現詐欺。由於真實詐欺標籤需約 30天才能回收 確認，關於這 2件事的性質判斷與監控規劃，下列何者最正確？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後須持續監控輸入資料統計特徵與錯誤率等指標，並設定觸發門檻及再訓練流程，支持題目的監控規劃。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q41",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q41",
+        "questionNumber": 41,
+        "question": "某銀行以 AI 模型偵測信用卡盜刷，並使用特徵儲存庫（Feature Store）管理「近 30 日交易次數」等特徵。工程師準備訓練資料時，從 Feature Store 匯出每位客戶 的最新特徵值，再依客戶 ID對應到過去一年的每一筆交易。模型離線測試的效果 很好，但上線後偵測準確度明顯下降。下列改善方式何者最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型部署後的資料漂移與效能監控，以及觸發再訓練的修正流程，有助於理解再訓練的適用情境，並區別本題應優先修正的歷史特徵配對問題。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-94": [
@@ -1729,6 +2379,63 @@
         ],
         "citationRank": 5,
         "citationBlockCount": 10,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q24",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q24",
+        "questionNumber": 24,
+        "question": "某銀行信用卡詐欺偵測模型上線 1年後發生 2件事：第一、新行動支付上線，小 額交易比例大增，但各類交易的詐欺比例大致不變；第二、詐騙集團改變手法， 過去被視為正常的交易模式開始出現詐欺。由於真實詐欺標籤需約 30天才能回收 確認，關於這 2件事的性質判斷與監控規劃，下列何者最正確？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後須持續監控輸入資料統計特徵與錯誤率等指標，並設定觸發門檻及再訓練流程，支持題目的監控規劃。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q41",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q41",
+        "questionNumber": 41,
+        "question": "某銀行以 AI 模型偵測信用卡盜刷，並使用特徵儲存庫（Feature Store）管理「近 30 日交易次數」等特徵。工程師準備訓練資料時，從 Feature Store 匯出每位客戶 的最新特徵值，再依客戶 ID對應到過去一年的每一筆交易。模型離線測試的效果 很好，但上線後偵測準確度明顯下降。下列改善方式何者最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型部署後的資料漂移與效能監控，以及觸發再訓練的修正流程，有助於理解再訓練的適用情境，並區別本題應優先修正的歷史特徵配對問題。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後需監控效能並透過再訓練或模型版本替換進行修正，也提到 Grafana 等監控工具，有助於理解監控告警、版本管理與實際模型替換各自扮演的角色。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 8,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -1790,6 +2497,63 @@
         "citationBlockCount": 10,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q24",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q24",
+        "questionNumber": 24,
+        "question": "某銀行信用卡詐欺偵測模型上線 1年後發生 2件事：第一、新行動支付上線，小 額交易比例大增，但各類交易的詐欺比例大致不變；第二、詐騙集團改變手法， 過去被視為正常的交易模式開始出現詐欺。由於真實詐欺標籤需約 30天才能回收 確認，關於這 2件事的性質判斷與監控規劃，下列何者最正確？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後須持續監控輸入資料統計特徵與錯誤率等指標，並設定觸發門檻及再訓練流程，支持題目的監控規劃。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q41",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q41",
+        "questionNumber": 41,
+        "question": "某銀行以 AI 模型偵測信用卡盜刷，並使用特徵儲存庫（Feature Store）管理「近 30 日交易次數」等特徵。工程師準備訓練資料時，從 Feature Store 匯出每位客戶 的最新特徵值，再依客戶 ID對應到過去一年的每一筆交易。模型離線測試的效果 很好，但上線後偵測準確度明顯下降。下列改善方式何者最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型部署後的資料漂移與效能監控，以及觸發再訓練的修正流程，有助於理解再訓練的適用情境，並區別本題應優先修正的歷史特徵配對問題。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後需監控效能並透過再訓練或模型版本替換進行修正，也提到 Grafana 等監控工具，有助於理解監控告警、版本管理與實際模型替換各自扮演的角色。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 8,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-96": [
@@ -1849,6 +2613,63 @@
         "citationBlockCount": 10,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q24",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q24",
+        "questionNumber": 24,
+        "question": "某銀行信用卡詐欺偵測模型上線 1年後發生 2件事：第一、新行動支付上線，小 額交易比例大增，但各類交易的詐欺比例大致不變；第二、詐騙集團改變手法， 過去被視為正常的交易模式開始出現詐欺。由於真實詐欺標籤需約 30天才能回收 確認，關於這 2件事的性質判斷與監控規劃，下列何者最正確？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後須持續監控輸入資料統計特徵與錯誤率等指標，並設定觸發門檻及再訓練流程，支持題目的監控規劃。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q41",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q41",
+        "questionNumber": 41,
+        "question": "某銀行以 AI 模型偵測信用卡盜刷，並使用特徵儲存庫（Feature Store）管理「近 30 日交易次數」等特徵。工程師準備訓練資料時，從 Feature Store 匯出每位客戶 的最新特徵值，再依客戶 ID對應到過去一年的每一筆交易。模型離線測試的效果 很好，但上線後偵測準確度明顯下降。下列改善方式何者最合適？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型部署後的資料漂移與效能監控，以及觸發再訓練的修正流程，有助於理解再訓練的適用情境，並區別本題應優先修正的歷史特徵配對問題。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 6,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後需監控效能並透過再訓練或模型版本替換進行修正，也提到 Grafana 等監控工具，有助於理解監控告警、版本管理與實際模型替換各自扮演的角色。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 8,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-97": [
@@ -1868,6 +2689,25 @@
         ],
         "citationRank": 4,
         "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後需監控效能並透過再訓練或模型版本替換進行修正，也提到 Grafana 等監控工具，有助於理解監控告警、版本管理與實際模型替換各自扮演的角色。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 8,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -1930,6 +2770,25 @@
         "citationBlockCount": 10,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後需監控效能並透過再訓練或模型版本替換進行修正，也提到 Grafana 等監控工具，有助於理解監控告警、版本管理與實際模型替換各自扮演的角色。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 8,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-99": [
@@ -1969,6 +2828,25 @@
         ],
         "citationRank": 5,
         "citationBlockCount": 10,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後需監控效能並透過再訓練或模型版本替換進行修正，也提到 Grafana 等監控工具，有助於理解監控告警、版本管理與實際模型替換各自扮演的角色。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 8,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -2029,6 +2907,25 @@
         ],
         "citationRank": 5,
         "citationBlockCount": 10,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q44",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q44",
+        "questionNumber": 44,
+        "question": "某電信業者每月重新訓練顧客流失預測模型，依序部署至測試、預備與正式環 境。團隊已用 Git 管理程式碼、用DVC 管理訓練資料，並以Grafana 監控服務指 標。近期正式環境預測準確度下滑，團隊釐清問題時只能從共用資料夾中 「model_final_v3」之類的檔名與同仁回憶，推測線上模型的來源與各環境的部署 狀況，想退回上月模型也須人工找檔重新部署。最適合優先導入下列哪一項？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明部署後需監控效能並透過再訓練或模型版本替換進行修正，也提到 Grafana 等監控工具，有助於理解監控告警、版本管理與實際模型替換各自扮演的角色。"
+        ],
+        "citationRank": 5,
+        "citationBlockCount": 8,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -2153,6 +3050,25 @@
         "citationBlockCount": 2,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q46",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q46",
+        "questionNumber": 46,
+        "question": "某大型演唱會主辦單位在入場閘門的邊緣裝置部署人臉辨識模型，執行實名制入 場以防止黃牛轉售。每個閘門逐一辨識觀眾，但單次辨識延遲過長，導致入場大 排長龍。團隊以非結構化剪枝（Pruning）將50%權重設為零，模型檔案容量明顯 減少，實測延遲卻幾乎沒有下降；該裝置的推論框架以一般密集矩陣（Dense Matrix）運算為主。下一步最適合的做法為何？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：延遲與吞吐量是不同指標，合批只改善吞吐量"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-106": [
@@ -2257,6 +3173,25 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q23",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q23",
+        "questionNumber": 23,
+        "question": "某金融機構已上線 AI 詐欺偵測模型，新模型離線測試的召回率（Recall）較高， 但誤報率（FPR）也略有上升。由於誤報會增加人工審核量，而漏報可能造成交 易損失，團隊希望在不立即全面替換現行模型的情況下，利用真實交易確認新模 型的整體效益，再決定是否正式切換。下列哪一種規劃最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型更新應透過版本控管與部署策略降低風險，並納入業務績效指標及營運回饋，支持以實際成果決定是否擴大新模型使用。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-115": [
@@ -2278,6 +3213,25 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s3:mid_1152_s3_q24",
+        "examKey": "mid_1152_s3",
+        "examLabel": "科目三 公告試題（115年第二次）",
+        "examTitle": "中級科目三 公告試題：機器學習技術與應用（115年第二次）",
+        "route": "/exam/mid_1152_s3",
+        "questionId": "mid_1152_s3_q24",
+        "questionNumber": 24,
+        "question": "某券商以2019 至2021年歷史資料訓練個股成交量預測模型，採隨機切分驗證， 平均絕對百分比誤差（Mean Absolute Percentage Error, MAPE）為 8%；2023年 模型上線後MAPE 飆升至25%。經工程師確認特徵計算邏輯與上線前一致，但近期 市場當沖比例與整體成交結構已明顯改變。下列判斷與後續做法何者最合理？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "資料漂移會使效能下降，應監控並觸發重訓"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": false,
+        "prominence": "primary"
       }
     ],
     "block-116": [
@@ -2297,6 +3251,67 @@
         ],
         "citationRank": 3,
         "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q23",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q23",
+        "questionNumber": 23,
+        "question": "某金融機構已上線 AI 詐欺偵測模型，新模型離線測試的召回率（Recall）較高， 但誤報率（FPR）也略有上升。由於誤報會增加人工審核量，而漏報可能造成交 易損失，團隊希望在不立即全面替換現行模型的情況下，利用真實交易確認新模 型的整體效益，再決定是否正式切換。下列哪一種規劃最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型更新應透過版本控管與部署策略降低風險，並納入業務績效指標及營運回饋，支持以實際成果決定是否擴大新模型使用。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-121": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q23",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q23",
+        "questionNumber": 23,
+        "question": "某金融機構已上線 AI 詐欺偵測模型，新模型離線測試的召回率（Recall）較高， 但誤報率（FPR）也略有上升。由於誤報會增加人工審核量，而漏報可能造成交 易損失，團隊希望在不立即全面替換現行模型的情況下，利用真實交易確認新模 型的整體效益，再決定是否正式切換。下列哪一種規劃最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型更新應透過版本控管與部署策略降低風險，並納入業務績效指標及營運回饋，支持以實際成果決定是否擴大新模型使用。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 4,
+        "supplement": true,
+        "prominence": "secondary"
+      }
+    ],
+    "block-122": [
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q23",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q23",
+        "questionNumber": 23,
+        "question": "某金融機構已上線 AI 詐欺偵測模型，新模型離線測試的召回率（Recall）較高， 但誤報率（FPR）也略有上升。由於誤報會增加人工審核量，而漏報可能造成交 易損失，團隊希望在不立即全面替換現行模型的情況下，利用真實交易確認新模 型的整體效益，再決定是否正式切換。下列哪一種規劃最合理？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明模型更新應透過版本控管與部署策略降低風險，並納入業務績效指標及營運回饋，支持以實際成果決定是否擴大新模型使用。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 4,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -2503,6 +3518,25 @@
         ],
         "citationRank": 3,
         "citationBlockCount": 3,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "mid_1152_s1:mid_1152_s1_q48",
+        "examKey": "mid_1152_s1",
+        "examLabel": "科目一 公告試題（115年第二次）",
+        "examTitle": "中級科目一 公告試題：人工智慧技術應用與規劃（115年第二次）",
+        "route": "/exam/mid_1152_s1",
+        "questionId": "mid_1152_s1_q48",
+        "questionNumber": 48,
+        "question": "某物流中心以容器（Container）部署包裹影像辨識服務，測試與正式環境的部署 設定都指定映像標籤（Image Tag）vision:latest，各節點（Node）若已有同名映像 （Image）就直接使用本地快取；開發團隊一天內可能推送（Push）多次新映像。 某次更新後，測試環境已能辨識新增的包裹類別，正式環境卻仍輸出舊版類別， 重新啟動服務後結果不變。若要解決並避免此類問題，下列何者最適當？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：持續整合部署有助確保產物一致"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
       }

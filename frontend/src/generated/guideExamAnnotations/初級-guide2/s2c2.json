@@ -2,9 +2,9 @@
   "guideKey": "初級-guide2",
   "nodeId": "s2c2",
   "stats": {
-    "questions": 95,
+    "questions": 114,
     "guideBlocks": 65,
-    "annotations": 167
+    "annotations": 191
   },
   "blocks": {
     "block-5": [
@@ -158,6 +158,25 @@
         "confidence": "high",
         "reasons": [
           "補充：指出模型核心採自注意力機制。；說明自注意力擅長處理長距離依賴。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s1:jr_1154_s1_q43",
+        "examKey": "jr_1154_s1",
+        "examLabel": "科目一 公告試題（115年第四次）",
+        "examTitle": "科目一 公告試題：人工智慧基礎概論（115年第四次）",
+        "route": "/exam/jr_1154_s1",
+        "questionId": "jr_1154_s1_q43",
+        "questionNumber": 43,
+        "question": "某企業法務部門使用標準 Transformer 架構的大型語言模型摘要合約。在相同模型 及運算環境下，長篇合約比短篇合約需要更多處理時間與運算資源。從 Transformer 處理長篇輸入的特性來看，主要原因為何？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：介紹自注意力處理序列關聯，為理解計算負擔的基礎。；提及大量運算需求與注意力機制改良，可輔助理解。"
         ],
         "citationRank": 1,
         "citationBlockCount": 2,
@@ -476,6 +495,44 @@
         "confidence": "high",
         "reasons": [
           "直接說明溫度越高隨機性與創意越高，對應正確選項"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": false,
+        "prominence": "primary"
+      },
+      {
+        "id": "jr_1154_s1:jr_1154_s1_q41",
+        "examKey": "jr_1154_s1",
+        "examLabel": "科目一 公告試題（115年第四次）",
+        "examTitle": "科目一 公告試題：人工智慧基礎概論（115年第四次）",
+        "route": "/exam/jr_1154_s1",
+        "questionId": "jr_1154_s1_q41",
+        "questionNumber": 41,
+        "question": "金融機構建置內部法規查詢系統，採用檢索增強生成（RAG）架構，先從法規資料 庫檢索相關文件，再由大語言模型依文件內容產生回答。團隊將生成內容的隨機性 調低後，發現回答雖較為一致，但偶爾仍引用文件中不存在的條文。從大語言模型 的生成原理判斷，造成此現象最主要的原因為何？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "低溫只降低隨機性，使輸出保守，非確保正確。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": false,
+        "prominence": "primary"
+      },
+      {
+        "id": "jr_1154_s2:jr_1154_s2_q28",
+        "examKey": "jr_1154_s2",
+        "examLabel": "科目二 公告試題（115年第四次）",
+        "examTitle": "科目二 公告試題：生成式AI應用與規劃（115年第四次）",
+        "route": "/exam/jr_1154_s2",
+        "questionId": "jr_1154_s2_q28",
+        "questionNumber": 28,
+        "question": "某候選人的競選團隊依據候選人正式公布的政見、政府機關公開的預算資料及統計 資料，以相同大型語言模型與提示多次產生政見說明草稿，兩組測試僅有模型 Temperature設定不同。甲組各次草稿的訴求角度與用語差異較大；乙組則多次出現 相近的段落結構與措辭。然而，兩組偶爾都會加入資料未記載的政見內容，需經人 工確認。下列對測試結果的判讀何者最適當？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "高溫隨機多樣、低溫保守一致，可判斷甲乙設定。"
         ],
         "citationRank": 1,
         "citationBlockCount": 1,
@@ -843,6 +900,101 @@
           "補充：支持提示詞可用於可控生成，以及生成式 AI 仍面臨輸出準確性與幻覺挑戰的概念；不作為四種技術定義的直接引文。"
         ],
         "citationRank": 3,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s1:jr_1154_s1_q34",
+        "examKey": "jr_1154_s1",
+        "examLabel": "科目一 公告試題（115年第四次）",
+        "examTitle": "科目一 公告試題：人工智慧基礎概論（115年第四次）",
+        "route": "/exam/jr_1154_s1",
+        "questionId": "jr_1154_s1_q34",
+        "questionNumber": 34,
+        "question": "某金融機構需運用大型語言模型分析長度遠超過上下文視窗（Context Window）的 多年年報，評估採用遞迴語言模型（Recursive Language Models, RLM）推論策略。 下列何者最能說明其處理長篇內容的方式？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明推理機制的特點與限制，助理解推論階段策略"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s1:jr_1154_s1_q41",
+        "examKey": "jr_1154_s1",
+        "examLabel": "科目一 公告試題（115年第四次）",
+        "examTitle": "科目一 公告試題：人工智慧基礎概論（115年第四次）",
+        "route": "/exam/jr_1154_s1",
+        "questionId": "jr_1154_s1_q41",
+        "questionNumber": 41,
+        "question": "金融機構建置內部法規查詢系統，採用檢索增強生成（RAG）架構，先從法規資料 庫檢索相關文件，再由大語言模型依文件內容產生回答。團隊將生成內容的隨機性 調低後，發現回答雖較為一致，但偶爾仍引用文件中不存在的條文。從大語言模型 的生成原理判斷，造成此現象最主要的原因為何？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明生成式AI有幻覺與準確性挑戰，需防範。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s1:jr_1154_s1_q43",
+        "examKey": "jr_1154_s1",
+        "examLabel": "科目一 公告試題（115年第四次）",
+        "examTitle": "科目一 公告試題：人工智慧基礎概論（115年第四次）",
+        "route": "/exam/jr_1154_s1",
+        "questionId": "jr_1154_s1_q43",
+        "questionNumber": 43,
+        "question": "某企業法務部門使用標準 Transformer 架構的大型語言模型摘要合約。在相同模型 及運算環境下，長篇合約比短篇合約需要更多處理時間與運算資源。從 Transformer 處理長篇輸入的特性來看，主要原因為何？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：介紹自注意力處理序列關聯，為理解計算負擔的基礎。；提及大量運算需求與注意力機制改良，可輔助理解。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s2:jr_1154_s2_q7",
+        "examKey": "jr_1154_s2",
+        "examLabel": "科目二 公告試題（115年第四次）",
+        "examTitle": "科目二 公告試題：生成式AI應用與規劃（115年第四次）",
+        "route": "/exam/jr_1154_s2",
+        "questionId": "jr_1154_s2_q7",
+        "questionNumber": 7,
+        "question": "某食品公司使用生成式 AI 撰寫相關管道包含包裝標示、官網介紹及社群貼文。公 司發現，產品資訊調整後，部分管道仍引用舊內容；此外，修改其中一種文案的字 數或用語要求時，偶爾也會影響其他管道的輸出。若希望在維持各管道內容要求的 同時，降低產品資訊更新與提示詞維護所造成的不一致，下列哪一種提示詞設計最 符合需求？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：指出提示詞可控生成，助理解以明確規則降低不一致。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s2:jr_1154_s2_q9",
+        "examKey": "jr_1154_s2",
+        "examLabel": "科目二 公告試題（115年第四次）",
+        "examTitle": "科目二 公告試題：生成式AI應用與規劃（115年第四次）",
+        "route": "/exam/jr_1154_s2",
+        "questionId": "jr_1154_s2_q9",
+        "questionNumber": 9,
+        "question": "某製造公司使用生成式 AI，依據工程師撰寫的設備控制規格，例如機台啟停條件、 警報門檻及異常處理方式，自動生成產線控制系統使用的領域專用語言（Domain- Specific Language, DSL）程式碼草稿。雖然已在提示詞中提供 DSL 語法說明及範 例，但當控制規格包含多項條件與例外情況時，模型仍經常遺漏部分規則。下列哪 一種提示詞設計最適當？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明提示詞可用於可控生成，並指出輸出準確性仍是生成式AI 的應用挑戰，可用來理解為何需要調整提示流程以降低規則遺漏。"
+        ],
+        "citationRank": 2,
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
@@ -1318,6 +1470,44 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s1:jr_1154_s1_q45",
+        "examKey": "jr_1154_s1",
+        "examLabel": "科目一 公告試題（115年第四次）",
+        "examTitle": "科目一 公告試題：人工智慧基礎概論（115年第四次）",
+        "route": "/exam/jr_1154_s1",
+        "questionId": "jr_1154_s1_q45",
+        "questionNumber": 45,
+        "question": "醫療機構希望讓同一個開源大型語言模型，分別依照放射科與藥劑部的要求產生不 同格式的文件摘要。各部門已有少量審核完成的範例，但可用訓練資源有限，且希 望共用同一套基礎模型，避免每次推理都需在提示詞中提供大量部門範例。下列哪 一種作法最適當？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：區分微調與提示工程，助理解少量範例用途"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s1:jr_1154_s1_q46",
+        "examKey": "jr_1154_s1",
+        "examLabel": "科目一 公告試題（115年第四次）",
+        "examTitle": "科目一 公告試題：人工智慧基礎概論（115年第四次）",
+        "route": "/exam/jr_1154_s1",
+        "questionId": "jr_1154_s1_q46",
+        "questionNumber": 46,
+        "question": "某電商使用大型語言模型將顧客留言分為退貨、物流及付款問題。團隊未另外建立 分類模型，而是在每次輸入新留言時，同時提供數個已標示類別的留言範例；更換 提示中的範例後，模型的分類結果也可能隨之改變。上述作法最符合下列何種概 念？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：提到少樣本學習與提示工程，與範例提示概念相近。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-57": [
@@ -1437,6 +1627,25 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s1:jr_1154_s1_q44",
+        "examKey": "jr_1154_s1",
+        "examLabel": "科目一 公告試題（115年第四次）",
+        "examTitle": "科目一 公告試題：人工智慧基礎概論（115年第四次）",
+        "route": "/exam/jr_1154_s1",
+        "questionId": "jr_1154_s1_q44",
+        "questionNumber": 44,
+        "question": "某製造工廠規劃生成式 AI 維修助理。現場設備算力有限、網路偶有中斷，且一般 操作查詢須快速回應；少數複雜故障則需綜合跨系統、跨時期的大量維修紀錄與工 程知識進行分析，其所需知識範圍超出現場設備可承載之容量。下列何種模型配置 最符合大型與小型語言模型的特性？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：參數越多，生成品質越好，複雜分析宜用大模型；模型壓縮與量化降低硬體需求，邊緣設備也能執行"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-59": [
@@ -1512,6 +1721,44 @@
           "補充：明確說明 Midjourney 可從文字與圖片生成圖像，DALL·E 可基於文字生成高品質圖像，支持圖像工具的任務對應。"
         ],
         "citationRank": 4,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s2:jr_1154_s2_q8",
+        "examKey": "jr_1154_s2",
+        "examLabel": "科目二 公告試題（115年第四次）",
+        "examTitle": "科目二 公告試題：生成式AI應用與規劃（115年第四次）",
+        "route": "/exam/jr_1154_s2",
+        "questionId": "jr_1154_s2_q8",
+        "questionNumber": 8,
+        "question": "某電商團隊準備引進生成式 AI 工具，希望將設計師繪製的手繪商品頁版面配置圖 轉換為可供後續開發與設計說明的結構化網頁原型規格檔。該配置圖同時包含圖像 元素（商品圖片位置、操作流程箭頭）與文字標註（按鈕文字、區塊層級）。團隊在 評估候選 AI工具時，應優先確認該工具具備下列何種能力？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明多模態生成結合文本、圖像、音訊等不同模態，支持本題整合圖像配置與文字標註的概念。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s2:jr_1154_s2_q13",
+        "examKey": "jr_1154_s2",
+        "examLabel": "科目二 公告試題（115年第四次）",
+        "examTitle": "科目二 公告試題：生成式AI應用與規劃（115年第四次）",
+        "route": "/exam/jr_1154_s2",
+        "questionId": "jr_1154_s2_q13",
+        "questionNumber": 13,
+        "question": "某電商平台評估多模態生成式 AI（Multimodal Generative AI）工具，希望同時分析 商品文字說明與商品圖片，協助檢查兩者內容是否一致，例如顏色、規格不符。若 要評估該工具能否勝認此任務，下列哪一種作法最適當？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明多模態生成結合文本、圖像與音訊等不同模態，支持本題應檢驗文字與圖片整合能力的概念。"
+        ],
+        "citationRank": 3,
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
@@ -1846,6 +2093,44 @@
         ],
         "citationRank": 3,
         "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s2:jr_1154_s2_q8",
+        "examKey": "jr_1154_s2",
+        "examLabel": "科目二 公告試題（115年第四次）",
+        "examTitle": "科目二 公告試題：生成式AI應用與規劃（115年第四次）",
+        "route": "/exam/jr_1154_s2",
+        "questionId": "jr_1154_s2_q8",
+        "questionNumber": 8,
+        "question": "某電商團隊準備引進生成式 AI 工具，希望將設計師繪製的手繪商品頁版面配置圖 轉換為可供後續開發與設計說明的結構化網頁原型規格檔。該配置圖同時包含圖像 元素（商品圖片位置、操作流程箭頭）與文字標註（按鈕文字、區塊層級）。團隊在 評估候選 AI工具時，應優先確認該工具具備下列何種能力？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：介紹多模態可協同處理文字與圖像，助理解正解。"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s2:jr_1154_s2_q13",
+        "examKey": "jr_1154_s2",
+        "examLabel": "科目二 公告試題（115年第四次）",
+        "examTitle": "科目二 公告試題：生成式AI應用與規劃（115年第四次）",
+        "route": "/exam/jr_1154_s2",
+        "questionId": "jr_1154_s2_q13",
+        "questionNumber": 13,
+        "question": "某電商平台評估多模態生成式 AI（Multimodal Generative AI）工具，希望同時分析 商品文字說明與商品圖片，協助檢查兩者內容是否一致，例如顏色、規格不符。若 要評估該工具能否勝認此任務，下列哪一種作法最適當？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：多模態即整合文字與圖像等不同資料型態"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
       }
@@ -2759,6 +3044,44 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s1:jr_1154_s1_q33",
+        "examKey": "jr_1154_s1",
+        "examLabel": "科目一 公告試題（115年第四次）",
+        "examTitle": "科目一 公告試題：人工智慧基礎概論（115年第四次）",
+        "route": "/exam/jr_1154_s1",
+        "questionId": "jr_1154_s1_q33",
+        "questionNumber": 33,
+        "question": "某公司希望將既有生成式 AI 模型部署於門市設備。測試發現，原模型的回應品質 符合需求，但設備記憶體不足，且推論速度未達即時服務要求。公司希望盡量保留 原模型能力，同時降低部署所需資源。下列作法何者最適當？",
+        "answer": "A",
+        "confidence": "high",
+        "reasons": [
+          "量化可降低硬體資源需求，支援門市邊緣設備部署。"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": false,
+        "prominence": "primary"
+      },
+      {
+        "id": "jr_1154_s1:jr_1154_s1_q44",
+        "examKey": "jr_1154_s1",
+        "examLabel": "科目一 公告試題（115年第四次）",
+        "examTitle": "科目一 公告試題：人工智慧基礎概論（115年第四次）",
+        "route": "/exam/jr_1154_s1",
+        "questionId": "jr_1154_s1_q44",
+        "questionNumber": 44,
+        "question": "某製造工廠規劃生成式 AI 維修助理。現場設備算力有限、網路偶有中斷，且一般 操作查詢須快速回應；少數複雜故障則需綜合跨系統、跨時期的大量維修紀錄與工 程知識進行分析，其所需知識範圍超出現場設備可承載之容量。下列何種模型配置 最符合大型與小型語言模型的特性？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：參數越多，生成品質越好，複雜分析宜用大模型；模型壓縮與量化降低硬體需求，邊緣設備也能執行"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 2,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-102": [
@@ -3245,6 +3568,25 @@
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s2:jr_1154_s2_q20",
+        "examKey": "jr_1154_s2",
+        "examLabel": "科目二 公告試題（115年第四次）",
+        "examTitle": "科目二 公告試題：生成式AI應用與規劃（115年第四次）",
+        "route": "/exam/jr_1154_s2",
+        "questionId": "jr_1154_s2_q20",
+        "questionNumber": 20,
+        "question": "某家電公司建立生成式 AI 維修客服系統，系統會先從產品手冊找出相關內容，再 據以產生故障排除建議。使用者詢問「冷氣運轉一段時間後自己停掉」，但產品手 冊記載的是「壓縮機因過熱保護而暫停運轉」，系統因兩者用詞不同而未能找出相 關內容。由於使用者口語表達方式多元，公司不希望逐一建立同義詞對照表。下列 哪一種改善方式最適當？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明自然語言處理與生成式回應模組能提升客服平台的效率和溝通品質，可連結本題改善語言比對及客服回答流程的應用概念。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
       }
     ],
     "block-165": [
@@ -3301,6 +3643,120 @@
           "補充：說明標注引用來源有助於可靠性與可追溯性，且減少人工審查可能降低準確性與品質，支持引用不能取代查核的核心判斷。"
         ],
         "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s1:jr_1154_s1_q39",
+        "examKey": "jr_1154_s1",
+        "examLabel": "科目一 公告試題（115年第四次）",
+        "examTitle": "科目一 公告試題：人工智慧基礎概論（115年第四次）",
+        "route": "/exam/jr_1154_s1",
+        "questionId": "jr_1154_s1_q39",
+        "questionNumber": 39,
+        "question": "某醫療研究機構使用生成式 AI 整理文獻摘要，系統列出作者、篇名、期刊名稱及 數位物件識別碼（DOI）。審查人員查詢期刊與學術資料庫後，均找不到該篇文獻， 且 DOI 也無法對應任何資料，但引用格式看似完整。上述情形最符合下列何種問 題？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明標注來源可確保內容可靠與可追溯"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s2:jr_1154_s2_q25",
+        "examKey": "jr_1154_s2",
+        "examLabel": "科目二 公告試題（115年第四次）",
+        "examTitle": "科目二 公告試題：生成式AI應用與規劃（115年第四次）",
+        "route": "/exam/jr_1154_s2",
+        "questionId": "jr_1154_s2_q25",
+        "questionNumber": 25,
+        "question": "某博物館使用生成式AI，將篇幅較長的典藏研究資料改寫成90秒兒童語音導覽稿。 測試發現，若在單一提示詞中同時要求模型進行資料整理、用語轉換、篇幅控制及 內容檢查，模型容易遺漏重要史實或產生原始資料未提及的虛構敘述。下列哪一種 提示詞策略最適合改善此問題？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：標注來源可提升內容可靠性與可追溯性"
+        ],
+        "citationRank": 2,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s2:jr_1154_s2_q33",
+        "examKey": "jr_1154_s2",
+        "examLabel": "科目二 公告試題（115年第四次）",
+        "examTitle": "科目二 公告試題：生成式AI應用與規劃（115年第四次）",
+        "route": "/exam/jr_1154_s2",
+        "questionId": "jr_1154_s2_q33",
+        "questionNumber": 33,
+        "question": "某企業測試內部規章 RAG 問答系統，系統回覆時會在重要敘述後標示引用文件。 測試發現，部分回答雖然附有引用來源，但檢視引用段落後，內容僅與問題主題相 關，並未提供足以佐證該敘述的資訊。若要衡量這類問題，下列哪一組評估問題與 指標最適合？",
+        "answer": "D",
+        "confidence": "high",
+        "reasons": [
+          "補充：說明標注來源可提升可靠性與可追溯性"
+        ],
+        "citationRank": 1,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s2:jr_1154_s2_q41",
+        "examKey": "jr_1154_s2",
+        "examLabel": "科目二 公告試題（115年第四次）",
+        "examTitle": "科目二 公告試題：生成式AI應用與規劃（115年第四次）",
+        "route": "/exam/jr_1154_s2",
+        "questionId": "jr_1154_s2_q41",
+        "questionNumber": 41,
+        "question": "某影音平台使用兩種生成式 AI，依據節目資料產生數千則內容簡介。簡介沒有唯一 標準寫法，團隊希望比較內容是否符合原始資料、是否涵蓋重點及文字是否清楚， 並降低逐筆人工審查的負擔。若採用 LLM 評審（LLM-as-a-Judge），下列哪一項評 測設計最適當？",
+        "answer": "B",
+        "confidence": "high",
+        "reasons": [
+          "補充：此處提到減少人工參與的審查可能降低生成內容的準確性與品質，說明使用自動評審降低工作量時，仍應保留適當的人工品質審查。"
+        ],
+        "citationRank": 4,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s2:jr_1154_s2_q45",
+        "examKey": "jr_1154_s2",
+        "examLabel": "科目二 公告試題（115年第四次）",
+        "examTitle": "科目二 公告試題：生成式AI應用與規劃（115年第四次）",
+        "route": "/exam/jr_1154_s2",
+        "questionId": "jr_1154_s2_q45",
+        "questionNumber": 45,
+        "question": "某醫療機構使用生成式 AI 將檢查報告整理成供醫護人員閱讀的摘要，並要求模型 在每項重要結論後標示其依據。測試發現，部分摘要內容與原始報告敘述一致，但 模型標示的依據段落實際上並未支持該項結論。若希望改善此問題，下列作法何者 最適當？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：本節說明適當標注引用來源可提升內容的可靠性與可追溯性，並指出減少人工審查可能降低準確性與品質，可連結到本題對結論與引用依據進行實質核對的需求。"
+        ],
+        "citationRank": 3,
+        "citationBlockCount": 1,
+        "supplement": true,
+        "prominence": "secondary"
+      },
+      {
+        "id": "jr_1154_s2:jr_1154_s2_q49",
+        "examKey": "jr_1154_s2",
+        "examLabel": "科目二 公告試題（115年第四次）",
+        "examTitle": "科目二 公告試題：生成式AI應用與規劃（115年第四次）",
+        "route": "/exam/jr_1154_s2",
+        "questionId": "jr_1154_s2_q49",
+        "questionNumber": 49,
+        "question": "某旅遊平台導入 AI代理（AI Agent），自動產生並更新景點介紹、優惠資訊、入境 規定及緊急事件提醒的文章。由於每日內容量龐大，無法全部由人員逐筆審查。若 要兼顧發布效率與內容風險，下列審核機制何者最適當？",
+        "answer": "C",
+        "confidence": "high",
+        "reasons": [
+          "補充：此處提到標注引用來源有助於內容品質與可追溯性，也指出減少人工審查可能降低準確性，支持來源標示應配合查核使用。"
+        ],
+        "citationRank": 5,
         "citationBlockCount": 1,
         "supplement": true,
         "prominence": "secondary"

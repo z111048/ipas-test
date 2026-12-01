@@ -17,8 +17,12 @@ FW_MAP = {'Ａ': 'A', 'Ｂ': 'B', 'Ｃ': 'C', 'Ｄ': 'D', '（': '(', '）': ')'
 IMAGE_HINT_RE = re.compile(
     r'附圖|下圖|圖中|如下圖|參考下圖|圖所示|欄位概觀|外觀如下|視覺化後的外觀|參考附圖|參考.*執行結果',
 )
-CODE_HINT_RE = re.compile(r'附圖程式碼|參考.*程式碼|下列程式碼|哪.*程式碼|程式碼片段')
-SHARED_QUESTION_RE = re.compile(r'回答(?:以|第|後續)?\s*(\d+)\s*[~～\-至到]+\s*(\d+)\s*題')
+CODE_HINT_RE = re.compile(r'附圖程式碼|參考.*程式碼|下列程式碼|哪.*程式碼|程式碼片段|以下部分程式碼')
+# 題幹字面含「圖中」等提示字但原卷其實沒有附圖的題：不做機器裁切（逐頁目視確認，2026-11-30）。
+NO_IMAGE_QUESTION_IDS = frozenset({'jr_1154_s2_q8', 'mid_1152_s1_q31'})
+# 2026-11-30 起的新卷：題組共用附圖一律掛到組內每一小題（見 attach_exam_images）。
+ATTACH_ALL_SHARED_IMAGES_KEYS = frozenset({'jr_1154_s1', 'jr_1154_s2', 'mid_1152_s1', 'mid_1152_s2', 'mid_1152_s3'})
+SHARED_QUESTION_RE = re.compile(r'回答(?:以|第|後續第?)?\s*(\d+)\s*[~～\-至到]+\s*(\d+)\s*題')
 OPTION_ANCHOR_RE = re.compile(r'(?:^|[\s;；])\(?([A-D])\)|選項\s*([A-D])\s*[:：]')
 # Option labels normally start a line. A few compact code questions put the
 # next label after a semicolon on the same line. Requiring one of those two
@@ -676,7 +680,16 @@ def attach_exam_images(level: str, key: str, questions: list[dict]) -> None:
                 or bool((assets_by_page.get(page_index + 1) or {}).get('images'))
             )
         )
-        if not question_needs_image(question, has_nearby_assets):
+        # 題組小題常只問「ts['ma2'] 的第一個值為何？」而不提附圖，舊規則會漏掛共用附圖，
+        # 整組題失去唯一作答依據。只對列名考卷生效：舊卷的附圖已逐題人工策展並綁定審查雜湊。
+        has_shared_images = (
+            key in ATTACH_ALL_SHARED_IMAGES_KEYS
+            and qnum is not None
+            and bool(shared_by_qnum.get(qnum))
+        )
+        if question.get('id') in NO_IMAGE_QUESTION_IDS:
+            continue
+        if not has_shared_images and not question_needs_image(question, has_nearby_assets):
             continue
 
         selected: list[dict] = []

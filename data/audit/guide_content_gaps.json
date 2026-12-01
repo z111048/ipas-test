@@ -2,8 +2,8 @@
  "description": "Internal list of exam concepts the learning guide does not cover (from data/guide_citation_primary.json gap). Not shown in the frontend.",
  "generatedOn": "2026-11-03",
  "source": "data/guide_citation_primary.json",
- "count": 702,
- "primaryEmpty": 387,
+ "count": 936,
+ "primaryEmpty": 520,
  "gaps": [
   {
    "level": "中級",
@@ -4918,6 +4918,1644 @@
    "questionId": "sample_q69",
    "primaryEmpty": true,
    "gap": "教材未介紹 TTQA、HumanEval、MBPP 等基準測試資料集，也未說明各資料集評測的知識範疇與適用任務。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q2",
+   "primaryEmpty": true,
+   "gap": "教材未介紹槽位填充（slot filling）的定義與作用，僅提及意圖辨識及 NER。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q3",
+   "primaryEmpty": false,
+   "gap": "教材未說明TF-IDF降權與停用詞移除的差異。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q4",
+   "primaryEmpty": false,
+   "gap": "教材未說明在有限標註資料下，微調中文預訓練 Transformer 編碼器為何能優於詞袋特徵或從頭訓練，並有效處理否定與轉折語意。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q5",
+   "primaryEmpty": false,
+   "gap": "教材未說明邊界框面積不等於物體實際面積"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q6",
+   "primaryEmpty": true,
+   "gap": "教材未介紹以重疊區塊（Patch）分塊推論、局部座標轉換回原圖與重複偵測去除，也未說明梯度檢查點對推論時 VRAM 的影響，故無法從教材直接判斷正確答案。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q8",
+   "primaryEmpty": true,
+   "gap": "教材未說明混合檢索（結合關鍵字檢索與向量檢索）能改善條號、函令字號等精確字面查詢的召回與排序"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q9",
+   "primaryEmpty": false,
+   "gap": "教材未說明可用少量瑕疵影像微調預訓練擴散模型、依類別提示生成有別於既有形態的新影像，也未說明生成影像須由專家抽檢合理性，亦未比較幾何亮度變換與像素內插無法產生新形態的限制。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q10",
+   "primaryEmpty": true,
+   "gap": "教材只說明 MHA 各頭有獨立 Query/Key/Value 權重，未說明 GQA 讓多個查詢頭共用較少 Key/Value 頭可縮小每位使用者的 KV 快取，也未說明 KV 快取隨文件長度成長並佔用 VRAM、因此限制同時使用者數。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q11",
+   "primaryEmpty": true,
+   "gap": "教材僅泛論 RAG 的定義，未說明檢索失敗時可微調嵌入模型提升口語提問的檢索命中率，也未區分檢索端與生成端改善方式的成本差異。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q12",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 Agent Skills 的漸進式載入機制，也未說明 SKILL.md、references/、scripts/ 各自的用途與執行方式，因此無法判斷何者最合適。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q13",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 DPO 與偏好對齊，也未比較監督式微調與偏好訓練的差異。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q14",
+   "primaryEmpty": false,
+   "gap": "教材未說明缺失模態的處理方式，例如訓練時隨機遮蔽部分資料來源，使模型在病患缺少基因檢測時仍能預測"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q15",
+   "primaryEmpty": true,
+   "gap": "教材未說明 BLEU 是以 n-gram 精確率比對參考譯文計分，也未指出同義改寫會因 n-gram 不匹配而降低分數。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q16",
+   "primaryEmpty": true,
+   "gap": "教材未說明文件理解模型需共同編碼文字內容、座標位置與影像特徵，以建立欄位與內容的對應關係。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q17",
+   "primaryEmpty": true,
+   "gap": "教材只把晚期融合定義為「特徵層級整合」，未說明晚期融合是在各模型獨立訓練後，於決策層對各自的輸出機率（結果）進行加權平均整合。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q18",
+   "primaryEmpty": false,
+   "gap": "教材未說明 CLIP 具備圖文檢索（以文字搜尋未標註圖片）的能力，也未將圖文檢索功能對應到 CLIP。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q19",
+   "primaryEmpty": true,
+   "gap": "教材未說明應以涵蓋實際部署情境（逆光、陰雨天候、各型無人機相機）的獨立驗證集進行分組評估，也未說明須實測模型版本復原（Rollback）機制"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q20",
+   "primaryEmpty": true,
+   "gap": "教材未介紹分層實驗設計：在各分群內隨機分派實驗組與對照組、同期間對照、優惠成本相當，也未說明前後比較與依消費力分組造成的混淆偏誤。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q21",
+   "primaryEmpty": false,
+   "gap": "教材未說明依問題難度將簡單請求分流給小模型、複雜請求才交給大模型的模型路由（大小模型分工）策略，也未直接把量化與降低用電量、碳排放的效益連結起來。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q22",
+   "primaryEmpty": false,
+   "gap": "教材只泛論以GPU/TPU加速訓練，未說明推論負載可由現有CPU以夜間批次處理即滿足時效、無須為推論配置GPU，亦未比較常駐購置與隨需租用的成本權衡"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q23",
+   "primaryEmpty": true,
+   "gap": "教材未介紹Champion-Challenger機制，也未說明如何以受控真實流量比較新舊模型的業務指標並漸進擴大。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q24",
+   "primaryEmpty": false,
+   "gap": "教材未說明資料漂移可由輸入特徵分布監控在標籤回收前預警，也未說明概念漂移須待回收標籤後以模型成效指標確認。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q25",
+   "primaryEmpty": false,
+   "gap": "教材未明確說明標註者間一致性指標的監控方式與資深醫師仲裁流程。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q26",
+   "primaryEmpty": true,
+   "gap": "教材未介紹第三方模型供應鏈風險、不安全反序列化（torch.load／.pkl 載入時執行程式碼）、safetensors 純權重格式，以及模型來源與雜湊值驗證。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q27",
+   "primaryEmpty": false,
+   "gap": "教材未說明代碼對照表僅留存院內系統的實務作法與權限控管"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q28",
+   "primaryEmpty": true,
+   "gap": "教材未說明間接提示注入的防護機制，特別是 Agent 讀取郵件內容後，寄信前須由員工確認收件者與附件的 human-in-the-loop 控管。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q29",
+   "primaryEmpty": true,
+   "gap": "教材未介紹對抗樣本、對抗訓練，以及以全新攻擊圖樣驗證穩健性的概念。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q31",
+   "primaryEmpty": false,
+   "gap": "教材未說明主成分是原始特徵的混合、無法回溯對應到個別原始特徵，因此無法回答哪些客戶行為導致流失（失去解釋能力）。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q32",
+   "primaryEmpty": true,
+   "gap": "教材未說明淺層與深層卷積層的特徵階層差異，以及凍結淺層、微調深層的遷移學習策略。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q34",
+   "primaryEmpty": false,
+   "gap": "教材未說明影像嵌入與向量檢索可依外觀相似度排序檢索，也未說明影像分類僅能做到類別判定、無法處理相似度排序需求"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q35",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 pandas 的 sort_values()、by 與 ascending 參數，也未區分 sort_index() 與欄位值排序。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q36",
+   "primaryEmpty": true,
+   "gap": "教材未說明基尼重要度對高類別數特徵的偏誤、驗證集排列重要度的用途，以及預測重要度不等於因果、SHAP 不能取代泛化驗證。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q37",
+   "primaryEmpty": false,
+   "gap": "教材未明確比較監督式與非監督式對標籤資料的需求。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q38",
+   "primaryEmpty": false,
+   "gap": "教材未說明依旅客分組切分（GroupKFold）以處理群組相依性與跨集合資訊洩漏。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q39",
+   "primaryEmpty": false,
+   "gap": "教材只定義缺失類型（含「高收入者較不填寫」的 MNAR 例子），未說明面對 MNAR 時除新增缺失指標外，還須依追訪結果校正未填者的收入補值後再訓練"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q40",
+   "primaryEmpty": true,
+   "gap": "教材未說明置中移動平均會涵蓋預測日之後的銷量、推論時無法取得而形成資訊洩漏，也未強調特徵可用性與離線／上線推論條件一致性。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q41",
+   "primaryEmpty": true,
+   "gap": "教材未介紹特徵儲存庫的時間點正確性（point-in-time correctness）、時間點關聯，以及以最新特徵回填歷史交易所造成的資料洩漏。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q42",
+   "primaryEmpty": false,
+   "gap": "教材未說明多標籤分類應將輸出層改為各類別獨立的 sigmoid，並改用二元交叉熵（BCE）作為損失函數重新訓練"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q43",
+   "primaryEmpty": true,
+   "gap": "教材未說明 RAG 流程中文件清理與切分、向量化建索引、依使用者權限設定檢索過濾條件、生成回答及標示引用來源與記錄回饋的執行順序。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q44",
+   "primaryEmpty": true,
+   "gap": "教材未說明模型登錄庫（Model Registry）可登錄各版模型來源紀錄與所處階段，並集中管理各階段的版本升降"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q45",
+   "primaryEmpty": true,
+   "gap": "教材未說明以嵌入相似度比對的語意快取機制，以及條款更新時使快取失效的做法。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q46",
+   "primaryEmpty": false,
+   "gap": "教材未說明密集矩陣運算為何使非結構化剪枝無法降低延遲的運算原理。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q47",
+   "primaryEmpty": true,
+   "gap": "教材未說明逾時或未取得推論結果時的例外處理，也未要求將逾時影片暫緩上架轉人工，及以違規漏放比例納入驗收。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q48",
+   "primaryEmpty": true,
+   "gap": "教材未說明容器映像應使用唯一版本標籤，並以映像摘要（Image Digest）部署正式環境與查核執行版本，以避免節點快取 latest 造成版本不一致。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q49",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 MCP stdio 傳輸規範：每則訊息須為單行 JSON、以換行字元結尾做為訊息邊界，且訊息內容不得含實際換行字元。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s1",
+   "questionId": "mid_1152_s1_q50",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 Agent Skills 的命名與 description 撰寫慣例，尤其未說明名稱應具體、描述採第三人稱並涵蓋功能與使用時機。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q1",
+   "primaryEmpty": false,
+   "gap": "教材未說明平均數加減兩倍標準差在偏態分布的適用限制。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q2",
+   "primaryEmpty": true,
+   "gap": "教材未說明 np.std 的 ddof=0 除以 n、ddof=1 除以 n−1，因此 ddof=1 的樣本標準差較大、相同容量偏差得到的 Z-score 較小，且以 n−1 估計產線變異較為適當"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q3",
+   "primaryEmpty": true,
+   "gap": "教材未說明如何以常態累積分布函數（CDF）計算規格上下限間的良率，也未說明平均值偏離規格中心時不良品會集中於單側（超出上限側），因此無法據以判斷應優先調整平均值或降低變異。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q4",
+   "primaryEmpty": false,
+   "gap": "教材未明確說明完成通數X與轉接通數Y的互補關係X+Y=12，及Y≤2等價於X≥10。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q5",
+   "primaryEmpty": false,
+   "gap": "教材未說明依預期效果量事前估算每組所需樣本數、再依流量決定實驗期間的具體做法，也未說明檢定力不足時不得事後重新估算樣本數或更改主要指標。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q6",
+   "primaryEmpty": false,
+   "gap": "教材未說明卡方獨立性檢定在 p<0.05 時的結論解讀：拒絕虛無假設僅代表兩變數存在統計上的關聯，並不表示其中一方造成另一方（關聯不等於因果）。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q7",
+   "primaryEmpty": false,
+   "gap": "教材未說明依各問題類別實際流量占比進行「比例分層隨機抽樣」的作法，也未區分等量分群抽樣與比例分層抽樣在代表性上的差異。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q9",
+   "primaryEmpty": false,
+   "gap": "教材未介紹非劣性檢定與容許劣化界限的假設設定方式，亦未說明百分點與相對百分比之差異。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q11",
+   "primaryEmpty": true,
+   "gap": "教材僅泛談抽樣加權與信賴區間可校正非隨機抽樣偏誤，未說明應依活躍度分層隨機抽樣、追訪未回覆者、結合抽樣與回覆資訊加權，以及加權後檢查剩餘偏差的作法。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q12",
+   "primaryEmpty": false,
+   "gap": "教材未明述匯入時以合理範圍檢查（range check）的具體做法。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q13",
+   "primaryEmpty": false,
+   "gap": "教材未說明資料湖保存原始 JSON 後，仍需經 ETL 轉為結構化資料表載入資料倉儲，以供應營運部門穩定的每日報表查詢（湖倉分工的 ETL 流程）"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q14",
+   "primaryEmpty": false,
+   "gap": "教材未說明夜間批次建立區域、門市、品項等多層級彙總表，以及儀表板預設讀取彙總層、向下鑽研時才查詢明細分割的分層策略。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q15",
+   "primaryEmpty": false,
+   "gap": "教材未說明開放表格格式如何處理欄位結構演進與時間點查詢的具體作法。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q16",
+   "primaryEmpty": false,
+   "gap": "教材未說明以 CDC 串流維持近即時庫存並進行預留，也未說明財務每日結算報表應載入資料倉儲（串流與批次分流供應）的架構"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q17",
+   "primaryEmpty": false,
+   "gap": "教材未明確區分R²與相關係數，也未澄清未解釋變異比例不等於平均百分比誤差。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q18",
+   "primaryEmpty": false,
+   "gap": "教材未明說對數轉換與 K-Means 分箱不保證等頻，亦未直接比較各分箱法優劣。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q19",
+   "primaryEmpty": false,
+   "gap": "教材未明說標準化不能消除共線性，亦未直述自編碼器特徵不易解讀"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q20",
+   "primaryEmpty": false,
+   "gap": "教材未明確比較三者成本高低，也未明言過濾法不保證最佳。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q21",
+   "primaryEmpty": false,
+   "gap": "教材未說明對數轉換可處理乘法誤差與殘差離散程度隨營收放大的變異數不齊問題，也未說明反轉換回原金額尺度時需做偏差校正（如 smearing 估計）才能正確預測條件平均營收。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q22",
+   "primaryEmpty": false,
+   "gap": "教材未說明 L1 懲罰會受特徵數值尺度影響，未標準化會使數值尺度小的特徵（如年收入）係數被過度壓縮為 0，也未能連結到應先標準化再以交叉驗證重選 λ 的處置。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q23",
+   "primaryEmpty": false,
+   "gap": "教材未說明含截距項的線性迴歸若將類別變數以 One-Hot 編碼全部納入，會產生虛擬變數陷阱（完全共線性、設計矩陣無法求逆），因而須改採 k-1 個虛擬變數並指定一季為基準類別。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q24",
+   "primaryEmpty": false,
+   "gap": "教材未明言 Lift 接近 1 代表缺乏額外搭配關聯，也未直接說明熱門商品造成高信賴度偽關聯。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q25",
+   "primaryEmpty": true,
+   "gap": "教材未說明時間序列資料須依時間先後切分，且補值與標準化參數僅能由訓練集決定，以避免前視偏誤與資料洩漏。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q27",
+   "primaryEmpty": false,
+   "gap": "教材未明示LDA判別維度上限為類別數減一，也未說明標準t-SNE無法直接轉換新樣本。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q28",
+   "primaryEmpty": true,
+   "gap": "教材未介紹時間序列切分、滾動回測，以及隨機切分造成時間資訊洩漏與評估過度樂觀。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q29",
+   "primaryEmpty": true,
+   "gap": "教材未說明SMOTE等重取樣須先切分、僅對訓練集執行，未直接解釋全量過採樣造成資料洩漏。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q30",
+   "primaryEmpty": true,
+   "gap": "教材未介紹編輯距離與 Jaccard 相似度的定義，也未直接定義歐氏距離。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q31",
+   "primaryEmpty": true,
+   "gap": "教材未說明特徵標準化、輪廓係數、WCSS 與群數選擇，也缺行銷可解釋性判準。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q32",
+   "primaryEmpty": false,
+   "gap": "教材未說明以熱力圖總覽多特徵兩兩相關係數矩陣，可用於找出重複資訊欄位並作為共線性檢查與特徵篩選的依據。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q33",
+   "primaryEmpty": true,
+   "gap": "教材只定義 Z 分數與 IQR 門檻，未說明右偏分布與客群尺度差異下全域門檻的限制，也未介紹依客群分層建立基準、納入交易頻率等動態行為特徵，亦未說明 Min-Max 縮放不改變 Z 分數。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q34",
+   "primaryEmpty": true,
+   "gap": "教材未說明需以標註樣本微調分類與 NER 模型，也未說明以地理編碼（Geocoding）將擷取之地址對應至行政區。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q35",
+   "primaryEmpty": true,
+   "gap": "教材未介紹曝光偏差與選擇偏差、未曝光不等於未點擊、隨機探索與非零曝光機率、推薦機率（propensity）與離線評估，以及保留部分流量做線上A/B測試的架構，因此無法據此判定A、B、C為何不可行。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q36",
+   "primaryEmpty": false,
+   "gap": "教材未說明生成（合成）通報須逐筆人工檢核類別與事實正確性，也未說明最終測試集須採用未參與生成的真實通報，以避免資料洩漏造成離線評估過度樂觀"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q37",
+   "primaryEmpty": true,
+   "gap": "教材僅說明 RAG 的一般定義與範例，未說明語意區塊化並附版本元資料、向量索引增量更新、Top-K 檢索區塊長度限制，以及以檢索取代長上下文注入來解決忽略中段關鍵條文的問題。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q38",
+   "primaryEmpty": false,
+   "gap": "教材未說明差分隱私如何防止外部使用者透過多次重複查詢或交叉比對反推個體敏感資訊"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q39",
+   "primaryEmpty": false,
+   "gap": "教材未說明向量內積的計算方式（元素對應相乘後加總）與餘弦相似度公式 cos = a·b / (|a||b|)，僅以「對應程度」籠統描述。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q40",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 groupby／agg 彙總、left join 保留左表、fillna 與 0÷0 產生 NaN 的規則"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q41",
+   "primaryEmpty": false,
+   "gap": "教材未說明 subset 與 keep 參數的語法細節"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q42",
+   "primaryEmpty": false,
+   "gap": "教材未說明 proportions_ztest 以虛無假設下的合併比例與標準誤建構統計量，也未說明 ttest_ind 對 0/1 資料的處理及連續性校正，故選項 B、C 的細節無法從教材判斷。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q43",
+   "primaryEmpty": false,
+   "gap": "教材未澄清 p 值並非「拒絕虛無假設後，該結論本身為錯誤」的機率，也未說明此為常見的 p 值誤解。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q44",
+   "primaryEmpty": false,
+   "gap": "教材未說明 multipletests 的 alpha 參數與 Bonferroni 會自動除以比較次數，也未區分 FDR 與 FWER。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q45",
+   "primaryEmpty": true,
+   "gap": "教材未介紹以時間索引 resample('1h') 分組並用 sum() 計算每小時 kWh 總和，亦未提供 hourly 資料。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q46",
+   "primaryEmpty": true,
+   "gap": "教材未說明整數 rolling 視窗的 min_periods 預設等於視窗大小，以及視窗內有效資料不足時會產生 NaN。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q47",
+   "primaryEmpty": false,
+   "gap": "教材僅點出重取樣定義，未說明頻率字串須寫成 '30min' 及與移動視窗的差異細節"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q48",
+   "primaryEmpty": true,
+   "gap": "教材只說明 DBSCAN 會將離群點標示為雜訊，未說明程式中 noise_points 儲存的是雜訊點在原始資料的索引位置，也未說明末端 [0] 的用途與 noise_points 長度為 0 的意義。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q49",
+   "primaryEmpty": false,
+   "gap": "教材未明言DBSCAN以-1標記雜訊，及len(set(labels))需扣除該標籤。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s2",
+   "questionId": "mid_1152_s2_q50",
+   "primaryEmpty": false,
+   "gap": "教材未直接說明調大 Eps 會擴大鄰域、使鄰域點數達到 MinPts 而減少被標為雜訊的點，也未說明調升 MinPts 會使雜訊增加。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q1",
+   "primaryEmpty": true,
+   "gap": "教材未說明標準誤公式 SE≈SD／√n，也未闡述標準誤減半需樣本數增為四倍。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q2",
+   "primaryEmpty": true,
+   "gap": "教材未介紹詹森-夏農散度，也未說明KL散度不對稱及零機率問題"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q3",
+   "primaryEmpty": false,
+   "gap": "教材僅列出 SVD 分解式與右奇異向量「對應特徵方向」的片段，未說明對均值歸零後的資料矩陣做截斷式 SVD 時，其右奇異向量即等於共變異數矩陣的特徵向量（即 PCA 主成分方向），以及為何可直接對資料矩陣分解以避免 300×300 共變異數矩陣的數值精度誤差。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q4",
+   "primaryEmpty": false,
+   "gap": "教材未明確說明PCA為非監督式、不以良率目標變數挑選主成分。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q5",
+   "primaryEmpty": true,
+   "gap": "教材未說明 L2 正規化會使各向量長度為 1，使內積等同餘弦相似度，且在向量等比例縮放時不影響排序結果"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q7",
+   "primaryEmpty": false,
+   "gap": "教材未說明增加 K 值可透過多數鄰居投票稀釋個別誤標（標籤雜訊）樣本的影響"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q8",
+   "primaryEmpty": false,
+   "gap": "分類小節未明確寫出節點層級特徵抽樣，僅迴歸小節提及；亦未說明Boosting依錯誤調整樣本權重。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q9",
+   "primaryEmpty": false,
+   "gap": "教材未明示ε鄰域樣本數須包含自身。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q10",
+   "primaryEmpty": true,
+   "gap": "教材未說明切分後整體基尼不純度須按子節點樣本占比加權比較，亦未提供不純度下降量的計算。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q11",
+   "primaryEmpty": false,
+   "gap": "教材未說明多重共線性下為何應選 Ridge 而非 Lasso（L1 只會任意保留其中一個高度相關特徵、係數仍不穩定），也未說明需以驗證集選擇正則化超參數。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q12",
+   "primaryEmpty": false,
+   "gap": "教材未直接說明機率校準的執行方式，以及相依特徵造成過度自信的完整機制。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q13",
+   "primaryEmpty": true,
+   "gap": "教材未說明標準縮放點積注意力（Scaled Dot-Product Attention）的運算流程：先將 Query 與 Key 的點積除以 √dₖ，再對每個 Query 對各 Key 的分數做 Softmax 正規化，最後以權重對 Value 加權彙整。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q14",
+   "primaryEmpty": true,
+   "gap": "教材未說明以 NumPy 實作時，更新函式回傳的新陣列須重新指定給模型參數，前向傳播才會使用更新後數值。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q15",
+   "primaryEmpty": true,
+   "gap": "教材未介紹卷積層參數量與 FLOPs 的計算公式，也未說明 1×1 卷積降維為何能大幅減少後續 3×3 卷積的成本。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q16",
+   "primaryEmpty": true,
+   "gap": "教材未介紹GNN對鄰近節點的特徵聚合、對新節點的歸納式推論，以及僅能使用判定時間點前資訊以避免資料洩漏等概念。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q17",
+   "primaryEmpty": false,
+   "gap": "教材未說明BN的正則化效果，也未說明是否需搭配Dropout及依驗證結果判斷。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q18",
+   "primaryEmpty": false,
+   "gap": "教材未說明目標編碼的平滑（Smoothing）與折外編碼的具體作法。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q19",
+   "primaryEmpty": true,
+   "gap": "教材未說明的關鍵概念：SMOTE 只能在切分後、僅對訓練集進行過採樣，測試集須保持原始類別比例以避免資料洩漏；也未說明須先做分層切分以維持不平衡資料的類別比例。P1 僅泛述分層抽樣（且屬影像資料前處理），P2 僅泛述 SMOTE 定義。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q20",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 -100 標籤遮罩與有效監督 token 的觀念、左右截斷對保留監督目標的影響，以及零有效標籤導致平均損失為 NaN 的機制，因此無法直接支撐選項 D。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q21",
+   "primaryEmpty": true,
+   "gap": "教材未介紹DPO、偏好資料的長度偏差，以及偏好判別率等代理指標改善不等於實際任務表現的觀念"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q22",
+   "primaryEmpty": true,
+   "gap": "教材未說明 LightGBM 的原生缺失值處理機制，也未說明 SHAP 可用於解釋個別客戶預測的特徵貢獻"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q23",
+   "primaryEmpty": true,
+   "gap": "教材未說明AUC在分數方向反轉時會變為1−原AUC，也未涵蓋推論API輸出欄位與類別對應的檢查。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q24",
+   "primaryEmpty": false,
+   "gap": "教材未直接說明隨機切分造成未來資訊洩漏，以及滾動時間窗回測的做法"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q25",
+   "primaryEmpty": false,
+   "gap": "教材未明確定義精確率（Precision），僅說明其與召回率的調和關係。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q26",
+   "primaryEmpty": false,
+   "gap": "教材未說明當兩模型資料規模差異大時，R² 不宜直接跨模型比較，應改採 WAPE 等相對誤差指標來評估。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q27",
+   "primaryEmpty": true,
+   "gap": "教材未說明依信心分數排序、一對一配對及重複偵測計為FP的規則。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q30",
+   "primaryEmpty": false,
+   "gap": "教材未說明梯度裁剪（Gradient Clipping）的作用與其對後期震盪的侷限，因此無法據此排除選項 D。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q31",
+   "primaryEmpty": true,
+   "gap": "教材未說明在小資料量且影像與預訓練資料差異明顯時，應解凍後段特徵層，並以比分類頭更小的學習率進行微調（分層學習率），也缺少這類遷移學習微調策略與从头訓練、全模型微調的比較"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q32",
+   "primaryEmpty": false,
+   "gap": "教材未說明學習率調低後須同步提高最大訓練輪數（n_estimators），並以早停取最佳驗證 AUC 與原設定比較"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q33",
+   "primaryEmpty": false,
+   "gap": "教材未說明可以依驗證集的 PR 曲線選定分類判定門檻（以及為何不可在測試集上反覆調門檻）"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q34",
+   "primaryEmpty": true,
+   "gap": "教材僅泛稱量化可降低記憶體需求，未說明 QLoRA 是將基礎模型以 4-bit 量化並凍結、只訓練 LoRA 適配器，且每步訓練通常較慢。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q35",
+   "primaryEmpty": false,
+   "gap": "教材未說明當教師預測與人工標籤不一致時，應降低該樣本模仿教師的損失權重（樣本層級的損失加權）"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q36",
+   "primaryEmpty": true,
+   "gap": "教材僅點到差分隱私與梯度裁剪的定義，未說明雜訊倍率σ＝雜訊標準差／裁剪門檻，也未說明隱私會計中取樣率、更新步數與δ如何決定ε，因此無法據此判斷同比例縮放不改變ε。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q38",
+   "primaryEmpty": false,
+   "gap": "教材未說明分群樣本（正例僅 12 筆）過小會使漏判率估計不穩定，需以信賴區間對照可接受的差距來判斷差異是否值得改善"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q39",
+   "primaryEmpty": true,
+   "gap": "教材未介紹反事實公平性（Counterfactual Fairness）與因果模型介入的概念，也未說明固定個體背景因素後，依因果模型重新推估受訓機會等下游變數，再比較推薦結果的檢驗方式，因此無法直接支撐正確選項。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q40",
+   "primaryEmpty": false,
+   "gap": "教材未明確對應Tanh為(-1,1)、Sigmoid為(0,1)，也未說明ReLU死神經元與Leaky ReLU定義"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q41",
+   "primaryEmpty": true,
+   "gap": "教材未說明張量形狀、批次維度（64）與線性層 in_features→out_features 的維度轉換，也未說明 ReLU 不改變形狀。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q42",
+   "primaryEmpty": true,
+   "gap": "教材只講反向傳播與梯度的上位原理，未說明 PyTorch 中計算梯度須對損失張量呼叫 loss.backward()（也未區分 optimizer.step() 才是更新權重）。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q43",
+   "primaryEmpty": true,
+   "gap": "教材未說明 PyTorch 的梯度會累加，也未介紹 zero_grad() 清除梯度的功能。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q44",
+   "primaryEmpty": false,
+   "gap": "教材未說明平均損失的梯度須依累積批數平均（每批損失除以4），也未明述backward對.grad的累加機制與清除時機。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q45",
+   "primaryEmpty": true,
+   "gap": "教材未說明線性 warmup 學習率排程器的總步數應如何計算（total_steps 與 num_epochs、len(train_loader) 的關係），也未說明每次 optimizer.step() 後呼叫 scheduler.step() 時學習率如何線性衰減至 0"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q46",
+   "primaryEmpty": true,
+   "gap": "教材僅定義標準化為轉為平均值0、標準差1，未說明於切分前以全部樣本估計平均值與標準差會使測試折資訊進入轉換參數而形成資料洩漏，也未說明應將 StandardScaler 移入 Pipeline 逐折 fit。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q47",
+   "primaryEmpty": true,
+   "gap": "教材未說明以同一組交叉驗證折挑選超參數會使驗證分數間接參與模型選擇、造成 best_score_ 樂觀偏誤，也未說明應以巢狀交叉驗證取得較不偏的預期表現估計。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q48",
+   "primaryEmpty": false,
+   "gap": "教材未說明分層切分、refit=False 及以最佳參數重新訓練最終模型的細節"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q49",
+   "primaryEmpty": false,
+   "gap": "教材未明確說明Ridge（L2）只壓縮係數、不會恰好縮為零，難以直接確認z_ridge=0。"
+  },
+  {
+   "level": "中級",
+   "exam": "mid_1152_s3",
+   "questionId": "mid_1152_s3_q50",
+   "primaryEmpty": false,
+   "gap": "教材未說明以 np.where 取得非零係數之位置索引的程式寫法，也未比較布林索引與索引取值的差別"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q1",
+   "primaryEmpty": true,
+   "gap": "教材未說明混合式 AI（Hybrid AI）的定義，也就是結合資料驅動模型與人工設定規則。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q3",
+   "primaryEmpty": true,
+   "gap": "教材未明確說明透明度原則要求告知受影響者 AI 參與方式、使用目的與系統限制；僅有公開決策流程與標示 AI 生成內容的相鄰敘述。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q4",
+   "primaryEmpty": true,
+   "gap": "教材未介紹《人工智慧基本法》較高風險AI應用應依風險程度標示注意事項或警語的明文義務。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q5",
+   "primaryEmpty": true,
+   "gap": "教材未說明訓練資料取樣偏差（類別比例失衡、與實際母體分佈不一致）會使模型偏重過度代表的折扣商品類別，導致推薦結果與平日實際需求產生落差。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q6",
+   "primaryEmpty": true,
+   "gap": "教材未介紹人在迴圈內（Human-in-the-loop）、人在迴圈上（Human-on-the-loop）等監督方式，也沒有說明依介入時點與核准權區分監督類型。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q7",
+   "primaryEmpty": false,
+   "gap": "教材未說明半結構化資料（如 JSON）欄位不固定、須先解析內容才能依欄位篩選與統計，因而無法滿足「匯入後不需再解析」的需求"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q8",
+   "primaryEmpty": true,
+   "gap": "教材未提供名目類別、順序類別與數值資料的定義與判別原則"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q9",
+   "primaryEmpty": true,
+   "gap": "教材未介紹獨熱編碼（One-hot Encoding）的定義，也未說明高基數類別特徵會造成維度膨脹、稀疏欄位與稀少類別樣本不足等問題，亦未區分類別編碼與樣本加權、缺失值補值的差異。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q10",
+   "primaryEmpty": false,
+   "gap": "教材未說明如何經系統紀錄、維修紀錄與其他感測器交叉比對，確認極端值為設備故障前的真實早期特徵訊號，並據此保留作為訓練資料"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q11",
+   "primaryEmpty": false,
+   "gap": "教材未提供指示性分析（Prescriptive）的定義，無法直接判定(3)屬指示性。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q12",
+   "primaryEmpty": false,
+   "gap": "教材未說明特徵選擇會移除無關或資訊相似的欄位，且保留欄位原有意義（以區別於降維）"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q13",
+   "primaryEmpty": true,
+   "gap": "教材未說明資料捕撈（Data Dredging）與多重同時檢定會累積型一錯誤、提高偶然發現顯著關聯的機率"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q14",
+   "primaryEmpty": true,
+   "gap": "教材未介紹對數轉換、右偏分布及長尾壓縮效果"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q15",
+   "primaryEmpty": false,
+   "gap": "教材僅點名差分隱私，未說明雜訊強度與隱私預算如何平衡統計可用性，也未比較資料遮罩、k-匿名化與存取權限控管的適用範圍。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q16",
+   "primaryEmpty": true,
+   "gap": "教材只泛論匿名化、加密與存取控制，未說明代碼化後仍須檢查並遮罩對話文字中的識別資訊，也未說明分離控管代碼對照表及資料不得離開內網的具體做法。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q17",
+   "primaryEmpty": true,
+   "gap": "教材未介紹依使用目的分開管理、資料最小化、移除直接識別欄位及位置資訊概化等隱私保護原則。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q18",
+   "primaryEmpty": false,
+   "gap": "教材未明確定義半監督式學習（少量標記搭配大量未標記資料）的作法，僅能由監督式與非監督式學習推知。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q19",
+   "primaryEmpty": false,
+   "gap": "教材未明確說明測試集僅能做一次最終評估、不得用於調整超參數，也未說明可由訓練與驗證準確率的落差判斷泛化能力"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q20",
+   "primaryEmpty": false,
+   "gap": "教材未明說類別編號僅為標籤、不具實際時間數值意義。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q23",
+   "primaryEmpty": true,
+   "gap": "教材未說明混合近期資料與代表性歷史樣本、避免大量歷史資料稀釋近期模式，以及依通路、時段與商品分組評估的做法。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q24",
+   "primaryEmpty": true,
+   "gap": "教材未介紹混淆矩陣的定義（實際類別與預測類別的交叉統計、非對角線為誤分類），也未說明它與ROC曲線、特徵重要性、降維視覺化的差異。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q25",
+   "primaryEmpty": false,
+   "gap": "教材未特別說明半監督式學習，但不影響以獎勵回饋判定強化學習。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q27",
+   "primaryEmpty": true,
+   "gap": "教材只定義 SVM 會最大化類別間隔，未說明最大間隔可容忍特徵小幅變動、提升模型穩健性，因而降低輸入條件略有改變就翻轉判斷結果的情形。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q28",
+   "primaryEmpty": true,
+   "gap": "教材未直接介紹決策樹剪枝（移除效益有限分支以降低模型複雜度）的概念。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q29",
+   "primaryEmpty": false,
+   "gap": "教材未直接說明 LSTM 特別適合語音等時間序列資料，只能由循環神經網路段落推得；也未直接比較分群與分類任務的差異。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q30",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 LIME 的局部替代模型、模型無關特性，以及局部解釋與全局解釋的差異。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q31",
+   "primaryEmpty": true,
+   "gap": "教材未介紹顯著性圖（Saliency Map），也未討論解釋結果對輸入影像微小變化是否穩定的問題。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q32",
+   "primaryEmpty": true,
+   "gap": "教材未介紹部分依賴圖（PDP）的定義，也未說明其呈現平均預測反應、無法呈現個別預測反應之特性。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q33",
+   "primaryEmpty": false,
+   "gap": "教材未說明低精度推論所需的硬體與軟體支援細節。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q34",
+   "primaryEmpty": true,
+   "gap": "教材未介紹遞迴語言模型（RLM）、上下文視窗限制，以及將長文存放模型外部、以程式檢視切分、分解子任務再整合的推論策略，也未區別 RLM 與 RAG、長上下文擴展、重新訓練之差異。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q36",
+   "primaryEmpty": false,
+   "gap": "教材未說明 GAN 以生成器一次前向運算產生影像、推論較快，以及擴散模型須反覆去除雜訊。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q37",
+   "primaryEmpty": true,
+   "gap": "教材未說明模型反覆以自身生成之合成資料訓練後，會逐漸偏向常見或均值內容、稀有特徵與輸出行多樣性下降（模型崩潰）的機制與後果。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q38",
+   "primaryEmpty": true,
+   "gap": "教材未定義上下文腐化，也未說明累積的過時或衝突對話資訊會干擾當前任務。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q39",
+   "primaryEmpty": true,
+   "gap": "教材未說明「引用幻覺」：模型會產生格式完整、看似正確但實際不存在或無法驗證的文獻來源與 DOI。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q40",
+   "primaryEmpty": false,
+   "gap": "教材未比較VAE、GAN與擴散模型的生成機制差異，亦未明述從潛在分佈取樣的步驟"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q41",
+   "primaryEmpty": false,
+   "gap": "教材未明述降低隨機性不保證 RAG 回答與來源文件一致。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q42",
+   "primaryEmpty": true,
+   "gap": "教材未說明時間序列資料須依時間先後切分，以避免訓練用到未來資料。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q43",
+   "primaryEmpty": true,
+   "gap": "教材未說明自注意力需計算 Token 兩兩關聯、計算量隨輸入長度呈平方成長，也未區分參數數量與輸入計算量。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q44",
+   "primaryEmpty": false,
+   "gap": "教材未說明小型語言模型可部署於本地以因應算力有限、網路中斷與快速回應，而大型語言模型負責複雜跨系統分析的任務分工配置"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q45",
+   "primaryEmpty": true,
+   "gap": "教材未介紹參數高效率微調（如LoRA、Adapter），以及共用基礎模型、僅保存部門專屬調整參數的作法。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q46",
+   "primaryEmpty": true,
+   "gap": "教材未明確介紹上下文學習的定義，也未說明以提示中的範例完成任務且不更新模型參數。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q47",
+   "primaryEmpty": false,
+   "gap": "教材未說明選項A的檢索工作由何者負責。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q48",
+   "primaryEmpty": true,
+   "gap": "教材未說明 AI 代理能分解目標、呼叫外部工具，並依執行結果動態調整後續行動的核心特性（P1、P2 僅介紹強化學習中的代理定義與試錯學習，未涵蓋工具呼叫與目標分解）"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q49",
+   "primaryEmpty": false,
+   "gap": "教材未說明應分別檢查不同任務的表現與重要錯誤，並依實際使用頻率與錯誤風險評估整體結果"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s1",
+   "questionId": "jr_1154_s1_q50",
+   "primaryEmpty": true,
+   "gap": "教材只泛談風險矩陣與風險優先級排序，未說明應優先複核模型不確定性高（信心低）的案例，也未說明依誤判成本不對稱（漏檢封口異常後果遠大於誤報）來決定人工複核的優先順序。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q1",
+   "primaryEmpty": true,
+   "gap": "教材未說明付款前應檢查最新供應商帳戶狀態，並以條件分支將符合暫停條件者轉入例外處理流程的設計原則。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q2",
+   "primaryEmpty": false,
+   "gap": "教材未說明 RPA 可透過操作既有系統介面（無 API 也能運作）自動執行重複的登入查詢與資料輸入，也未說明 No-Code 與 RPA 的分工搭配"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q3",
+   "primaryEmpty": false,
+   "gap": "教材未說明平台需保留完整操作紀錄（稽核軌跡）以供後續查核"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q4",
+   "primaryEmpty": false,
+   "gap": "教材未說明須先針對熱門時段尖峰負載測試系統量能與平台使用成本，以驗證混合開發方案可行性"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q5",
+   "primaryEmpty": false,
+   "gap": "教材未明確說明資料格式一致不代表業務規則相同，故較難直接排除選項C。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q6",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 RAG 檢索流程、中繼資料前置篩選，以及依案件日期與文件生效／失效期間判斷版本適用性的做法。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q7",
+   "primaryEmpty": true,
+   "gap": "教材未說明將共用產品資訊集中管理、各管道專屬規則與輸出格式分開設定的模組化提示詞設計。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q8",
+   "primaryEmpty": false,
+   "gap": "教材未明確涵蓋「結合圖像配置與文字標註綜合理解並產生結構化輸出」的具體能力。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q9",
+   "primaryEmpty": true,
+   "gap": "教材只泛談提示工程與人工檢查，未說明將複雜規格拆解為多個處理步驟、逐步生成各部分的程式碼草稿再整合與檢查的提示詞設計（任務拆解／思維鏈）"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q10",
+   "primaryEmpty": true,
+   "gap": "教材未介紹提示調整策略，例如在提示中加入涵蓋多問題情境的標註範例（少樣本示範），也未說明以指令明定主要類別與回覆重點的判斷優先順序，亦缺乏多標籤情境分類一致性的測試方法。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q11",
+   "primaryEmpty": true,
+   "gap": "教材未介紹提示調整技巧，例如以明確規則定義欄位判斷條件、提供同時含兩類地址的輸入輸出範例引導模型（少樣本提示），亦未說明資訊擷取欄位對應的提示設計與語意正確性驗證。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q12",
+   "primaryEmpty": true,
+   "gap": "教材未說明 RAG 的文件切分策略，特別是應依文件結構與語意單元切分並保留相鄰上下文，以避免漏掉緊接故障名稱後的處理條件"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q13",
+   "primaryEmpty": true,
+   "gap": "教材未說明應以實際案例同時輸入商品文字與圖片，測試多模態整合不同資料型態進行一致性判斷的效果。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q14",
+   "primaryEmpty": true,
+   "gap": "教材未說明撰寫提示時應明確交代既有規則、不可更動的流程與新增功能的影響範圍，以降低改動既有功能的風險"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q15",
+   "primaryEmpty": true,
+   "gap": "教材未說明一般文字生成型聊天工具與可理解專案整體脈絡的整合式程式碼輔助工具各自適用於何種情境（一次性獨立腳本與多檔案大型專案），也未說明專案索引與跨檔案相依性的差異"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q16",
+   "primaryEmpty": true,
+   "gap": "教材未明確介紹生成式AI輸出錯誤的排查與修正順序，尤其缺少④比對提示、原始紀錄與輸出以判斷問題原因的步驟。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q17",
+   "primaryEmpty": false,
+   "gap": "教材未說明提供設備編號清單與專有名詞資料作為語音辨識參考，以降低關鍵欄位誤辨"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q18",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 MCP 的 Resources、Prompts、Tools 功能定義與分工，無法據此判斷各選項。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q19",
+   "primaryEmpty": true,
+   "gap": "教材未介紹工具呼叫（Tool Calling）及即時查詢外部系統的設計，也未比較其與微調、RAG 的資料新鮮度差異。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q20",
+   "primaryEmpty": true,
+   "gap": "教材未介紹語意比對（語意檢索、概念相似度）機制，也未說明關鍵字匹配在口語與專業用語不一致時的限制"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q21",
+   "primaryEmpty": true,
+   "gap": "教材未說明上下文視窗與最大輸出 Token 數的差異，也未說明輸入遭截斷與輸出中途停止須分別檢查、再各自調整輸入內容與輸出長度。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q22",
+   "primaryEmpty": true,
+   "gap": "教材缺少 AI Agent 技能模組的定義，未說明其應包含審查步驟、輸出規範與範例，也未區分工具與技能。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q23",
+   "primaryEmpty": true,
+   "gap": "教材未介紹模型上下文協定（MCP）與共用 MCP Server 的架構設計原則，也未說以業務能力集中提供系統能力、避免重複開發的概念。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q24",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 AI Agent 技能模組（Skill）的用途描述（description）設計與技能選用／誤選機制，也未說明用途描述應列適用任務與排除條件"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q25",
+   "primaryEmpty": true,
+   "gap": "教材未介紹分階段提示與任務拆解策略，亦未說明先擷取史實與限制條件、再改寫、最後對照原始資料查核的提示詞設計。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q26",
+   "primaryEmpty": true,
+   "gap": "教材未說明可保留 RAG 提供景點資料，並利用既有成對資料微調模型，使其學習指定的段落結構與編輯語氣。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q27",
+   "primaryEmpty": false,
+   "gap": "教材未說明將錯誤資訊附加於下一次提示屬於上下文（in-context）引導，只改變輸入內容而不會更新模型參數，也不同於跨對話長期記憶"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q28",
+   "primaryEmpty": false,
+   "gap": "教材未說明 Temperature 設定與幻覺（內容虛構）的關係，亦即無法定調不管溫度高低，兩組都可能產生資料未記載的內容，仍須人工查核。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q29",
+   "primaryEmpty": true,
+   "gap": "教材只泛談公平性與敏感性檢查，未說明應「固定求職者其他條件、僅改變性別（敏感屬性）」再比較輸出結果的反事實／敏感性測試做法，因此無法據以選出 B 並排除 C、D。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q30",
+   "primaryEmpty": true,
+   "gap": "教材僅說明差分隱私以雜訊防止資料外洩，未說明雜訊會干擾具分析價值的資料規律，進而導致模型準確性下降（隱私與效用的權衡）"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q31",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 Token 計費、對話摘要與參考文件篩選等脈絡壓縮作法"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q32",
+   "primaryEmpty": true,
+   "gap": "教材未說明 AI 防護機制應在工具權限層採最小權限原則、直接停用非必要的高風險工具（如病歷修改），而非僅依賴系統提示或增加拒答範例。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q33",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 RAG 問答的引用正確性、引用完整性等評估指標，無法據以判斷各選項差異。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q34",
+   "primaryEmpty": true,
+   "gap": "教材未說明「回應一致性僅代表輸出穩定，不等於內容正確」，因此一致性高仍無法保證符合實際補償規定（一致性與準確性屬不同評估面向）。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q35",
+   "primaryEmpty": true,
+   "gap": "教材未說明 Agentic AI 適合需依外部回饋動態決定後續步驟、自主選擇工具並多步驟執行任務的情境，也未對比固定流程、單次生成的生成式 AI 工作較不適合導入。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q36",
+   "primaryEmpty": true,
+   "gap": "教材未說明生成式 AI 上線應訂定異常門檻、通報層級與停用條件，也未說明觸發後切回核准範本及人工流程、經測試確認正常後再恢復服務的完整應變機制。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q37",
+   "primaryEmpty": true,
+   "gap": "教材未說明 AI 代理應採用分級自主權限：一般情境可自動執行，重要場地或特殊活動須保留人工確認"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q38",
+   "primaryEmpty": true,
+   "gap": "教材未說明未經驗證的 Skill 應先在隔離環境以模擬資料測試，並檢查其執行腳本與外部連線行為，確認風險後才決定是否開放正式敏感資料。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q39",
+   "primaryEmpty": false,
+   "gap": "教材未說明在確認各任務達到門檻後，應依正式環境的任務比例估算服務效能與總成本，而非沿用測試集的整體平均"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q40",
+   "primaryEmpty": false,
+   "gap": "教材未直接說明間接提示注入，以及外部網頁內容不可信任的信任邊界。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q41",
+   "primaryEmpty": true,
+   "gap": "教材未說明 LLM 評審（LLM-as-a-Judge）應提供原始資料與統一評分規準、先以人工評分樣本校正模型，再進行批次評分與抽查的評測設計。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q42",
+   "primaryEmpty": true,
+   "gap": "教材未介紹 Agentic AI 多代理架構的專業分工、專業資料配置、共享處理狀態與依檢核結果條件式退回修正的流程設計，也未說明多語言並行處理與流程相依關係。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q43",
+   "primaryEmpty": true,
+   "gap": "教材未直接介紹資料相依性與跨系統工作流執行順序，僅有業務流程盤點與系統整合概念。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q44",
+   "primaryEmpty": true,
+   "gap": "教材未說明固定總額度下基本額度、共用額度與依實際紀錄定期調整的配置方式。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q45",
+   "primaryEmpty": true,
+   "gap": "教材未說明應逐項檢核摘要結論是否能由其標示的原始依據內容所支持（引用依據的忠實性驗證），而非僅做一般性的準確性檢測或專家品質評估。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q46",
+   "primaryEmpty": false,
+   "gap": "教材未說明 TCO 的計算方式，亦即將購買、訂閱、維護、培訓等各項成本加總後除以使用年限，據以比較方案並得出平均每年 TCO"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q47",
+   "primaryEmpty": true,
+   "gap": "教材未介紹資料最小化、不得用於模型訓練的用途限制，以及保存期限與刪除驗證方式。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q48",
+   "primaryEmpty": true,
+   "gap": "教材未說明 AI 代理的模型替換機制、顧客資料使用限制及代理操作紀錄的追蹤能力"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q49",
+   "primaryEmpty": false,
+   "gap": "教材有風險分級與高風險審核原則，但未具體說明低風險內容以抽查及異常通報處理。"
+  },
+  {
+   "level": "初級",
+   "exam": "jr_1154_s2",
+   "questionId": "jr_1154_s2_q50",
+   "primaryEmpty": false,
+   "gap": "教材未明確定義資料投毒（刻意操弄訓練資料以改變模型行為），僅有資料偏見與溯源的一般說明。"
   }
  ]
 }

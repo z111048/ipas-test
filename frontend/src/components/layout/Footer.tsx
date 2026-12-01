@@ -46,7 +46,7 @@ export default function Footer() {
           <ul className="m-0 list-none p-0">
             <li>
               <a
-                href="https://www.ipas.org.tw/"
+                href="https://ipd.nat.gov.tw/ipas/"
                 target="_blank"
                 rel="noreferrer"
                 className={footerLinkClass}
@@ -56,7 +56,7 @@ export default function Footer() {
             </li>
             <li>
               <a
-                href="https://www.ipas.org.tw/AIA"
+                href="https://ipd.nat.gov.tw/ipas/certification/AIAP/exam-info"
                 target="_blank"
                 rel="noreferrer"
                 className={footerLinkClass}

@@ -69,7 +69,7 @@ class GuideCitationPrimaryTests(unittest.TestCase):
                     (ROOT / 'data' / level / 'questions' / exam['questionFile']).read_text(encoding='utf-8')
                 )['questions']
                 expected |= {(exam['routeKey'], str(q['id'])) for q in questions}
-        self.assertEqual(len(expected), 815)
+        self.assertEqual(len(expected), 1065)
         self.assertEqual(set(self.entries), expected)
 
     def test_primary_never_cites_chapter_exercises_or_headings(self) -> None:
@@ -156,7 +156,7 @@ class GuideCitationPrimaryTests(unittest.TestCase):
                     for ref in entry['primary'] + entry['secondary']:
                         key = (ref['guideKey'], ref['nodeId'], ref['blockId'])
                         self.assertEqual(keys.count(key), 1, f'{route}/{question_id} {key}')
-        self.assertEqual(checked, 815)
+        self.assertEqual(checked, 1065)
         self.assertGreater(with_primary, 0)
 
     def test_merge_dedupes_and_prefixes_older_citations(self) -> None:

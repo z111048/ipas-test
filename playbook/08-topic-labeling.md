@@ -2,11 +2,13 @@
      §7-6 長篇診斷過程移到 backups/08-topic-labeling.md.bak-2026-11-02（更早的見 .bak-2026-08-08～-10-31）。
      同步現況：詞彙表 182、815/815 有標註、guideExamAnnotations 與熱度數字、/mindmap 導覽名「章節熱度圖」。 -->
 
+<!-- 2026-12-01: 同步 1065/1065 標註；新增 250 題改由 kimi-k2.6 驗收（qwen3.5:397b 已下架），見 §7-2。 -->
+
 # 08 — 考古題熱度、概念標籤與心智圖
 
 **狀態：`/mindmap`（導覽名「章節熱度圖」，頁內「按章節」／「按概念」兩軸）已上線；概念詞彙表 182 個
-（`data/topics/topics.json`，`signed-off`；原定案 174 個加 8 個人工補簽），815 題官方考古題
-全有概念標註（2026-10-31，`deepseek-v4-pro --model-all`、`qwen3.5:397b` 驗收，見 §7-2）；
+（`data/topics/topics.json`，`signed-off`；原定案 174 個加 8 個人工補簽），1065 題官方考古題
+全有概念標註（`deepseek-v4-pro --model-all`；前 815 題 `qwen3.5:397b`、2026-12-01 新增 250 題 `kimi-k2.6` 驗收，見 §7-2）；
 出題配額已改為熱度加權（§7-4）。未完：§7-5 補教材、§7-7 正規化標註結構；概念圖卡另有 10 張
 字形變形但可讀，若要處理需換產圖方案（§7-6）。**
 
@@ -29,10 +31,10 @@
 
 ## §2 已經有的資料（別重造）
 
-- `frontend/src/generated/guideExamAnnotations/` — 14 份卷 700 題官方考古題 → 2,903 個講義區塊、
-  5,862 條標註（`index.json` 的 `stats`，2026-11-02），帶 `confidence` 與 `why_relevant`。
+- `frontend/src/generated/guideExamAnnotations/` — 19 份卷 950 題官方考古題 → 4,014 個講義區塊、
+  9,429 條標註（`index.json` 的 `stats`，2026-12-01），帶 `confidence` 與 `why_relevant`。
   來源是 `examReferenceAnswers` 的引文。
-- `frontend/src/generated/examReferenceAnswers/` — **815 題**的詳解（16 卷），每題帶
+- `frontend/src/generated/examReferenceAnswers/` — **1065 題**的詳解（21 卷），每題帶
   `citations`（有序，含 `block_ids`）與 **`key_concepts`**（概念詞組）。
 - `frontend/src/generated/guideNav.json`（64 節點）／`guideHierarchy.json`（約 1,200 節點）。
 
@@ -140,6 +142,9 @@ python3 scripts/review_committed_notebooks.py --python <有 pandas/sklearn 的�
    真因是 `key_concepts` 混了干擾項概念（該題 `key_concepts` 越多，別名比對越差：1–3 個 100%、
    7+ 個 54%），別名比對分不出考點與干擾項，模型讀詳解分得出來。現行 815 題（2026-10-31，
    `deepseek-v4-pro --model-all`、`qwen3.5:397b` 驗收）：正確 1,139／過廣 419／錯誤 64（已濾除）。
+   2026-12-01 新增 250 題：qwen 已自網關下架，改 `kimi-k2.6` 驗收（正確 400／過廣 81／錯誤 42，4 題人工補標）。
+   對照 30 題 63 標籤：保留／剔除與 qwen 一致 94%、三分類一致 79%；分歧多為 qwen「過廣」→ kimi「正確」
+   （7/13），熱度只計「正確」，新卷在熱度上會略偏高。換驗收模型前一律先做這種對照。
    流程與參數見 `pipeline-reference.md` §5b 與 `07` §7。
    > 規則：**先量再改**。「別名品質不好」是真的、「清了會變準」是假的，兩者看起來一樣合理。
    > 分來源、分分組各算一次正確率，比再讀一次程式碼有用。
